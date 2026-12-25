@@ -1,0 +1,674 @@
+{
+ "updated": "2026-12-25T02:39:35-08:00",
+ "weather": {
+  "now": {
+   "temp": 54,
+   "desc": "Partly cloudy",
+   "wind": "NE 4 mph",
+   "humidity": 46,
+   "observed": "11:07 PM Thu"
+  },
+  "alert": "Coastal Flood Advisory until Dec 26, noon",
+  "days": [
+   {
+    "day": "Today",
+    "hi": 71,
+    "lo": 51,
+    "desc": "Christmas: mostly sunny, 30% chance of rain, mainly after 10 AM"
+   },
+   {
+    "day": "Sat",
+    "hi": 71,
+    "lo": 51,
+    "desc": "Sunny"
+   },
+   {
+    "day": "Sun",
+    "hi": 71,
+    "lo": 48,
+    "desc": "Sunny"
+   },
+   {
+    "day": "Mon",
+    "hi": 70,
+    "lo": 45,
+    "desc": "Rain, mainly after 4 PM"
+   },
+   {
+    "day": "Tue",
+    "hi": 63,
+    "lo": 47,
+    "desc": "Rain likely"
+   },
+   {
+    "day": "Wed",
+    "hi": 65,
+    "lo": 48,
+    "desc": "Rain, breezy"
+   },
+   {
+    "day": "Thu",
+    "hi": 65,
+    "lo": null,
+    "desc": "Rain"
+   }
+  ],
+  "source": "https://forecast.weather.gov/MapClick.php?lat=34.42&lon=-119.7",
+  "marine": {
+   "zone": "East Santa Barbara Channel (Pt. Conception to Pt. Mugu)",
+   "advisory": "",
+   "periods": [
+    {
+     "name": "Christmas Day",
+     "wind": "NNW 5–10 kt, turning W",
+     "seas": "WNW 3 ft at 13 s, wind waves 1–2 ft, chance of rain after 10 AM"
+    },
+    {
+     "name": "Friday night",
+     "wind": "WNW 5–10 kt, turning NE",
+     "seas": "WNW 3 ft at 14 s, wind waves 1–2 ft"
+    },
+    {
+     "name": "Saturday",
+     "wind": "E 5–10 kt, turning WNW",
+     "seas": "W 3 ft at 13 s, wind waves 1 ft or less"
+    },
+    {
+     "name": "Saturday night",
+     "wind": "NW 5–10 kt",
+     "seas": "W 4 ft, wind waves around 1 ft"
+    },
+    {
+     "name": "Sunday",
+     "wind": "Variable, 5 kt or less",
+     "seas": "W 4 ft, wind waves 1 ft or less"
+    },
+    {
+     "name": "Sunday night",
+     "wind": "Variable, 5 kt or less",
+     "seas": "W 4 ft, wind waves 1 ft or less"
+    }
+   ],
+   "source": "https://forecast.weather.gov/MapClick.php?lat=34.3&lon=-119.75"
+  }
+ },
+ "lakers": {
+  "record": "23-7",
+  "standing": "2nd in the West",
+  "last": {
+   "date": "Wed, Dec 23",
+   "opp": "Nuggets",
+   "home": true,
+   "us": 110,
+   "them": 132,
+   "result": "L"
+  },
+  "recent": [
+   "L",
+   "W",
+   "W",
+   "W",
+   "W",
+   "W"
+  ],
+  "next": [
+   {
+    "date": "Fri, Dec 25",
+    "opp": "76ers",
+    "home": true,
+    "time": "2:00 PM PT"
+   },
+   {
+    "date": "Sun, Dec 27",
+    "opp": "Grizzlies",
+    "home": true,
+    "time": "6:00 PM PT"
+   },
+   {
+    "date": "Tue, Dec 29",
+    "opp": "Rockets",
+    "home": true,
+    "time": "7:30 PM PT"
+   },
+   {
+    "date": "Thu, Dec 31",
+    "opp": "Pelicans",
+    "home": false,
+    "time": "5:00 PM PT"
+   }
+  ],
+  "news": [
+   {
+    "t": "Doncic is out for today's game against the 76ers with a bruised right quad",
+    "u": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+   },
+   {
+    "t": "LeBron is listed as probable for his first game against the Lakers since joining Philadelphia; Embiid is out",
+    "u": "https://lakersdaily.com/lakers-get-encouraging-news-on-luka-despite-ruling-him-out-for-christmas-day/"
+   },
+   {
+    "t": "Grimes and Thiero are cleared to play today, 2 PM on ABC and ESPN",
+    "u": "https://sports.yahoo.com/nba/articles/los-angeles-lakers-announce-injury-071533285.html"
+   },
+   {
+    "t": "Charter and Spectrum SportsNet sue the Lakers over TV rights",
+    "u": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
+   }
+  ],
+  "source": "https://www.espn.com/nba/team/schedule/_/name/lal"
+ },
+ "nba": {
+  "scoresDate": "Wednesday, Dec 23",
+  "scores": [
+   [
+    "Nuggets",
+    132,
+    "Lakers",
+    110
+   ],
+   [
+    "Warriors",
+    109,
+    "Clippers",
+    114
+   ],
+   [
+    "Rockets",
+    124,
+    "76ers",
+    97
+   ],
+   [
+    "Trail Blazers",
+    104,
+    "Celtics",
+    107
+   ],
+   [
+    "Spurs",
+    94,
+    "Nets",
+    90
+   ],
+   [
+    "Thunder",
+    108,
+    "Pelicans",
+    98
+   ],
+   [
+    "Timberwolves",
+    104,
+    "Bucks",
+    96
+   ],
+   [
+    "Raptors",
+    104,
+    "Grizzlies",
+    141
+   ],
+   [
+    "Mavericks",
+    117,
+    "Kings",
+    111
+   ],
+   [
+    "Pacers",
+    111,
+    "Suns",
+    82
+   ],
+   [
+    "Jazz",
+    127,
+    "Knicks",
+    114
+   ],
+   [
+    "Bulls",
+    143,
+    "Heat",
+    110
+   ],
+   [
+    "Pistons",
+    102,
+    "Hawks",
+    129
+   ],
+   [
+    "Hornets",
+    129,
+    "Magic",
+    114
+   ],
+   [
+    "Cavaliers",
+    125,
+    "Wizards",
+    112
+   ]
+  ],
+  "west": [
+   [
+    "Spurs",
+    26,
+    6
+   ],
+   [
+    "Lakers",
+    23,
+    7
+   ],
+   [
+    "Rockets",
+    22,
+    8
+   ],
+   [
+    "Timberwolves",
+    21,
+    10
+   ],
+   [
+    "Grizzlies",
+    21,
+    11
+   ],
+   [
+    "Mavericks",
+    18,
+    11
+   ]
+  ],
+  "east": [
+   [
+    "Celtics",
+    22,
+    8
+   ],
+   [
+    "Heat",
+    20,
+    10
+   ],
+   [
+    "76ers",
+    19,
+    11
+   ],
+   [
+    "Hawks",
+    18,
+    11
+   ],
+   [
+    "Pistons",
+    17,
+    13
+   ],
+   [
+    "Magic",
+    15,
+    14
+   ]
+  ],
+  "trades": [
+   {
+    "t": "DeMar DeRozan is away from the Nuggets, and the two sides may part ways",
+    "u": "https://www.hoopsrumors.com/2026/12/demar-derozan-away-from-nuggets-sides-may-part-ways.html"
+   },
+   {
+    "t": "The Magic reportedly checked in on Anthony Davis before the season",
+    "u": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html"
+   },
+   {
+    "t": "Karl-Anthony Towns agrees to a four-year, $220 million extension with the Knicks",
+    "u": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html"
+   },
+   {
+    "t": "Trade grades: Gordon, Michael Porter Jr. and the season's other big deals",
+    "u": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
+   }
+  ],
+  "news": [
+   {
+    "t": "NBA owners unanimously approve an expansion team for Las Vegas",
+    "u": "https://www.hoopsrumors.com/2026/12/nbas-board-of-governors-unanimously-approves-las-vegas-expansion-team.html"
+   },
+   {
+    "t": "Adam Silver calls Seattle the likely next expansion city",
+    "u": "https://www.hoopsrumors.com/2026/12/expansion-relocation-notes-seattle-vegas-louisville-mexico-city.html"
+   },
+   {
+    "t": "Kevin Durant says he is open to patching things up with Nike",
+    "u": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal"
+   }
+  ]
+ },
+ "tennis": {
+  "note": "Off-season, with one exhibition: the Six Kings Slam in Riyadh, Dec. 27 to 30, with Djokovic, Alcaraz and Zverev. Tour play resumes Jan. 2, and the Australian Open runs Jan. 17 to 31.",
+  "news": [
+   {
+    "t": "Six Kings Slam: Zverev opens against Ruud, while Djokovic and Alcaraz go straight to the semifinals",
+    "u": "https://www.tennis365.com/tennis-news/six-kings-slam-who-is-playing-alcaraz-zverev-djokovic"
+   },
+   {
+    "t": "Fonseca pulls out of Brisbane with a knee injury but still hopes to play the Australian Open",
+    "u": "https://www.tennis365.com/tennis-news/novak-djokovic-vanquisher-injury-setback-error-atp-star-out-australian-open"
+   },
+   {
+    "t": "Draper will skip the Australian Open and start his season in Europe",
+    "u": "https://www.tennis365.com/atp-tour/jack-draper-announcement-australian-open-comeback"
+   },
+   {
+    "t": "Dutch player Guy den Ouden needs open-heart surgery and hopes to return to the tour",
+    "u": "https://www.tennis365.com/tennis-news/didnt-expect-this-atp-star-defiant-message-open-heart-surgery"
+   },
+   {
+    "t": "The racket Carlos Alcaraz uses, and its link to Nadal",
+    "u": "https://www.tennis365.com/atp-tour/what-tennis-racket-does-carlos-alcaraz-use-rafael-nadal"
+   }
+  ]
+ },
+ "lithuania": {
+  "news": [
+   {
+    "t": "Trumpas svarsto, ar imtis karinių veiksmų prieš Kubą",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155014/trumpas-svarsto-ar-imtis-kariniu-veiksmu-pries-kuba",
+    "s": "Pasaulyje"
+   },
+   {
+    "t": "Orai: per Kalėdas sniego nebus – šils iki šešių laipsnių",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3155008/orai-per-kaledas-sniego-nebus-sils-iki-sesiu-laipsniu",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Karas Ukrainoje. Zelenskis: didelio masto oro atakų kol kas nebuvo",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155004/karas-ukrainoje-zelenskis-didelio-masto-oro-ataku-kol-kas-nebuvo",
+    "s": "Pasaulyje"
+   },
+   {
+    "t": "Popiežius viliasi, kad „Kalėdų taika“ pasklis po visą pasaulį",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155011/popiezius-viliasi-kad-kaledu-taika-pasklis-po-visa-pasauli",
+    "s": "Pasaulyje"
+   },
+   {
+    "t": "Ne tik Adamkus: Lietuvoje daugėja šimtamečių, tarp jų dominuoja moterys",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3155007/ne-tik-adamkus-lietuvoje-daugeja-simtameciu-tarp-ju-dominuoja-moterys",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Jake`o Paulo sugrįžimas į bokso ringą baigėsi dar vienu nokautu",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3155012/jake-o-paulo-sugrizimas-i-bokso-ringa-baigesi-dar-vienu-nokautu",
+    "s": "Sportas"
+   },
+   {
+    "t": "Milijardo vertės ambicija: planuose – 6 eismo juostų automagistralė tarp Vilniaus ir Kauno",
+    "u": "https://www.lrt.lt/naujienos/eismas/7/3152113/milijardo-vertes-ambicija-planuose-6-eismo-juostu-automagistrale-tarp-vilniaus-ir-kauno",
+    "s": "Eismas"
+   }
+  ],
+  "source": "https://www.lrt.lt/"
+ },
+ "music": {
+  "rock": [
+   {
+    "t": "The 20 best-selling rock albums of 2026",
+    "u": "https://ultimateclassicrock.com/2026-best-selling-rock-albums/"
+   },
+   {
+    "t": "Yes, the members of Rush try to make each other screw up onstage",
+    "u": "https://ultimateclassicrock.com/rush-onstage-screw-ups/"
+   },
+   {
+    "t": "Blue Oyster Cult adds more than half a dozen shows to its 2027 tour",
+    "u": "https://ultimateclassicrock.com/blue-oyster-cult-expands-2027-tour/"
+   },
+   {
+    "t": "Paul McCartney names his dream Christmas dinner companions",
+    "u": "https://ultimateclassicrock.com/paul-mccartney-chirstmas-dinner-companions/"
+   },
+   {
+    "t": "50 years ago: the Eagles explore paradise lost on \"Hotel California\"",
+    "u": "https://ultimateclassicrock.com/eagles-hotel-california-album/"
+   }
+  ],
+  "blues": [
+   {
+    "t": "Bill Ferris on the reach of Hill Country blues",
+    "u": "https://www.americanbluesscene.com/2026/12/bill-ferris-from-gravel-springs-to-the-world-the-reach-of-hill-country-blues/"
+   },
+   {
+    "t": "How the harmonica became the \"blues harp\"",
+    "u": "https://www.americanbluesscene.com/2026/12/language-of-the-blues-how-the-harmonica-became-the-blues-harp/"
+   },
+   {
+    "t": "Billy Gibbons' Pearly Gates inspires two new Gibson Les Paul models",
+    "u": "https://www.americanbluesscene.com/2026/11/billy-gibbons-pearly-gates-two-new-gibson-les-paul-models-released/"
+   },
+   {
+    "t": "Morgan Freeman brings the blues to the symphony",
+    "u": "https://www.americanbluesscene.com/2026/11/morgan-freeman-brings-the-blues-to-the-symphony/"
+   }
+  ],
+  "shows": [
+   {
+    "date": "2027-01-08",
+    "artist": "Big Bad Voodoo Daddy",
+    "venue": "Lobero Theatre",
+    "city": "Santa Barbara",
+    "u": "https://americanarenas.com/events/big-bad-voodoo-daddy-santa-barbara-the-lobero-theatre-friday-january-8-2027-7-30-pm/"
+   },
+   {
+    "date": "2027-01-15",
+    "artist": "Kansas",
+    "venue": "Chumash Casino",
+    "city": "Santa Ynez",
+    "u": "https://tickets.chumashcasino.com/Events/2027/1/15/kansas"
+   },
+   {
+    "date": "2027-01-17",
+    "artist": "Tommy Castro & the Painkillers",
+    "venue": "The Mint",
+    "city": "Los Angeles",
+    "u": "https://www.jambase.com/show/tommy-castro-the-painkillers-the-mint-20270117"
+   },
+   {
+    "date": "2027-01-23",
+    "artist": "Beth Hart",
+    "venue": "Bridges Auditorium",
+    "city": "Claremont",
+    "u": "https://www.jambase.com/show/beth-hart-bridges-auditorium-at-the-claremont-colleges-20270123"
+   },
+   {
+    "date": "2027-01-28",
+    "artist": "Eric Gales",
+    "venue": "Blue Note Los Angeles",
+    "city": "Los Angeles",
+    "u": "https://www.jambase.com/show/eric-gales-blue-note-los-angeles-20270128"
+   },
+   {
+    "date": "2027-01-29",
+    "artist": "Los Lobos",
+    "venue": "La Mirada Theatre",
+    "city": "La Mirada",
+    "u": "https://www.jambase.com/show/los-lobos-la-mirada-theatre-20270129"
+   },
+   {
+    "date": "2027-01-30",
+    "artist": "Jefferson Starship",
+    "venue": "Cerritos Center for the Performing Arts",
+    "city": "Cerritos",
+    "u": "https://www.jambase.com/show/jefferson-starship-cerritos-center-for-the-performing-arts-20270130"
+   },
+   {
+    "date": "2027-02-05",
+    "artist": "Los Lonely Boys",
+    "venue": "Chumash Casino",
+    "city": "Santa Ynez",
+    "u": "https://tickets.chumashcasino.com/Events/2027/2/5/los-lonely-boys"
+   }
+  ]
+ },
+ "fishing": {
+  "headline": "The Dolphin brought in 57 yellowfin up to 40 lb out of San Diego on Christmas Eve; Santa Barbara's last trips on Dec 23 came home with lingcod limits",
+  "sb": {
+   "title": "Santa Barbara & the Channel Islands",
+   "reports": [
+    {
+     "date": "Dec 23",
+     "boat": "Coral Sea",
+     "trip": "3/4 day",
+     "anglers": 23,
+     "catch": "151 rockfish, 46 lingcod",
+     "note": "Back on the water after a couple of days at the dock, and straight to lingcod limits."
+    },
+    {
+     "date": "Dec 23",
+     "boat": "Stardust",
+     "trip": "1/2 day",
+     "anglers": 29,
+     "catch": "219 rockfish, 3 bonito",
+     "note": "A boatload of winter-camp kids and great weather. \"We had a great 1/2 day.\""
+    },
+    {
+     "date": "Dec 19",
+     "boat": "Stardust",
+     "trip": "3/4 day",
+     "anglers": 33,
+     "catch": "222 rockfish, 66 lingcod",
+     "note": "Three drifts at San Miguel Island and lingcod limits. \"Big sack of fish today for everyone!\""
+    }
+   ],
+   "tip": "The Dec 23 trip was the Stardust's last 1/2 day of the year. To ask about the next trips, call Santa Barbara Landing at (805) 963-3564.",
+   "source": "https://sportfishingreport.com/landings/santa-barbara-landing.php"
+  },
+  "sd": {
+   "title": "San Diego",
+   "reports": [
+    {
+     "date": "Dec 24",
+     "boat": "Dolphin",
+     "where": "Fisherman's Landing",
+     "trip": "3/4 day",
+     "anglers": 45,
+     "catch": "57 yellowfin tuna (up to 40 lb)"
+    },
+    {
+     "date": "Dec 24",
+     "boat": "New Seaforth",
+     "where": "Seaforth Sportfishing",
+     "trip": "1/2 day",
+     "anglers": 41,
+     "catch": "100 bonito, 11 yellowtail, 2 skipjack, 1 calico bass"
+    },
+    {
+     "date": "Dec 24",
+     "boat": "Chubasco II",
+     "where": "Oceanside Sea Center",
+     "trip": "1/2 day",
+     "anglers": 21,
+     "catch": "44 bonito, 18 whitefish, 12 sand bass, 2 yellowtail, 1 barracuda"
+    },
+    {
+     "date": "Dec 24",
+     "boat": "Patriot",
+     "where": "H&M Landing",
+     "trip": "1/2 day twilight",
+     "anglers": 9,
+     "catch": "22 spiny lobster kept, 108 released"
+    }
+   ],
+   "tip": "The Royal Star leaves Dec 27 on a three-day trip, and the Dolphin is taking bookings for the coming week. Fisherman's Landing suggests 25, 40 and 50 lb outfits.",
+   "source": "https://sportfishingreport.com/landings/fishermans-landing.php"
+  }
+ },
+ "craigslist": {
+  "note": "Picked for value: asking price against what the same thing costs new. New prices are rough estimates.",
+  "deals": [
+   {
+    "t": "Wolf 42\" island range hood",
+    "p": 500,
+    "est": 2500,
+    "why": "High-end kitchen hood listed in excellent condition",
+    "loc": "San Roque",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-wolf-island-hood/p5UCAEwoSapYNUBZePUGXL"
+   },
+   {
+    "t": "Power tool bundle: 10\" table saw, belt sander, Skilsaw, 2 drills",
+    "p": 100,
+    "est": 450,
+    "why": "Five tools for $100, all in good working order per the seller",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-assortment-of-power-tools/sifuNXyX6L3b4yAyQXVHFk"
+   },
+   {
+    "t": "Ingersoll Rand 251 impact gun, 3/4\" drive",
+    "p": 100,
+    "est": 400,
+    "why": "Heavy-duty pro air tool from its original owner",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-ingersoll-rand-impact-gun/vqkKEdGdjkvG7QTvnGwRWJ"
+   },
+   {
+    "t": "Omar Insert C hinge boring machine",
+    "p": 100,
+    "est": null,
+    "why": "Pro cabinet-shop machine for Euro hinges, listed in excellent condition",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-euro-hinge-boring-macine/gtSRzuUwiMJPU2ASLCGtvy"
+   },
+   {
+    "t": "DeWalt and Milwaukee tool bundle: 2 cordless kits, 3 right-angle drills, socket sets",
+    "p": 500,
+    "est": 1200,
+    "why": "Two DeWalt 18V kits with batteries, plus sawhorses and a 205-piece mechanics set",
+    "loc": "Goleta",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-tools/j7MRso3qsDNkQjVyZcZqf3"
+   },
+   {
+    "t": "Milwaukee ProPex expansion tool with 1/2\" to 1\" heads",
+    "p": 300,
+    "est": 600,
+    "why": "For PEX plumbing; good condition, in a Packout box",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-milwaukee-propex/7mQbaysKhDDHxVzXQ86aXu"
+   },
+   {
+    "t": "Ridgid 12\" miter saw with portable stand",
+    "p": 300,
+    "est": 650,
+    "why": "Excellent shape, used on a few small projects",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-ridgid-12-ms1290lza-miter/7tjH4u7PgRxEBiuk47RVNT"
+   },
+   {
+    "t": "DeWalt brushless drill, model DCD777, brand new",
+    "p": 45,
+    "est": 90,
+    "why": "Never used, with the $90 price tag still on it",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-dewalt-new-brushless-drill/9Qmr9eHUZs47jAokrF2Xnb"
+   },
+   {
+    "t": "Rockler T-track table and large stand",
+    "p": 230,
+    "est": 425,
+    "why": "Top is like new and sells for $290 on its own",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-rockler-track-table-and/vVJuU7HR8Lvho5ZSWqhAms"
+   },
+   {
+    "t": "Sears Craftsman radial arm saw",
+    "p": 50,
+    "est": null,
+    "why": "Good condition, and the seller can deliver",
+    "loc": "Goleta",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-sears-craftsman-radial/m1wbM2eUppHbZEQ8nvzegp"
+   }
+  ]
+ }
+}
