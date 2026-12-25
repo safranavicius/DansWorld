@@ -411,7 +411,39 @@
     "s": "Eismas"
    }
   ],
-  "source": "https://www.lrt.lt/"
+  "source": "https://www.lrt.lt/",
+  "politics": [
+   {
+    "t": "Seimas padidino mokesčius limonadams: kiek jie pabrangs?",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3152378/lrt-trumpai-seimas-padidino-mokescius-limonadams-kiek-jie-pabrangs",
+    "s": "Seimas"
+   },
+   {
+    "t": "EBU reiškia susirūpinimą dėl LRT tarybos noro atleisti vadovę, ragina užtikrinti skaidrumą",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3154134/ebu-reiskia-susirupinima-del-lrt-tarybos-noro-atleisti-vadove-ragina-uztikrinti-skaidruma",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Linkevičius apie taikos derybas: nereikėtų amerikiečiams patikėti toliau joms vadovauti",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3153471/linkevicius-apie-taikos-derybas-nereiketu-amerikieciams-patiketi-toliau-joms-vadovauti",
+    "s": "Užsienio politika"
+   },
+   {
+    "t": "Dubnikovas: bijau, kad 2027 m. sulauksime mokesčių didinimo",
+    "u": "https://www.lrt.lt/radioteka/irasas/2000965029/dubnikovas-bijau-kad-2027-m-sulauksime-mokesciu-didinimo",
+    "s": "Biudžetas"
+   },
+   {
+    "t": "Adomas Klimantas. 2027 m. biudžetas: puota „Titanike“?",
+    "u": "https://www.lrt.lt/naujienos/nuomones/3/3152235/adomas-klimantas-2027-m-biudzetas-puota-titanike",
+    "s": "Nuomonė"
+   },
+   {
+    "t": "JAV ambasadoriumi Lietuvoje taps Keithas Noreika",
+    "u": "https://www.lrt.lt/naujienos/lrt-paprastai/69/3153097/jav-ambasadoriumi-lietuvoje-taps-keithas-noreika",
+    "s": "Diplomatija"
+   }
+  ]
  },
  "music": {
   "rock": [
@@ -670,5 +702,100 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-sears-craftsman-radial/m1wbM2eUppHbZEQ8nvzegp"
    }
   ]
+ },
+ "euroleague": {
+  "note": "After 19 rounds. The top 6 go straight to the playoffs; 7th to 10th play the play-in.",
+  "zal": {
+   "record": "10-9",
+   "standing": "10th",
+   "last": {
+    "date": "Wed, Dec 23",
+    "opp": "Valencia",
+    "home": true,
+    "us": 89,
+    "them": 96,
+    "result": "L"
+   },
+   "coach": "Darius Songaila takes over as head coach; Mantas Šernius goes back to assistant.",
+   "next": [
+    {
+     "date": "Tue, Dec 29",
+     "opp": "Partizan",
+     "home": false,
+     "time": "11:45 AM PT"
+    }
+   ],
+   "news": [
+    {
+     "t": "Valencia wins 96-89 in Kaunas, ending Žalgiris's winning streak just before Songaila takes over",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3153408/pries-songailos-atvykima-nutrukusi-zalgirieciu-pergaliu-serija-eurolygoje"
+    },
+    {
+     "t": "Žalgiris holds off Hapoel Tel Aviv in a thriller in Sofia",
+     "u": "https://www.eurohoops.net/en/euroleague/2051472/euroleague-roundup-zalgiris-holds-off-hapoel-in-sofia-thriller/"
+    },
+    {
+     "t": "Žalgirio Arena sells out for a EuroLeague game for the 50th time in a row",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3151438/serija-tesiasi-zalgirio-arena-eurolygos-rungtynese-bus-sausakimsa-50-a-karta-is-eiles"
+    },
+    {
+     "t": "Lekšas weighs in on Songaila and the coaching change",
+     "u": "https://www.tv3.lt/naujiena/sportas/sfairopoulo-nora-pagarsines-leksas-ivertino-songaila-didelis-zalgirio-avansas-n1579268"
+    }
+   ]
+  },
+  "standings": [
+   [
+    "Olympiacos",
+    15,
+    4
+   ],
+   [
+    "Fenerbahçe",
+    14,
+    5
+   ],
+   [
+    "Panathinaikos",
+    13,
+    6
+   ],
+   [
+    "Valencia",
+    13,
+    6
+   ],
+   [
+    "Dubai",
+    13,
+    6
+   ],
+   [
+    "Crvena Zvezda",
+    12,
+    7
+   ],
+   [
+    "Real Madrid",
+    10,
+    9
+   ],
+   [
+    "Virtus Bologna",
+    10,
+    9
+   ],
+   [
+    "Partizan",
+    10,
+    9
+   ],
+   [
+    "Žalgiris",
+    10,
+    9
+   ]
+  ],
+  "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/tabelle"
  }
 }
