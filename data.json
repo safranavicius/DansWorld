@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T02:39:35-08:00",
+ "updated": "2026-12-25T15:58:35-08:00",
  "weather": {
   "now": {
-   "temp": 54,
-   "desc": "Partly cloudy",
-   "wind": "NE 4 mph",
-   "humidity": 46,
-   "observed": "11:07 PM Thu"
+   "temp": 66,
+   "desc": "Mostly sunny",
+   "wind": "W 8 mph",
+   "humidity": 65,
+   "observed": "3:07 PM Fri"
   },
   "alert": "Coastal Flood Advisory until Dec 26, noon",
   "days": [
@@ -14,37 +14,37 @@
     "day": "Today",
     "hi": 71,
     "lo": 51,
-    "desc": "Christmas: mostly sunny, 30% chance of rain, mainly after 10 AM"
+    "desc": "Christmas: mostly sunny, 30% chance of light rain"
    },
    {
     "day": "Sat",
     "hi": 71,
-    "lo": 51,
+    "lo": 52,
     "desc": "Sunny"
    },
    {
     "day": "Sun",
-    "hi": 71,
-    "lo": 48,
+    "hi": 72,
+    "lo": 47,
     "desc": "Sunny"
    },
    {
     "day": "Mon",
     "hi": 70,
     "lo": 45,
-    "desc": "Rain, mainly after 4 PM"
+    "desc": "Mostly sunny, then rain likely after 4 PM"
    },
    {
     "day": "Tue",
-    "hi": 63,
+    "hi": 64,
     "lo": 47,
-    "desc": "Rain likely"
+    "desc": "Partly sunny, chance of rain"
    },
    {
     "day": "Wed",
     "hi": 65,
     "lo": 48,
-    "desc": "Rain, breezy"
+    "desc": "Rain and breezy, possible thunderstorm"
    },
    {
     "day": "Thu",
@@ -60,18 +60,18 @@
    "periods": [
     {
      "name": "Christmas Day",
-     "wind": "NNW 5–10 kt, turning W",
-     "seas": "WNW 3 ft at 13 s, wind waves 1–2 ft, chance of rain after 10 AM"
+     "wind": "W around 10 kt",
+     "seas": "WNW 2 ft at 14 s, wind waves around 2 ft, chance of rain"
     },
     {
      "name": "Friday night",
-     "wind": "WNW 5–10 kt, turning NE",
+     "wind": "WNW 5–10 kt, turning NE after midnight",
      "seas": "WNW 3 ft at 14 s, wind waves 1–2 ft"
     },
     {
      "name": "Saturday",
      "wind": "E 5–10 kt, turning WNW",
-     "seas": "W 3 ft at 13 s, wind waves 1 ft or less"
+     "seas": "W 3 ft at 14 s, wind waves 1 ft or less"
     },
     {
      "name": "Saturday night",
@@ -86,7 +86,7 @@
     {
      "name": "Sunday night",
      "wind": "Variable, 5 kt or less",
-     "seas": "W 4 ft, wind waves 1 ft or less"
+     "seas": "W 4–5 ft, wind waves 1 ft or less"
     }
    ],
    "source": "https://forecast.weather.gov/MapClick.php?lat=34.3&lon=-119.75"
@@ -139,16 +139,16 @@
   ],
   "news": [
    {
-    "t": "Doncic is out for today's game against the 76ers with a bruised right quad",
-    "u": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+    "t": "LeBron gets boos, then applause, in his return to L.A. with the 76ers on Christmas",
+    "u": "https://sports.yahoo.com/nba/articles/lebron-james-la-homecoming-gets-222458764.html"
    },
    {
-    "t": "LeBron is listed as probable for his first game against the Lakers since joining Philadelphia; Embiid is out",
-    "u": "https://lakersdaily.com/lakers-get-encouraging-news-on-luka-despite-ruling-him-out-for-christmas-day/"
+    "t": "The Lakers welcomed LeBron back with a tribute video of nearly two minutes",
+    "u": "https://sports.yahoo.com/nba/articles/lakers-pays-tribute-76ers-star-234232414.html"
    },
    {
-    "t": "Grimes and Thiero are cleared to play today, 2 PM on ABC and ESPN",
-    "u": "https://sports.yahoo.com/nba/articles/los-angeles-lakers-announce-injury-071533285.html"
+    "t": "Doncic sat out today with a bruised quad that isn't believed to be serious",
+    "u": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html"
    },
    {
     "t": "Charter and Spectrum SportsNet sue the Lakers over TV rights",
@@ -158,103 +158,25 @@
   "source": "https://www.espn.com/nba/team/schedule/_/name/lal"
  },
  "nba": {
-  "scoresDate": "Wednesday, Dec 23",
+  "scoresDate": "Christmas Day, finals so far",
   "scores": [
    [
-    "Nuggets",
-    132,
-    "Lakers",
-    110
-   ],
-   [
-    "Warriors",
-    109,
-    "Clippers",
-    114
-   ],
-   [
-    "Rockets",
-    124,
-    "76ers",
-    97
-   ],
-   [
-    "Trail Blazers",
-    104,
-    "Celtics",
-    107
-   ],
-   [
     "Spurs",
-    94,
-    "Nets",
-    90
-   ],
-   [
-    "Thunder",
-    108,
-    "Pelicans",
-    98
-   ],
-   [
-    "Timberwolves",
-    104,
-    "Bucks",
-    96
-   ],
-   [
-    "Raptors",
-    104,
-    "Grizzlies",
-    141
-   ],
-   [
-    "Mavericks",
-    117,
-    "Kings",
-    111
-   ],
-   [
-    "Pacers",
-    111,
-    "Suns",
-    82
-   ],
-   [
-    "Jazz",
-    127,
+    93,
     "Knicks",
-    114
+    91
    ],
    [
-    "Bulls",
-    143,
     "Heat",
-    110
-   ],
-   [
-    "Pistons",
-    102,
-    "Hawks",
-    129
-   ],
-   [
-    "Hornets",
-    129,
-    "Magic",
-    114
-   ],
-   [
-    "Cavaliers",
-    125,
-    "Wizards",
-    112
+    85,
+    "Celtics",
+    131
    ]
   ],
   "west": [
    [
     "Spurs",
-    26,
+    27,
     6
    ],
    [
@@ -286,13 +208,13 @@
   "east": [
    [
     "Celtics",
-    22,
+    23,
     8
    ],
    [
     "Heat",
     20,
-    10
+    11
    ],
    [
     "76ers",
@@ -317,34 +239,34 @@
   ],
   "trades": [
    {
-    "t": "DeMar DeRozan is away from the Nuggets, and the two sides may part ways",
-    "u": "https://www.hoopsrumors.com/2026/12/demar-derozan-away-from-nuggets-sides-may-part-ways.html"
+    "t": "DeMar DeRozan and the Nuggets are exploring a split over his smaller role",
+    "u": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role"
    },
    {
-    "t": "The Magic reportedly checked in on Anthony Davis before the season",
+    "t": "Steve Kerr expects the Warriors to trade for help within a month",
+    "u": "https://www.hoopsrumors.com/2026/12/western-notes-curry-warriors-flagg-durant.html"
+   },
+   {
+    "t": "The Heat are a possible landing spot for Zach LaVine after a buyout",
     "u": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html"
    },
    {
     "t": "Karl-Anthony Towns agrees to a four-year, $220 million extension with the Knicks",
     "u": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html"
-   },
-   {
-    "t": "Trade grades: Gordon, Michael Porter Jr. and the season's other big deals",
-    "u": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
    }
   ],
   "news": [
    {
-    "t": "NBA owners unanimously approve an expansion team for Las Vegas",
-    "u": "https://www.hoopsrumors.com/2026/12/nbas-board-of-governors-unanimously-approves-las-vegas-expansion-team.html"
+    "t": "Wembanyama scores 41 as the Spurs edge the Knicks 93-91 in a Finals rematch",
+    "u": "https://www.espn.com/nba/recap/_/gameId/401909097"
    },
    {
-    "t": "Adam Silver calls Seattle the likely next expansion city",
-    "u": "https://www.hoopsrumors.com/2026/12/expansion-relocation-notes-seattle-vegas-louisville-mexico-city.html"
+    "t": "Tatum scores 30 as the Celtics rout the Heat 131-85",
+    "u": "https://www.espn.com/nba/recap/_/gameId/401909098"
    },
    {
-    "t": "Kevin Durant says he is open to patching things up with Nike",
-    "u": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal"
+    "t": "Anthony Edwards is aiming to return from his knee injury in mid-to-late January",
+    "u": "https://www.espn.com/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return"
    }
   ]
  },
@@ -352,120 +274,120 @@
   "note": "Off-season, with one exhibition: the Six Kings Slam in Riyadh, Dec. 27 to 30, with Djokovic, Alcaraz and Zverev. Tour play resumes Jan. 2, and the Australian Open runs Jan. 17 to 31.",
   "news": [
    {
-    "t": "Six Kings Slam: Zverev opens against Ruud, while Djokovic and Alcaraz go straight to the semifinals",
+    "t": "Six Kings Slam explained: why Zverev has 6 million reasons to beat Alcaraz and Djokovic",
     "u": "https://www.tennis365.com/tennis-news/six-kings-slam-who-is-playing-alcaraz-zverev-djokovic"
    },
    {
-    "t": "Fonseca pulls out of Brisbane with a knee injury but still hopes to play the Australian Open",
-    "u": "https://www.tennis365.com/tennis-news/novak-djokovic-vanquisher-injury-setback-error-atp-star-out-australian-open"
-   },
-   {
-    "t": "Draper will skip the Australian Open and start his season in Europe",
+    "t": "Draper will miss the Australian Open but says he has had no injury setback",
     "u": "https://www.tennis365.com/atp-tour/jack-draper-announcement-australian-open-comeback"
    },
    {
-    "t": "Dutch player Guy den Ouden needs open-heart surgery and hopes to return to the tour",
-    "u": "https://www.tennis365.com/tennis-news/didnt-expect-this-atp-star-defiant-message-open-heart-surgery"
+    "t": "Sabalenka promises \"spiciness\" as she and Rybakina battle for No. 1",
+    "u": "https://www.tennis365.com/tennis-news/aryna-sabalenka-bring-spiciness-challenges-elena-rybakina-rankings-agreement"
    },
    {
-    "t": "The racket Carlos Alcaraz uses, and its link to Nadal",
-    "u": "https://www.tennis365.com/atp-tour/what-tennis-racket-does-carlos-alcaraz-use-rafael-nadal"
+    "t": "Five predictions for 2027, including Mirra Andreeva at No. 1",
+    "u": "https://www.tennis365.com/tennis-news/mirra-andreeva-world-no1-alex-ealas-rankings-breakthrough-emma-raducanu"
+   },
+   {
+    "t": "An injury expert warns that tennis's injury crisis could get worse",
+    "u": "https://www.tennis365.com/tennis-features/leading-expert-warns-tennis-injury-crisis-worse-interview-alcaraz-sinner-raducanu"
    }
   ]
  },
  "lithuania": {
   "news": [
    {
-    "t": "Trumpas svarsto, ar imtis karinių veiksmų prieš Kubą",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155014/trumpas-svarsto-ar-imtis-kariniu-veiksmu-pries-kuba",
+    "t": "Suomija: numuštas bepilotis objektas veikiausiai buvo Rusijos raketa",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155078/suomija-numustas-bepilotis-objektas-veikiausiai-buvo-rusijos-raketa",
     "s": "Pasaulyje"
    },
    {
-    "t": "Orai: per Kalėdas sniego nebus – šils iki šešių laipsnių",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3155008/orai-per-kaledas-sniego-nebus-sils-iki-sesiu-laipsniu",
+    "t": "Karas Ukrainoje. Trumpas pažadėjo Ukrainai skirti papildomų raketų „Patriot“",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155004/karas-ukrainoje-trumpas-pazadejo-ukrainai-skirti-papildomu-raketu-patriot",
+    "s": "Pasaulyje"
+   },
+   {
+    "t": "Lietuvos kariuomenė įsigijo pirmuosius šalyje gamintus antžeminius dronus",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3155052/lietuvos-kariuomene-isigijo-pirmuosius-salyje-gamintus-antzeminius-dronus",
     "s": "Lietuvoje"
    },
    {
-    "t": "Karas Ukrainoje. Zelenskis: didelio masto oro atakų kol kas nebuvo",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155004/karas-ukrainoje-zelenskis-didelio-masto-oro-ataku-kol-kas-nebuvo",
+    "t": "Kalėdiniame palaiminime popiežius meldėsi už Gazos Ruožą, Sudaną ir Ukrainą",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155079/kalediniame-palaiminime-popiezius-meldesi-uz-gazos-ruoza-sudana-ir-ukraina",
     "s": "Pasaulyje"
    },
    {
-    "t": "Popiežius viliasi, kad „Kalėdų taika“ pasklis po visą pasaulį",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155011/popiezius-viliasi-kad-kaledu-taika-pasklis-po-visa-pasauli",
-    "s": "Pasaulyje"
+    "t": "Per metus užimtumas Lietuvos darbo rinkoje ūgtelėjo, tačiau iššūkių išliko",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3155085/per-metus-uzimtumas-lietuvos-darbo-rinkoje-ugtelejo-taciau-issukiu-isliko",
+    "s": "Verslas"
    },
    {
-    "t": "Ne tik Adamkus: Lietuvoje daugėja šimtamečių, tarp jų dominuoja moterys",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3155007/ne-tik-adamkus-lietuvoje-daugeja-simtameciu-tarp-ju-dominuoja-moterys",
-    "s": "Lietuvoje"
-   },
-   {
-    "t": "Jake`o Paulo sugrįžimas į bokso ringą baigėsi dar vienu nokautu",
-    "u": "https://www.lrt.lt/naujienos/sportas/10/3155012/jake-o-paulo-sugrizimas-i-bokso-ringa-baigesi-dar-vienu-nokautu",
+    "t": "Įspūdingu sugrįžimu po traumos 2026-uosius pažymėjęs Alekna: pats nesitikėjau",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3155107/ispudingu-sugrizimu-po-traumos-2026-uosius-pazymejes-alekna-pats-nesitikejau",
     "s": "Sportas"
    },
    {
-    "t": "Milijardo vertės ambicija: planuose – 6 eismo juostų automagistralė tarp Vilniaus ir Kauno",
-    "u": "https://www.lrt.lt/naujienos/eismas/7/3152113/milijardo-vertes-ambicija-planuose-6-eismo-juostu-automagistrale-tarp-vilniaus-ir-kauno",
-    "s": "Eismas"
+    "t": "LeBrono pirmosios Kalėdos NBA – nuo dievaičio plakato ant sienos iki dvikovos su juo",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3155090/lebrono-pirmosios-kaledos-nba-nuo-dievaicio-plakato-ant-sienos-iki-dvikovos-su-juo",
+    "s": "Sportas"
    }
   ],
   "source": "https://www.lrt.lt/",
   "politics": [
    {
-    "t": "Seimas padidino mokesčius limonadams: kiek jie pabrangs?",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3152378/lrt-trumpai-seimas-padidino-mokescius-limonadams-kiek-jie-pabrangs",
+    "t": "Nausėda įspėjo dėl biudžeto deficito: priimtinas perspėja dėl ateities",
+    "u": "https://www.tv3.lt/naujiena/naujienos/nauseda-ispejo-del-biudzeto-deficito-priimtinas-perspeja-del-ateities-n1579915",
+    "s": "Prezidentas"
+   },
+   {
+    "t": "Seimo nariai apie Kushnerio ultimatumą susitarti su Rusija: tai tam tikras šantažas",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3155036/seimo-nariai-apie-kushnerio-ultimatuma-susitarti-su-rusija-tai-tam-tikras-santazas",
     "s": "Seimas"
    },
    {
-    "t": "EBU reiškia susirūpinimą dėl LRT tarybos noro atleisti vadovę, ragina užtikrinti skaidrumą",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3154134/ebu-reiskia-susirupinima-del-lrt-tarybos-noro-atleisti-vadove-ragina-uztikrinti-skaidruma",
-    "s": "Lietuvoje"
-   },
-   {
-    "t": "Linkevičius apie taikos derybas: nereikėtų amerikiečiams patikėti toliau joms vadovauti",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3153471/linkevicius-apie-taikos-derybas-nereiketu-amerikieciams-patiketi-toliau-joms-vadovauti",
-    "s": "Užsienio politika"
-   },
-   {
-    "t": "Dubnikovas: bijau, kad 2027 m. sulauksime mokesčių didinimo",
-    "u": "https://www.lrt.lt/radioteka/irasas/2000965029/dubnikovas-bijau-kad-2027-m-sulauksime-mokesciu-didinimo",
+    "t": "Valdantieji apkarpė milijardinį Šeimos paketą: paaiškėjo, kokios išmokos didės kitąmet",
+    "u": "https://www.tv3.lt/naujiena/naujienos/valdantieji-apkarpe-milijardini-seimos-paketa-paaiskejo-kokios-ismokos-dides-kitamet-n1579848",
     "s": "Biudžetas"
    },
    {
-    "t": "Adomas Klimantas. 2027 m. biudžetas: puota „Titanike“?",
-    "u": "https://www.lrt.lt/naujienos/nuomones/3/3152235/adomas-klimantas-2027-m-biudzetas-puota-titanike",
-    "s": "Nuomonė"
+    "t": "Prezidentas perspėjo Vakarus: pataikavimas Putinui gali turėti pavojingų pasekmių",
+    "u": "https://www.tv3.lt/naujiena/lietuva/prezidentas-perspejo-vakarus-pataikavimas-putinui-gali-tureti-pavojingu-pasekmiu-n1579909",
+    "s": "Užsienio politika"
    },
    {
-    "t": "JAV ambasadoriumi Lietuvoje taps Keithas Noreika",
-    "u": "https://www.lrt.lt/naujienos/lrt-paprastai/69/3153097/jav-ambasadoriumi-lietuvoje-taps-keithas-noreika",
-    "s": "Diplomatija"
+    "t": "Kučynskis apie diplomatų susitikimą: svarbu, kad kontaktai liktų techninio lygmens",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3155091/kucynskis-apie-diplomatu-susitikima-svarbu-kad-kontaktai-liktu-techninio-lygmens",
+    "s": "Užsienio politika"
+   },
+   {
+    "t": "Nausėda prabilo apie įsilaužimus į kariuomenės serverius: tai gali būti ne pabaiga",
+    "u": "https://www.tv3.lt/naujiena/lietuva/nauseda-prabilo-apie-isilauzimus-i-kariuomenes-serverius-tai-gali-buti-ne-pabaiga-n1579910",
+    "s": "Gynyba"
    }
   ]
  },
  "music": {
   "rock": [
    {
-    "t": "The 20 best-selling rock albums of 2026",
-    "u": "https://ultimateclassicrock.com/2026-best-selling-rock-albums/"
+    "t": "Jethro Tull will make nearly 30 stops in 9 countries on its 2027 tour",
+    "u": "https://ultimateclassicrock.com/jethro-tull-2027-tour-dates/"
    },
    {
-    "t": "Yes, the members of Rush try to make each other screw up onstage",
-    "u": "https://ultimateclassicrock.com/rush-onstage-screw-ups/"
+    "t": "Bill Ward recalls the \"audacity\" of auditioning Tony Iommi before Black Sabbath",
+    "u": "https://ultimateclassicrock.com/bill-ward-audacity-audition-tony-iommi/"
    },
    {
-    "t": "Blue Oyster Cult adds more than half a dozen shows to its 2027 tour",
-    "u": "https://ultimateclassicrock.com/blue-oyster-cult-expands-2027-tour/"
+    "t": "Grand Funk Railroad adds 10 new dates to its Closer to Home tour",
+    "u": "https://ultimateclassicrock.com/grand-funk-railroad-2027-tour/"
    },
    {
-    "t": "Paul McCartney names his dream Christmas dinner companions",
-    "u": "https://ultimateclassicrock.com/paul-mccartney-chirstmas-dinner-companions/"
+    "t": "60 years ago: the Who mix things up on \"A Quick One\"",
+    "u": "https://ultimateclassicrock.com/the-who-a-quick-one/"
    },
    {
-    "t": "50 years ago: the Eagles explore paradise lost on \"Hotel California\"",
-    "u": "https://ultimateclassicrock.com/eagles-hotel-california-album/"
+    "t": "2026 in review: rock's biggest comebacks and reunions",
+    "u": "https://ultimateclassicrock.com/rock-comebacks-and-reunions-2026/"
    }
   ],
   "blues": [
@@ -474,16 +396,16 @@
     "u": "https://www.americanbluesscene.com/2026/12/bill-ferris-from-gravel-springs-to-the-world-the-reach-of-hill-country-blues/"
    },
    {
+    "t": "The history behind Mississippi Hill Country blues, with Dr. John Shaw",
+    "u": "https://www.americanbluesscene.com/2026/12/the-history-behind-mississippi-hill-country-blues-an-interview-with-dr-john-shaw/"
+   },
+   {
+    "t": "Zach Avery on chasing the big live sound in Chicago blues",
+    "u": "https://www.americanbluesscene.com/2026/12/zach-avery-on-chasing-the-big-live-sound-and-finding-his-place-in-chicago-blues/"
+   },
+   {
     "t": "How the harmonica became the \"blues harp\"",
     "u": "https://www.americanbluesscene.com/2026/12/language-of-the-blues-how-the-harmonica-became-the-blues-harp/"
-   },
-   {
-    "t": "Billy Gibbons' Pearly Gates inspires two new Gibson Les Paul models",
-    "u": "https://www.americanbluesscene.com/2026/11/billy-gibbons-pearly-gates-two-new-gibson-les-paul-models-released/"
-   },
-   {
-    "t": "Morgan Freeman brings the blues to the symphony",
-    "u": "https://www.americanbluesscene.com/2026/11/morgan-freeman-brings-the-blues-to-the-symphony/"
    }
   ],
   "shows": [
@@ -630,6 +552,14 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-wolf-island-hood/p5UCAEwoSapYNUBZePUGXL"
    },
    {
+    "t": "Snap-on 3-piece rolling tool box, 55\" tall",
+    "p": 600,
+    "est": 3500,
+    "why": "Pro-grade boxes in very good shape, and the drawers slide smoothly",
+    "loc": "Oxnard",
+    "u": "https://www.craigslist.org/view/d/oxnard-piece-rolling-snap-on-tool-box/3XP4tVqL4GsdnCVXQMsPJ2"
+   },
+   {
     "t": "Power tool bundle: 10\" table saw, belt sander, Skilsaw, 2 drills",
     "p": 100,
     "est": 450,
@@ -646,12 +576,12 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-ingersoll-rand-impact-gun/vqkKEdGdjkvG7QTvnGwRWJ"
    },
    {
-    "t": "Omar Insert C hinge boring machine",
-    "p": 100,
-    "est": null,
-    "why": "Pro cabinet-shop machine for Euro hinges, listed in excellent condition",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-euro-hinge-boring-macine/gtSRzuUwiMJPU2ASLCGtvy"
+    "t": "Craftsman router table with fence and guides",
+    "p": 50,
+    "est": 150,
+    "why": "Like new, with the hardware and original box",
+    "loc": "Goleta",
+    "u": "https://www.craigslist.org/view/d/goleta-router-table-craftsman-router/8mykXMN67zgBiDun4HXc3h"
    },
    {
     "t": "DeWalt and Milwaukee tool bundle: 2 cordless kits, 3 right-angle drills, socket sets",
@@ -662,20 +592,20 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-tools/j7MRso3qsDNkQjVyZcZqf3"
    },
    {
-    "t": "Milwaukee ProPex expansion tool with 1/2\" to 1\" heads",
-    "p": 300,
-    "est": 600,
-    "why": "For PEX plumbing; good condition, in a Packout box",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-milwaukee-propex/7mQbaysKhDDHxVzXQ86aXu"
-   },
-   {
     "t": "Ridgid 12\" miter saw with portable stand",
     "p": 300,
     "est": 650,
     "why": "Excellent shape, used on a few small projects",
     "loc": "Santa Barbara",
     "u": "https://www.craigslist.org/view/d/santa-barbara-ridgid-12-ms1290lza-miter/7tjH4u7PgRxEBiuk47RVNT"
+   },
+   {
+    "t": "Milwaukee ProPex expansion tool with 1/2\" to 1\" heads",
+    "p": 300,
+    "est": 600,
+    "why": "For PEX plumbing; good condition, in a Packout box",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-milwaukee-propex/7mQbaysKhDDHxVzXQ86aXu"
    },
    {
     "t": "DeWalt brushless drill, model DCD777, brand new",
@@ -686,20 +616,12 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-dewalt-new-brushless-drill/9Qmr9eHUZs47jAokrF2Xnb"
    },
    {
-    "t": "Rockler T-track table and large stand",
-    "p": 230,
-    "est": 425,
-    "why": "Top is like new and sells for $290 on its own",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-rockler-track-table-and/vVJuU7HR8Lvho5ZSWqhAms"
-   },
-   {
-    "t": "Sears Craftsman radial arm saw",
-    "p": 50,
+    "t": "Honda EX650 portable generator, 650 watts",
+    "p": 400,
     "est": null,
-    "why": "Good condition, and the seller can deliver",
-    "loc": "Goleta",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-sears-craftsman-radial/m1wbM2eUppHbZEQ8nvzegp"
+    "why": "Excellent condition, with new carburetor parts, fuel lines and starter rope",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-honda-ex650-generator/8s99pRJi4qeLF931YGq3Nb"
    }
   ]
  },
@@ -716,31 +638,43 @@
     "them": 96,
     "result": "L"
    },
-   "coach": "Darius Songaila takes over as head coach; Mantas Šernius goes back to assistant.",
+   "coach": "Darius Songaila makes his debut as head coach Saturday, Dec 26, in a Lithuanian league game at Jonava (6:50 AM PT).",
    "next": [
     {
      "date": "Tue, Dec 29",
      "opp": "Partizan",
      "home": false,
      "time": "11:45 AM PT"
+    },
+    {
+     "date": "Thu, Jan 7",
+     "opp": "Paris",
+     "home": true,
+     "time": "10:00 AM PT"
+    },
+    {
+     "date": "Tue, Jan 12",
+     "opp": "ASVEL",
+     "home": false,
+     "time": "11:00 AM PT"
     }
    ],
    "news": [
     {
-     "t": "Valencia wins 96-89 in Kaunas, ending Žalgiris's winning streak just before Songaila takes over",
+     "t": "Songaila signs through summer 2028 and says taking the job was not a hard decision",
+     "u": "https://zalgiris.lt/naujienos/zalgirio-vyriausiuoju-treneriu-tapes-d-songaila-sprendimas-nebuvo-sunkus"
+    },
+    {
+     "t": "Songaila is already in Kaunas, with his first practice set for Christmas Day",
+     "u": "https://kaunas.kasvyksta.lt/sportas/d-songailai-jau-kaune-pirmoji-treniruote-per-sv-kaledas"
+    },
+    {
+     "t": "Valančiūnas after the Valencia loss: \"We played to the end\"",
+     "u": "https://zalgiris.lt/naujienos/j-valanciunas-po-pralaimejimo-valencia-basket-zaideme-iki-galo"
+    },
+    {
+     "t": "Valencia wins 96-89 in Kaunas, ending Žalgiris's winning streak",
      "u": "https://www.lrt.lt/naujienos/sportas/10/3153408/pries-songailos-atvykima-nutrukusi-zalgirieciu-pergaliu-serija-eurolygoje"
-    },
-    {
-     "t": "Žalgiris holds off Hapoel Tel Aviv in a thriller in Sofia",
-     "u": "https://www.eurohoops.net/en/euroleague/2051472/euroleague-roundup-zalgiris-holds-off-hapoel-in-sofia-thriller/"
-    },
-    {
-     "t": "Žalgirio Arena sells out for a EuroLeague game for the 50th time in a row",
-     "u": "https://www.lrt.lt/naujienos/sportas/10/3151438/serija-tesiasi-zalgirio-arena-eurolygos-rungtynese-bus-sausakimsa-50-a-karta-is-eiles"
-    },
-    {
-     "t": "Lekšas weighs in on Songaila and the coaching change",
-     "u": "https://www.tv3.lt/naujiena/sportas/sfairopoulo-nora-pagarsines-leksas-ivertino-songaila-didelis-zalgirio-avansas-n1579268"
     }
    ]
   },
