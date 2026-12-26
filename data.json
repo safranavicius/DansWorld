@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:58:35-08:00",
+ "updated": "2026-12-25T18:02:33-08:00",
  "weather": {
   "now": {
    "temp": 66,
@@ -93,31 +93,25 @@
   }
  },
  "lakers": {
-  "record": "23-7",
+  "record": "23-8",
   "standing": "2nd in the West",
   "last": {
-   "date": "Wed, Dec 23",
-   "opp": "Nuggets",
+   "date": "Fri, Dec 25",
+   "opp": "76ers",
    "home": true,
-   "us": 110,
-   "them": 132,
+   "us": 104,
+   "them": 126,
    "result": "L"
   },
   "recent": [
    "L",
-   "W",
+   "L",
    "W",
    "W",
    "W",
    "W"
   ],
   "next": [
-   {
-    "date": "Fri, Dec 25",
-    "opp": "76ers",
-    "home": true,
-    "time": "2:00 PM PT"
-   },
    {
     "date": "Sun, Dec 27",
     "opp": "Grizzlies",
@@ -135,9 +129,19 @@
     "opp": "Pelicans",
     "home": false,
     "time": "5:00 PM PT"
+   },
+   {
+    "date": "Sat, Jan 2",
+    "opp": "Bulls",
+    "home": false,
+    "time": "5:00 PM PT"
    }
   ],
   "news": [
+   {
+    "t": "LeBron and the 76ers beat the Luka-less Lakers 126-104 on Christmas",
+    "u": "https://www.espn.com/nba/recap?gameId=401909099"
+   },
    {
     "t": "LeBron gets boos, then applause, in his return to L.A. with the 76ers on Christmas",
     "u": "https://sports.yahoo.com/nba/articles/lebron-james-la-homecoming-gets-222458764.html"
@@ -149,16 +153,12 @@
    {
     "t": "Doncic sat out today with a bruised quad that isn't believed to be serious",
     "u": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html"
-   },
-   {
-    "t": "Charter and Spectrum SportsNet sue the Lakers over TV rights",
-    "u": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
    }
   ],
   "source": "https://www.espn.com/nba/team/schedule/_/name/lal"
  },
  "nba": {
-  "scoresDate": "Christmas Day, finals so far",
+  "scoresDate": "Christmas Day (Thunder–Timberwolves and Nuggets–Warriors still to finish)",
   "scores": [
    [
     "Spurs",
@@ -171,6 +171,12 @@
     85,
     "Celtics",
     131
+   ],
+   [
+    "76ers",
+    126,
+    "Lakers",
+    104
    ]
   ],
   "west": [
@@ -182,7 +188,7 @@
    [
     "Lakers",
     23,
-    7
+    8
    ],
    [
     "Rockets",
@@ -218,7 +224,7 @@
    ],
    [
     "76ers",
-    19,
+    20,
     11
    ],
    [
