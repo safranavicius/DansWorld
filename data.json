@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-26T03:57:24-08:00",
+ "updated": "2026-12-26T15:57:18-08:00",
  "weather": {
   "now": {
-   "temp": 56,
-   "desc": "Mostly clear",
-   "wind": "NE 3 mph",
-   "humidity": 76,
-   "observed": "3:07 AM Sat"
+   "temp": 69,
+   "desc": "Sunny",
+   "wind": "WSW 5 mph",
+   "humidity": 50,
+   "observed": "3:07 PM Sat"
   },
-  "alert": "Coastal Flood Advisory until noon today, Dec 26",
+  "alert": "",
   "days": [
    {
     "day": "Today",
     "hi": 68,
-    "lo": 52,
-    "desc": "Sunny"
+    "lo": 48,
+    "desc": "Sunny, then mostly clear tonight"
    },
    {
     "day": "Sun",
     "hi": 71,
-    "lo": 48,
+    "lo": 49,
     "desc": "Sunny"
    },
    {
     "day": "Mon",
     "hi": 70,
     "lo": 45,
-    "desc": "Rain, mainly after 4 PM"
+    "desc": "Rain starting mid-afternoon"
    },
    {
     "day": "Tue",
-    "hi": 64,
-    "lo": 47,
-    "desc": "Mostly cloudy, rain likely after 4 PM"
+    "hi": 63,
+    "lo": 46,
+    "desc": "Partly sunny, rain likely after 4 PM"
    },
    {
     "day": "Wed",
     "hi": 65,
     "lo": 48,
-    "desc": "Rain and breezy"
+    "desc": "Rain and breezy, maybe a thunderstorm"
    },
    {
     "day": "Thu",
-    "hi": 65,
+    "hi": 64,
     "lo": 45,
-    "desc": "Rain and breezy"
+    "desc": "Rain and breezy, maybe a thunderstorm"
    },
    {
     "day": "Fri",
-    "hi": 62,
+    "hi": 61,
     "lo": null,
     "desc": "New Year's Day: rain"
    }
@@ -59,19 +59,19 @@
    "advisory": "",
    "periods": [
     {
-     "name": "Saturday",
-     "wind": "NE 5–10 kt, turning SSW in the morning",
-     "seas": "W 3 ft at 13 s, wind waves 1 ft or less"
+     "name": "This afternoon",
+     "wind": "W around 10 kt",
+     "seas": "W 4 ft at 14 s, wind waves around 1 ft"
     },
     {
-     "name": "Saturday night",
+     "name": "Tonight",
      "wind": "WNW 5–10 kt",
-     "seas": "W 3 ft at 14 s, wind waves around 2 ft"
+     "seas": "WNW 3–4 ft at 14 s, wind waves around 2 ft"
     },
     {
      "name": "Sunday",
-     "wind": "Variable, 5 kt or less",
-     "seas": "W 4 ft at 12 s, wind waves 1 ft or less"
+     "wind": "N 5–10 kt, turning W in the morning",
+     "seas": "W 4 ft at 13 s, wind waves 1 ft or less"
     },
     {
      "name": "Sunday night",
@@ -80,13 +80,13 @@
     },
     {
      "name": "Monday",
-     "wind": "E 10–15 kt, turning SSW in the afternoon",
-     "seas": "W 4 ft, wind waves 1–2 ft, rain after 4 PM"
+     "wind": "E 5–15 kt, turning SSW in the afternoon",
+     "seas": "W 4 ft, wind waves 1–2 ft"
     },
     {
      "name": "Monday night",
-     "wind": "WNW 5–10 kt",
-     "seas": "W 4 ft, wind waves 1–2 ft, rain before 10 PM"
+     "wind": "NW around 10 kt",
+     "seas": "W 5 ft, wind waves 1–2 ft"
     }
    ],
    "source": "https://forecast.weather.gov/MapClick.php?lat=34.3&lon=-119.75"
@@ -139,20 +139,20 @@
   ],
   "news": [
    {
+    "t": "Redick on the bench problem: the Lakers were outscored by 42 points over six games with Walker Kessler sitting",
+    "u": "https://lakersdaily.com/jj-redick-on-the-lakers-struggles-when-walker-kessler-sits-as-troubling-trend-continues/"
+   },
+   {
+    "t": "Redick says Bronny James has earned his trust and hints at changes to the rotation",
+    "u": "https://lakersdaily.com/jj-redick-hints-at-bigger-role-for-bronny-james-after-back-to-back-lakers-losses/"
+   },
+   {
     "t": "LeBron has 24 points and 12 rebounds as the 76ers beat the Lakers 126-104 in his L.A. return",
     "u": "https://www.westhawaiitoday.com/2026/12/26/sports/lebron-james-shines-in-his-la-return-sending-luka-less-lakers-to-christmas-loss/"
    },
    {
-    "t": "LeBron and Bronny become the first father and son to face each other in an NBA game",
-    "u": "https://www.hoopsrumors.com/2026/12/lebron-james-faces-bronny-in-successful-return-to-l-a.html"
-   },
-   {
     "t": "Doncic is day-to-day: tests on his bruised quad showed no structural damage, and he also has the flu",
     "u": "https://lakersdaily.com/jj-redick-says-lakers-ended-up-getting-imaging-done-on-luka-doncics-quad/"
-   },
-   {
-    "t": "Charter and Spectrum SportsNet sue the Lakers over TV rights",
-    "u": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
    }
   ],
   "source": "https://www.espn.com/nba/team/schedule/_/name/lal"
@@ -289,89 +289,89 @@
   ]
  },
  "tennis": {
-  "note": "Off-season, with one exhibition: the Six Kings Slam in Riyadh starts Sunday, Dec. 27, with Zverev vs. Ruud and Medvedev vs. Musetti. Alcaraz and Djokovic wait in the semifinals. Tour play resumes Jan. 2, and the Australian Open runs Jan. 17 to 31.",
+  "note": "Off-season, with one exhibition: the Six Kings Slam in Riyadh starts tomorrow, Sunday, Dec. 27, with Medvedev vs. Musetti at 8:30 AM PT, then Zverev vs. Ruud. Alcaraz and Djokovic wait in Monday's semifinals, and the final is Wednesday. Tour play resumes Jan. 2, and the Australian Open runs Jan. 17 to 31.",
   "news": [
+   {
+    "t": "Six Kings Slam preview: Medvedev faces Musetti and Zverev plays Ruud on Sunday",
+    "u": "https://www.vavel.com/en/more-sport/2026/12/26/tennis/1285196-six-kings-slam-quarter-finals-preview.html"
+   },
    {
     "t": "Tennis365's own year-end rankings put Alcaraz at No. 1 and Zverev at No. 3",
     "u": "https://www.tennis365.com/tennis-news/carlos-alcaraz-world-no1-jannik-sinner-alexander-zverev-rankings"
-   },
-   {
-    "t": "Six Kings Slam: why Zverev has 6 million reasons to beat Alcaraz and Djokovic",
-    "u": "https://www.tennis365.com/tennis-news/six-kings-slam-who-is-playing-alcaraz-zverev-djokovic"
    },
    {
     "t": "Draper will miss the Australian Open but says he has had no injury setback",
     "u": "https://www.tennis365.com/atp-tour/jack-draper-announcement-australian-open-comeback"
    },
    {
-    "t": "Sinner posts a two-word message that seems to answer the injury talk",
-    "u": "https://www.tennis365.com/atp-tour/jannik-sinner-injury-comeback-message-instagram"
+    "t": "2027 predictions: Mirra Andreeva at No. 1 and a rankings breakthrough for Alex Eala",
+    "u": "https://www.tennis365.com/tennis-news/mirra-andreeva-world-no1-alex-ealas-rankings-breakthrough-emma-raducanu"
    },
    {
-    "t": "Sabalenka opens up about her struggles and a new approach for 2027",
-    "u": "https://www.tennis365.com/tennis-news/suffer-six-months-aryna-sabalenka-struggles-new-approach-2027"
+    "t": "Sabalenka promises \"spiciness\" as she takes on Rybakina",
+    "u": "https://www.tennis365.com/tennis-news/aryna-sabalenka-bring-spiciness-challenges-elena-rybakina-rankings-agreement"
    }
   ]
  },
  "lithuania": {
   "news": [
    {
-    "t": "Karas Ukrainoje. Vos pasibaigus Kalėdų paliauboms, Rusija atakavo Kyjivą",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3156005/karas-ukrainoje-vos-pasibaigus-kaledu-paliauboms-rusija-atakavo-kyjiva",
+    "t": "Karas Ukrainoje. Zelenskis: Rusija kaupia raketas didelei atakai metų gale",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3156005/karas-ukrainoje-zelenskis-rusija-kaupia-raketas-didelei-atakai-metu-gale",
     "s": "Pasaulyje"
    },
    {
-    "t": "Penktadienį Rusijos karinis orlaivis įtariamas pažeidęs Suomijos oro erdvę",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155166/penktadieni-rusijos-karinis-orlaivis-itariamas-pazeides-suomijos-oro-erdve",
+    "t": "Lenkijos naikintuvai virš Baltijos jūros perėmė Rusijos žvalgybinį lėktuvą",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3156083/lenkijos-naikintuvai-virs-baltijos-juros-pereme-rusijos-zvalgybini-lektuva",
     "s": "Pasaulyje"
    },
    {
-    "t": "Suomijos pareigūnai: numušta Rusijos raketa skrido link ginklų sandėlio",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155078/suomijos-pareigunai-numusta-rusijos-raketa-skrido-link-ginklu-sandelio",
-    "s": "Pasaulyje"
-   },
-   {
-    "t": "Lietuvoje stiprinama fizinė infrastruktūra: kai kurie objektai atsidurs sarkofaguose",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3155128/lietuvoje-stiprinama-fizine-infrastruktura-kai-kurie-objektai-atsidurs-sarkofaguose",
-    "s": "Verslas"
-   },
-   {
-    "t": "ECB raginant turėti grynųjų, saugumo ekspertas sako – Lietuva atakas patiria nuolatos",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3155118/ecb-raginant-tureti-grynuju-saugumo-ekspertas-sako-lietuva-atakas-patiria-nuolatos",
-    "s": "Verslas"
-   },
-   {
-    "t": "Lietuvoje užfiksavus lokio žiemojimo vietą, specialistai neatmeta, kad jų būta ir anksčiau",
-    "u": "https://www.lrt.lt/naujienos/laisvalaikis/13/3155122/lietuvoje-uzfiksavus-lokio-ziemojimo-vieta-specialistai-neatmeta-kad-ju-buta-ir-anksciau",
+    "t": "Skundų dėl aptarnavimo ne lietuvių kalba šiemet sulaukta keturiskart daugiau nei pernai",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3156011/skundu-del-aptarnavimo-ne-lietuviu-kalba-siemet-sulaukta-keturiskart-daugiau-nei-pernai",
     "s": "Lietuvoje"
    },
    {
-    "t": "Dominavimas: Tatumo vedama „Celtics“ beveik pusšimčiu taškų sutriuškino „Heat“ ekipą",
-    "u": "https://www.lrt.lt/naujienos/sportas/10/3155167/dominavimas-tatumo-vedama-celtics-beveik-pussimciu-tasku-sutriuskino-heat-ekipa",
+    "t": "Kitąmet planuojama baigti tvarkyti Gedimino kalno dalį, antro etapo pradžia neaiški",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3156047/kitamet-planuojama-baigti-tvarkyti-gedimino-kalno-dali-antro-etapo-pradzia-neaiski",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Siuvimo pramonė traukiasi iš Lietuvos: „Lelijos“ vadovė nemato perspektyvų",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3144488/siuvimo-pramone-traukiasi-is-lietuvos-lelijos-vadove-nemato-perspektyvu",
+    "s": "Verslas"
+   },
+   {
+    "t": "Orai: nedidelis lietus taps įžanga į savaitę su šlapdriba",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3156008/orai-nedidelis-lietus-taps-izanga-i-savaite-su-slapdriba",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Pirmoje LeBrono ir sūnaus Bronny dvikovoje pergalę šventė „76ers“",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3156010/pirmoje-lebrono-ir-sunaus-bronny-dvikovoje-pergale-svente-76ers",
     "s": "Sportas"
    }
   ],
   "source": "https://www.lrt.lt/",
   "politics": [
    {
+    "t": "Premjeras: pavasarį gali tekti priimti nepopuliarius politinius sprendimus",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3156087/premjeras-pavasari-gali-tekti-priimti-nepopuliarius-politinius-sprendimus",
+    "s": "Vyriausybė"
+   },
+   {
+    "t": "M. Sinkevičius: žiniasklaidos skelbiami karių skaičiai Kaliningrade gerokai perdėti",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3156092/m-sinkevicius-ziniasklaidos-skelbiami-kariu-skaiciai-kaliningrade-gerokai-perdeti",
+    "s": "Gynyba"
+   },
+   {
+    "t": "Seimas nusprendė: atskleidė, kam bus skirti 2029-ieji",
+    "u": "https://www.tv3.lt/naujiena/lietuva/seimas-nusprende-atskleide-kam-bus-skirti-2029-ieji-n1579976",
+    "s": "Seimas"
+   },
+   {
     "t": "Prezidentas: JAV strategija pamaloninti Maskvą gali padaryti Putiną visiškai nebesukalbamą",
     "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3155130/prezidentas-jav-strategija-pamaloninti-maskva-gali-padaryti-putina-visiskai-nebesukalbama",
     "s": "Prezidentas"
-   },
-   {
-    "t": "Auštrevičius apie „Pagaminta Europoje“: pasigenda Ukrainos įtraukimo",
-    "u": "https://www.tv3.lt/naujiena/lietuva/austrevicius-apie-pagaminta-europoje-pasigenda-ukrainos-itraukimo-n1579977",
-    "s": "Užsienio politika"
-   },
-   {
-    "t": "Budrys: incidentas Suomijoje dar kartą parodė Rusijos keliamą grėsmę",
-    "u": "https://www.tv3.lt/naujiena/lietuva/budrys-incidentas-suomijoje-dar-karta-parode-rusijos-keliama-gresme-n1579875",
-    "s": "Užsienio politika"
-   },
-   {
-    "t": "Dėl svarstymų atleisti LRT vadovę šaukiamas neeilinis Seimo Kultūros komiteto posėdis",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3154085/del-svarstymu-atleisti-lrt-vadove-saukiamas-neeilinis-seimo-kulturos-komiteto-posedis",
-    "s": "Seimas"
    },
    {
     "t": "Nausėda įspėjo dėl biudžeto deficito: priimtinas perspėja dėl ateities",
@@ -379,9 +379,9 @@
     "s": "Biudžetas"
    },
    {
-    "t": "Nausėda prabilo apie įsilaužimus į kariuomenės serverius: tai gali būti ne pabaiga",
-    "u": "https://www.tv3.lt/naujiena/lietuva/nauseda-prabilo-apie-isilauzimus-i-kariuomenes-serverius-tai-gali-buti-ne-pabaiga-n1579910",
-    "s": "Gynyba"
+    "t": "Budrys: incidentas Suomijoje dar kartą parodė Rusijos keliamą grėsmę",
+    "u": "https://www.tv3.lt/naujiena/lietuva/budrys-incidentas-suomijoje-dar-karta-parode-rusijos-keliama-gresme-n1579875",
+    "s": "Užsienio politika"
    }
   ]
  },
@@ -392,20 +392,20 @@
     "u": "https://ultimateclassicrock.com/blue-oyster-cult-expands-2027-tour/"
    },
    {
-    "t": "Rush say they really do try to make each other mess up onstage",
-    "u": "https://ultimateclassicrock.com/rush-onstage-screw-ups/"
+    "t": "Jethro Tull will make nearly 30 stops in nine countries on its 2027 tour",
+    "u": "https://ultimateclassicrock.com/jethro-tull-2027-tour-dates/"
    },
    {
-    "t": "The 20 best-selling rock albums of 2026",
-    "u": "https://ultimateclassicrock.com/2026-best-selling-rock-albums/"
-   },
-   {
-    "t": "Paul McCartney names his dream Christmas dinner guests",
-    "u": "https://ultimateclassicrock.com/paul-mccartney-chirstmas-dinner-companions/"
+    "t": "Grand Funk Railroad adds 10 new dates to its Closer to Home tour",
+    "u": "https://ultimateclassicrock.com/grand-funk-railroad-2027-tour/"
    },
    {
     "t": "Bill Ward recalls the \"audacity\" of auditioning Tony Iommi before Black Sabbath",
     "u": "https://ultimateclassicrock.com/bill-ward-audacity-audition-tony-iommi/"
+   },
+   {
+    "t": "Rush say they really do try to make each other mess up onstage",
+    "u": "https://ultimateclassicrock.com/rush-onstage-screw-ups/"
    }
   ],
   "blues": [
@@ -414,16 +414,16 @@
     "u": "https://www.americanbluesscene.com/2026/12/bill-ferris-from-gravel-springs-to-the-world-the-reach-of-hill-country-blues/"
    },
    {
+    "t": "Hear Brother Dege's \"Hard Time Killing Floor,\" from an album released after his death",
+    "u": "https://www.americanbluesscene.com/2026/12/brother-deges-hard-time-killing-floor-exclusive-premiere-from-posthumous-album/"
+   },
+   {
     "t": "The history behind Mississippi Hill Country blues, with Dr. John Shaw",
     "u": "https://www.americanbluesscene.com/2026/12/the-history-behind-mississippi-hill-country-blues-an-interview-with-dr-john-shaw/"
    },
    {
-    "t": "Zach Avery on chasing the big live sound in Chicago blues",
-    "u": "https://www.americanbluesscene.com/2026/12/zach-avery-on-chasing-the-big-live-sound-and-finding-his-place-in-chicago-blues/"
-   },
-   {
-    "t": "Hear Brother Dege's \"Hard Time Killing Floor,\" from an album released after his death",
-    "u": "https://www.americanbluesscene.com/2026/12/brother-deges-hard-time-killing-floor-exclusive-premiere-from-posthumous-album/"
+    "t": "How the harmonica became the \"blues harp\"",
+    "u": "https://www.americanbluesscene.com/2026/12/language-of-the-blues-how-the-harmonica-became-the-blues-harp/"
    }
   ],
   "shows": [
@@ -486,7 +486,7 @@
   ]
  },
  "fishing": {
-  "headline": "The Dolphin brought in 57 yellowfin up to 40 lb out of San Diego on Christmas Eve; Santa Barbara's last trips on Dec 23 came home with lingcod limits",
+  "headline": "Tuna today out of San Diego: the Sea Watch brought in 30 yellowfin for 30 anglers. Santa Barbara's latest reports, from Dec 23, had lingcod limits",
   "sb": {
    "title": "Santa Barbara & the Channel Islands",
    "reports": [
@@ -522,6 +522,14 @@
    "title": "San Diego",
    "reports": [
     {
+     "date": "Dec 26",
+     "boat": "Sea Watch",
+     "where": "Seaforth Sportfishing",
+     "trip": "Full day",
+     "anglers": 30,
+     "catch": "30 yellowfin tuna"
+    },
+    {
      "date": "Dec 24",
      "boat": "Dolphin",
      "where": "Fisherman's Landing",
@@ -530,12 +538,12 @@
      "catch": "57 yellowfin tuna (up to 40 lb)"
     },
     {
-     "date": "Dec 24",
+     "date": "Dec 26",
      "boat": "New Seaforth",
      "where": "Seaforth Sportfishing",
      "trip": "1/2 day",
-     "anglers": 41,
-     "catch": "100 bonito, 11 yellowtail, 2 skipjack, 1 calico bass"
+     "anglers": 52,
+     "catch": "93 bonito, 2 yellowtail"
     },
     {
      "date": "Dec 24",
@@ -544,18 +552,10 @@
      "trip": "1/2 day",
      "anglers": 21,
      "catch": "44 bonito, 18 whitefish, 12 sand bass, 2 yellowtail, 1 barracuda"
-    },
-    {
-     "date": "Dec 24",
-     "boat": "Patriot",
-     "where": "H&M Landing",
-     "trip": "1/2 day twilight",
-     "anglers": 9,
-     "catch": "22 spiny lobster kept, 108 released"
     }
    ],
-   "tip": "The Royal Star leaves Dec 27 on a three-day trip, and the Dolphin is taking bookings for the coming week. Fisherman's Landing suggests 25, 40 and 50 lb outfits.",
-   "source": "https://sportfishingreport.com/landings/fishermans-landing.php"
+   "tip": "The Royal Star leaves tomorrow, Dec 27, on a three-day trip, and the Dolphin is taking bookings for the coming week. Fisherman's Landing suggests 25, 40 and 50 lb outfits.",
+   "source": "https://sportfishingreport.com/landings/seaforth-sportfishing.php"
   }
  },
  "craigslist": {
@@ -610,12 +610,20 @@
     "u": "https://www.craigslist.org/view/d/goleta-router-table-craftsman-router/8mykXMN67zgBiDun4HXc3h"
    },
    {
-    "t": "Atlas Power King jointer with motor",
+    "t": "Husky 6-foot heavy-duty workbench with vise",
+    "p": 150,
+    "est": 400,
+    "why": "Butcher-block top, steel frame, adjustable legs, vise already mounted",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-husky-foot-heavy-duty/7pJjw5BaGVsdJ6ryWH22fT"
+   },
+   {
+    "t": "Excelsior 5-speed mini wood lathe",
     "p": 100,
     "est": null,
-    "why": "Works, with only surface rust after 10 years of sitting",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-atlas-power-king-jointer/hN7RKKBQneYzipmRQACCjD"
+    "why": "Cast iron, 1/2 HP, turns up to about 10 inches; listed in good condition",
+    "loc": "Carpinteria",
+    "u": "https://www.craigslist.org/view/d/carpinteria-excelsior-variable-speed/17ALhfVU2hwRrAquXpB74W"
    },
    {
     "t": "Ridgid 12\" miter saw with portable stand",
@@ -632,14 +640,6 @@
     "why": "For PEX plumbing; good condition, in a Packout box",
     "loc": "Santa Barbara",
     "u": "https://www.craigslist.org/view/d/santa-barbara-milwaukee-propex/7mQbaysKhDDHxVzXQ86aXu"
-   },
-   {
-    "t": "Honda EX650 portable generator, 650 watts",
-    "p": 400,
-    "est": null,
-    "why": "Excellent condition, with new carburetor parts, fuel lines and starter rope",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-honda-ex650-generator/8s99pRJi4qeLF931YGq3Nb"
    }
   ]
  },
@@ -656,7 +656,7 @@
     "them": 96,
     "result": "L"
    },
-   "coach": "Darius Songaila makes his debut as head coach today, Saturday, Dec 26, in a Lithuanian league game at Jonava (6:50 AM PT).",
+   "coach": "Darius Songaila won his debut as head coach today: Žalgiris beat Jonava 114-84 for its 50th straight Lithuanian league win.",
    "next": [
     {
      "date": "Tue, Dec 29",
@@ -679,20 +679,20 @@
    ],
    "news": [
     {
-     "t": "Songaila wants a faster Žalgiris, with more threes and fast breaks",
-     "u": "https://basketnews.lt/news-261866-songaila-apie-sprendima-stoti-prie-zalgirio-vairo-ir-reikalingas-korekcijas.html"
+     "t": "Songaila wins his first game in charge, 114-84 at Jonava",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3156085/songailos-debiutas-prie-zalgirio-vairo-pazymetas-puikiu-puolimu-ir-lengva-pergale"
+    },
+    {
+     "t": "Songaila after his debut: he will keep the team's system, and now it's time to dive into the work",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3156096/simbolini-pergaliu-skaiciu-su-zalgiriu-pasiekes-songaila-belieka-tik-pasinerti-i-darba"
+    },
+    {
+     "t": "Žalgiris is 15-0 in the Lithuanian league; Blaževičius led with 15 points",
+     "u": "https://77.lt/zalgirio-50-pergaliu-paeiliui-lkl-songaila-debiutavo-114-84-jonavoje"
     },
     {
      "t": "Songaila signs through summer 2028, and Šernius stays on as an assistant",
      "u": "https://www.basketnews.lt/news-261804-zalgiris-pristate-kontrakta-su-songaila-sernius-lieka-asistentu.html"
-    },
-    {
-     "t": "Looking back at Žalgiris's mixed first half of the EuroLeague season",
-     "u": "https://www.basketnews.lt/news-261850-pirmasis-zalgirio-ratas-eurolygoje-su-dvejopu-prieskoniu.html"
-    },
-    {
-     "t": "Valencia wins 96-89 in Kaunas, ending Žalgiris's winning streak",
-     "u": "https://www.lrt.lt/naujienos/sportas/10/3153408/pries-songailos-atvykima-nutrukusi-zalgirieciu-pergaliu-serija-eurolygoje"
     }
    ]
   },
