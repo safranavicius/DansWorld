@@ -1,67 +1,67 @@
 {
- "updated": "2026-12-27T03:57:30-08:00",
+ "updated": "2026-12-27T15:57:44-08:00",
  "weather": {
   "now": {
-   "temp": 53,
-   "desc": "Mostly clear",
-   "wind": "NE 3 mph",
-   "humidity": 77,
-   "observed": "3:07 AM Sun"
+   "temp": 73,
+   "desc": "Sunny",
+   "wind": "SSE 2 mph",
+   "humidity": 44,
+   "observed": "3:07 PM Sun"
   },
-  "alert": "",
+  "alert": "High Surf Advisory from Tuesday 3 AM to Saturday, Jan 2, 2 PM",
   "days": [
    {
     "day": "Today",
     "hi": 71,
     "lo": 50,
-    "desc": "Sunny, then mostly clear tonight"
+    "desc": "Sunny, clouds increasing tonight"
    },
    {
     "day": "Mon",
     "hi": 69,
     "lo": 46,
-    "desc": "Rain, mainly after 4 PM"
+    "desc": "Rain, mainly after 4 PM, maybe a thunderstorm in the evening"
    },
    {
     "day": "Tue",
-    "hi": 63,
-    "lo": 45,
-    "desc": "Mostly cloudy, rain likely after 4 PM"
+    "hi": 64,
+    "lo": 46,
+    "desc": "Partly sunny, rain likely after 4 PM"
    },
    {
     "day": "Wed",
     "hi": 64,
     "lo": 49,
-    "desc": "Rain, maybe a thunderstorm late"
+    "desc": "Rain, maybe a thunderstorm after 10 AM"
    },
    {
     "day": "Thu",
     "hi": 65,
-    "lo": 44,
+    "lo": 46,
     "desc": "Rain and breezy, maybe a thunderstorm"
    },
    {
     "day": "Fri",
-    "hi": 60,
-    "lo": 39,
-    "desc": "New Year's Day: rain, maybe a thunderstorm"
+    "hi": 61,
+    "lo": 40,
+    "desc": "New Year's Day: rain and breezy"
    },
    {
     "day": "Sat",
     "hi": 63,
     "lo": null,
-    "desc": "Sunny, slight chance of rain"
+    "desc": "Mostly sunny, slight chance of rain"
    }
   ],
   "source": "https://forecast.weather.gov/MapClick.php?lat=34.42&lon=-119.7",
   "marine": {
    "zone": "East Santa Barbara Channel (Pt. Conception to Pt. Mugu)",
-   "advisory": "",
+   "advisory": "Marine Weather Statement in effect; no end time given. Check the latest forecast before heading out",
    "periods": [
     {
-     "name": "Sunday",
-     "wind": "NNW 5–10 kt, turning W in the morning",
-     "seas": "W 4 ft at 13 s, wind waves 1 ft or less"
+     "name": "Sunday afternoon",
+     "wind": "W around 10 kt",
+     "seas": "W 4 ft at 13 s, wind waves around 1 ft"
     },
     {
      "name": "Sunday night",
@@ -76,7 +76,7 @@
     {
      "name": "Monday night",
      "wind": "NW around 10 kt",
-     "seas": "W 5 ft, wind waves 1–2 ft"
+     "seas": "W 4 ft, wind waves 1–2 ft"
     },
     {
      "name": "Tuesday",
@@ -85,7 +85,7 @@
     },
     {
      "name": "Tuesday night",
-     "wind": "SSE 5–15 kt",
+     "wind": "S 10–20 kt",
      "seas": "W 6 ft, wind waves 1–2 ft"
     }
    ],
@@ -139,19 +139,19 @@
   ],
   "news": [
    {
-    "t": "Doncic is doubtful for tonight's game against the Grizzlies with his bruised quad",
-    "u": "https://lakersdaily.com/lakers-list-luka-doncic-as-doubtful-vs-grizzlies-as-3-other-players-appear-on-injury-report/"
+    "t": "Doncic is doubtful for tonight's game against the Grizzlies with a bruised right quad; Cameron Carr is questionable",
+    "u": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-vs-grizzlies-injury-report-luka-doncic-playing-tonight"
    },
    {
-    "t": "Redick's advice to Austin Reaves after 18 turnovers in four games: \"just make the simple pass\"",
-    "u": "https://lakersdaily.com/jj-redick-has-simple-message-for-austin-reaves-after-18-turnovers-in-4-games/"
+    "t": "Reporter Jovan Buha says the Lakers should think about benching Collin Sexton and Mamu",
+    "u": "https://lakersdaily.com/jovan-buha-lakers-should-consider-benching-collin-sexton-and-mamu/"
    },
    {
-    "t": "Walker Kessler says the Lakers played \"a little too much iso\" in the loss to the 76ers",
-    "u": "https://lakersdaily.com/walker-kessler-admits-lakers-played-a-little-too-much-iso-vs-76ers/"
+    "t": "Redick talks about the Lakers' struggles whenever Walker Kessler sits",
+    "u": "https://lakersdaily.com/jj-redick-on-the-lakers-struggles-when-walker-kessler-sits-as-troubling-trend-continues/"
    },
    {
-    "t": "Redick says Bronny James has earned his trust and hints at changes to the rotation",
+    "t": "Redick hints at a bigger role for Bronny James after two straight losses",
     "u": "https://lakersdaily.com/jj-redick-hints-at-bigger-role-for-bronny-james-after-back-to-back-lakers-losses/"
    }
   ],
@@ -275,68 +275,88 @@
   ],
   "trades": [
    {
+    "t": "The Pistons are linked to Kyrie Irving, Tyler Herro and Jamal Murray as they look for a scoring guard",
+    "u": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html"
+   },
+   {
+    "t": "Zach LaVine isn't expected to give up money in a Kings buyout, which hurts the Heat's chances",
+    "u": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html"
+   },
+   {
     "t": "The Warriors are weighing a possible trade for Anthony Davis",
     "u": "https://www.hoopsrumors.com/2026/12/warriors-notes-curry-green-kerr-davis.html"
    },
    {
-    "t": "The Jazz sign guard Chucky Hepburn to a two-way contract and waive Kobe Bufkin",
-    "u": "https://www.hoopsrumors.com/2026/12/jazz-to-sign-chucky-hepburn-to-two-way-contract.html"
-   },
-   {
-    "t": "DeRozan stays away from the Nuggets, and coach David Adelman says the front office \"will handle it\"",
-    "u": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html"
-   },
-   {
-    "t": "Karl-Anthony Towns' four-year extension with the Knicks is now official",
-    "u": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html"
+    "t": "DeMar DeRozan is away from the Nuggets, and the two sides may part ways",
+    "u": "https://www.hoopsrumors.com/2026/12/demar-derozan-away-from-nuggets-sides-may-part-ways.html"
    }
   ],
   "news": [
    {
-    "t": "Cooper Flagg has 41 points and 15 assists as the Mavericks rally past the Suns 117-109",
+    "t": "Nine Thunder players, including Gilgeous-Alexander and Holmgren, are out for Sunday's game in Houston; Wembanyama is out too for the Spurs",
+    "u": "https://www.hoopsrumors.com/2026/12/injury-notes-thunder-wemby-hornets-wizards.html"
+   },
+   {
+    "t": "LeBron James is out Sunday against the Clippers with a sore back, and the 76ers have lost six of eight",
+    "u": "https://www.hoopsrumors.com/2026/12/atlantic-notes-murphy-brown-shamet-knicks-lebron.html"
+   },
+   {
+    "t": "Cooper Flagg had 41 points and 15 assists as the Mavericks rallied past the Suns 117-109 on Saturday",
     "u": "https://www.kmjnow.com/2026/12/26/nba-roundup-cooper-flagg-rings-up-41-points-as-mavs-rally-past-suns/"
-   },
-   {
-    "t": "Cade Cunningham will miss at least two more weeks and can't qualify for postseason awards",
-    "u": "https://www.hoopsrumors.com/2026/12/cade-cunningham-out-at-least-two-more-weeks-wont-qualify-for-postseason-awards.html"
-   },
-   {
-    "t": "Wembanyama is doubtful for the Spurs' next game with a sprained ankle",
-    "u": "https://www.hoopsrumors.com/2026/12/southwest-notes-wembanyama-champagnie-bogdanovic-irving.html"
    }
   ]
  },
  "tennis": {
-  "note": "Off-season, with an exhibition today: the Six Kings Slam in Riyadh opens with Medvedev vs. Musetti at 8:30 AM PT, then Zverev vs. Ruud. Alcaraz and Djokovic wait in Monday's semifinals, and the final is Wednesday. In Seoul, Mirra Andreeva beat Sabalenka 6-4, 6-3 to win The Six. Tour play resumes Jan. 2, and the Australian Open runs Jan. 17 to 31.",
+  "note": "Off-season, with the Six Kings Slam exhibition on in Riyadh. On Sunday, Musetti beat Medvedev 7-5, 6-3 and Zverev beat Ruud 7-6, 6-3. Monday's semifinals are Musetti vs. Alcaraz at 8:30 AM PT, then Zverev vs. Djokovic. The final is Wednesday. Tour play resumes Jan. 2, and the Australian Open runs Jan. 17 to 31.",
   "news": [
    {
-    "t": "Mirra Andreeva beats Sabalenka 6-4, 6-3 to win The Six exhibition in Seoul",
+    "t": "Musetti saves a set point, beats Medvedev and gets Alcaraz next in Riyadh",
+    "u": "https://www.tennismajors.com/atp/late-call-up-musetti-saves-a-set-point-beats-medvedev-and-sets-up-six-kings-slam-semi-final-with-alcaraz-868530.html"
+   },
+   {
+    "t": "Zverev beats Ruud 7-6, 6-3 to set up a semifinal with Djokovic",
+    "u": "https://www.tennismajors.com/atp/zverev-beats-ruud-and-sets-up-six-kings-slam-semi-final-with-djokovic-868544.html"
+   },
+   {
+    "t": "Mirra Andreeva beats Sabalenka to win The Six exhibition in Seoul",
     "u": "https://www.tennis365.com/tennis-news/mirra-andreeva-aryna-sabalenkas-prize-money-trophies-world-no-2-wins-six-event"
    },
    {
-    "t": "Six Kings Slam schedule: when Alcaraz, Djokovic and Zverev play in Riyadh",
-    "u": "https://www.tennis365.com/tennis-news/2026-six-kings-slam-schedule-when-will-alcaraz-djokovic-zverev-co-compete-in-riyadh"
-   },
-   {
-    "t": "Why Djokovic could return to the Davis Cup in 2027: it would keep him eligible for the L.A. Olympics",
+    "t": "Why Djokovic could return to the Davis Cup in 2027",
     "u": "https://www.tennis365.com/tennis-news/one-big-reason-why-novak-djokovic-could-be-eyeing-up-davis-cup-return-2027"
    },
    {
-    "t": "Emma Raducanu lands in Sydney to play for Great Britain at the United Cup",
+    "t": "Emma Raducanu arrives in Australia ahead of the new season",
     "u": "https://www.tennis365.com/tennis-news/watch-emma-raducanu-arrives-australia-partly-relieved-confession-big-bash-appearance"
-   },
-   {
-    "t": "Sabalenka says her pre-season work is paying off after a comeback win over Rybakina",
-    "u": "https://www.tennis365.com/tennis-news/aryna-sabalenka-pre-season-boost-elena-rybakina-win-misses-wta-tour"
    }
   ]
  },
  "lithuania": {
   "news": [
    {
-    "t": "JAV į Floridą, netoli Kubos, perkėlė mažiausiai 22 degalų papildymo lėktuvus",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3157061/jav-i-florida-netoli-kubos-perkele-maziausiai-22-degalu-papildymo-lektuvus",
+    "t": "Karas Ukrainoje. Zelenskis: per rusų atakas pažeista infrastruktūra, žuvo 4 žmonės",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3157007/karas-ukrainoje-zelenskis-per-rusu-atakas-pazeista-infrastruktura-zuvo-4-zmones",
     "s": "Pasaulyje"
+   },
+   {
+    "t": "Estija ilgina privalomąją karo tarnybą iki 12 mėnesių",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3157068/estija-ilgina-privalomaja-karo-tarnyba-iki-12-menesiu",
+    "s": "Pasaulyje"
+   },
+   {
+    "t": "Kelio darbų žemėlapis 2027-aisiais: kur sutiksime plušančius kelininkus?",
+    "u": "https://www.lrt.lt/naujienos/eismas/7/3147121/kelio-darbu-zemelapis-2027-aisiais-kur-sutiksime-plusancius-kelininkus",
+    "s": "Eismas"
+   },
+   {
+    "t": "Akcizas elektroninių cigarečių skysčiui kitąmet didės 150 proc.",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3157075/akcizas-elektroniniu-cigareciu-skysciui-kitamet-dides-150-proc",
+    "s": "Verslas"
+   },
+   {
+    "t": "Kaunas susiaurino architektūrinių konkursų prievolę aukštiems pastatams",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3157070/kaunas-susiaurino-architekturiniu-konkursu-prievole-aukstiems-pastatams",
+    "s": "Verslas"
    },
    {
     "t": "Ekspertai: kitąmet Lietuvos ekonomika augs lėčiau, augimo tempu mus gali aplenkti kaimynės",
@@ -344,33 +364,28 @@
     "s": "Verslas"
    },
    {
-    "t": "Lietuvoje įsteigta pirmoji privati saugoma vietovė",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3157006/lietuvoje-isteigta-pirmoji-privati-saugoma-vietove",
-    "s": "Lietuvoje"
-   },
-   {
-    "t": "LRTK šiemet nurodė blokuoti 62 interneto domenus ir 35 IP adresus dėl ES sankcijų Rusijai",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3157058/lrtk-siemet-nurode-blokuoti-62-interneto-domenus-ir-35-ip-adresus-del-es-sankciju-rusijai",
-    "s": "Lietuvoje"
-   },
-   {
-    "t": "Nuo sausio „Sodra“ viešai skelbs moterų ir vyrų darbo užmokesčio atotrūkius",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3157042/nuo-sausio-sodra-viesai-skelbs-moteru-ir-vyru-darbo-uzmokescio-atotrukius",
-    "s": "Verslas"
-   },
-   {
-    "t": "ESBO narės paskutinę akimirką susitarė dėl organizacijai pirmininkausiančių šalių",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3157047/esbo-nares-paskutine-akimirka-susitare-del-organizacijai-pirmininkausianciu-saliu",
-    "s": "Pasaulyje"
-   },
-   {
-    "t": "Arti dvigubo dviženklio buvęs Velička padėjo „Bullets“ iškovoti pergalę",
-    "u": "https://www.lrt.lt/naujienos/sportas/10/3157043/arti-dvigubo-dvizenklio-buves-velicka-padejo-bullets-iskovoti-pergale",
+    "t": "Permainingą sezoną išgyvenusi Zagainova – apie nuostabią Galvydytę ir įkvepiantį Alekną",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3157037/permaininga-sezona-isgyvenusi-zagainova-apie-nuostabia-galvydyte-ir-ikvepianti-alekna",
     "s": "Sportas"
    }
   ],
   "source": "https://www.lrt.lt/",
   "politics": [
+   {
+    "t": "Prokuratūra: tyrimas dėl galimo Paluckų neteisėto praturtėjimo vyksta toliau",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3157078/prokuratura-tyrimas-del-galimo-palucku-neteiseto-praturtejimo-vyksta-toliau",
+    "s": "Teisėsauga"
+   },
+   {
+    "t": "Vyriausybė palaiko siūlymą didinti kompensacijas žuvusių ir sužalotų pareigūnų rėmėjams",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3157077/vyriausybe-palaiko-siulyma-didinti-kompensacijas-zuvusiu-ir-suzalotu-pareigunu-remejams",
+    "s": "Vyriausybė"
+   },
+   {
+    "t": "Nacionalinė NVO koalicija ragina LRT tarybą atšaukti posėdį dėl vadovės atleidimo",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3157071/nacionaline-nvo-koalicija-ragina-lrt-taryba-atsaukti-posedi-del-vadoves-atleidimo",
+    "s": "LRT taryba"
+   },
    {
     "t": "Alsys: naująjį LRT finansavimo modelį planuojama parengti iki 2028 metų biudžeto priėmimo",
     "u": "https://www.lrt.lt/naujienos/verslas/4/3157059/alsys-naujaji-lrt-finansavimo-modeli-planuojama-parengti-iki-2028-metu-biudzeto-priemimo",
@@ -382,48 +397,33 @@
     "s": "Užsienio politika"
    },
    {
-    "t": "Seimas ėmėsi kovos su nelegaliais senelių namais, nors paslaugų trūkumo tai neišspręs",
-    "u": "https://www.lrt.lt/naujienos/sveikata/682/3156068/seimas-emesi-kovos-su-nelegaliais-seneliu-namais-nors-paslaugu-trukumo-tai-neisspres",
-    "s": "Seimas"
-   },
-   {
     "t": "Premjeras: pavasarį gali tekti priimti nepopuliarius politinius sprendimus",
     "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3156087/premjeras-pavasari-gali-tekti-priimti-nepopuliarius-politinius-sprendimus",
     "s": "Vyriausybė"
-   },
-   {
-    "t": "M. Sinkevičius: žiniasklaidos skelbiami karių skaičiai Kaliningrade gerokai perdėti",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3156092/m-sinkevicius-ziniasklaidos-skelbiami-kariu-skaiciai-kaliningrade-gerokai-perdeti",
-    "s": "Gynyba"
-   },
-   {
-    "t": "Nausėda įspėjo dėl biudžeto deficito: priimtinas perspėja dėl ateities",
-    "u": "https://www.tv3.lt/naujiena/naujienos/nauseda-ispejo-del-biudzeto-deficito-priimtinas-perspeja-del-ateities-n1579915",
-    "s": "Biudžetas"
    }
   ]
  },
  "music": {
   "rock": [
    {
+    "t": "Rush's members now try to make each other mess up onstage, Alex Lifeson says",
+    "u": "https://ultimateclassicrock.com/rush-onstage-screw-ups/"
+   },
+   {
+    "t": "Grand Funk Railroad announces new dates for its 2027 Closer to Home tour, with a California stop in Indio",
+    "u": "https://ultimateclassicrock.com/grand-funk-railroad-2027-tour/"
+   },
+   {
+    "t": "Bill Ward on the \"audacity\" of auditioning Tony Iommi before Black Sabbath began",
+    "u": "https://ultimateclassicrock.com/bill-ward-audacity-audition-tony-iommi/"
+   },
+   {
     "t": "The best-selling rock albums of 2026: Fleetwood Mac's \"Rumours\" leads, ahead of Elton John and Queen",
     "u": "https://ultimateclassicrock.com/2026-best-selling-rock-albums/"
    },
    {
-    "t": "Rock's biggest comebacks and reunions of 2026, from Rush to Aerosmith and Triumph",
-    "u": "https://ultimateclassicrock.com/rock-comebacks-and-reunions-2026/"
-   },
-   {
-    "t": "Alice Cooper announces his first U.S. show of 2027, at the Sturgis Rally on August 11",
-    "u": "https://ultimateclassicrock.com/alice-cooper-u-s-concert-2027/"
-   },
-   {
     "t": "Blue Öyster Cult adds more than half a dozen shows to its 2027 tour",
     "u": "https://ultimateclassicrock.com/blue-oyster-cult-expands-2027-tour/"
-   },
-   {
-    "t": "Jethro Tull will make nearly 30 stops in nine countries on its 2027 tour",
-    "u": "https://ultimateclassicrock.com/jethro-tull-2027-tour-dates/"
    }
   ],
   "blues": [
@@ -504,7 +504,7 @@
   ]
  },
  "fishing": {
-  "headline": "Yellowfin on every tuna boat out of San Diego on Saturday, led by the San Diego with 35. In Santa Barbara, the Stardust came home with 271 rockfish and 63 lingcod",
+  "headline": "The Malihini led San Diego's tuna boats on Saturday with 83 yellowfin for 25 anglers. In Santa Barbara, the Stardust came home with 271 rockfish and 63 lingcod",
   "sb": {
    "title": "Santa Barbara & the Channel Islands",
    "reports": [
@@ -541,6 +541,14 @@
    "reports": [
     {
      "date": "Dec 26",
+     "boat": "Malihini",
+     "where": "H&M Landing",
+     "trip": "Full day",
+     "anglers": 25,
+     "catch": "83 yellowfin tuna, 19 skipjack, 2 dorado"
+    },
+    {
+     "date": "Dec 26",
      "boat": "San Diego",
      "where": "Seaforth Sportfishing",
      "trip": "Full day",
@@ -556,24 +564,16 @@
      "catch": "30 yellowfin tuna"
     },
     {
-     "date": "Dec 26",
-     "boat": "Dolphin",
-     "where": "Fisherman's Landing",
-     "trip": "3/4 day",
-     "anglers": 41,
-     "catch": "14 yellowfin tuna (up to 30 lb), 2 skipjack"
-    },
-    {
-     "date": "Dec 26",
-     "boat": "Tomahawk",
-     "where": "Fisherman's Landing",
-     "trip": "3/4 day",
-     "anglers": 35,
-     "catch": "5 yellowfin tuna (up to 50 lb), 15 bonito, 2 dorado, 1 skipjack"
+     "date": "Dec 27",
+     "boat": "New Seaforth",
+     "where": "Seaforth Sportfishing",
+     "trip": "1/2 day AM",
+     "anglers": 52,
+     "catch": "20 bonito, 3 yellowtail, 3 calico bass, 3 sculpin, 2 whitefish, 1 dorado, 1 barracuda, 1 skipjack"
     }
    ],
-   "tip": "The Royal Star is due to leave today, Dec 27, on a three-day trip, and the Dolphin is taking bookings for the coming week. Fisherman's Landing suggests 25, 40 and 50 lb outfits.",
-   "source": "https://sportfishingreport.com/landings/seaforth-sportfishing.php"
+   "tip": "The Pacific Queen is back to running Colonet and offshore trips for yellowtail, yellowfin and bluefin. For the tuna boats, Fisherman's Landing suggests 25, 40 and 50 lb outfits.",
+   "source": "https://www.sandiegofishreports.com/dock_totals/boats.php"
   }
  },
  "craigslist": {
@@ -594,6 +594,14 @@
     "why": "Pro-grade boxes in very good shape, and the drawers slide smoothly",
     "loc": "Oxnard",
     "u": "https://www.craigslist.org/view/d/oxnard-piece-rolling-snap-on-tool-box/3XP4tVqL4GsdnCVXQMsPJ2"
+   },
+   {
+    "t": "Free lumber: Timbertech decking, 2x4s, redwood tongue-and-groove",
+    "p": 0,
+    "est": null,
+    "why": "Posted today in good condition; the seller says there is more than the photos show",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-lumber-boards-wood/5gGVv7bvTGD2uSgK2Ma2P2"
    },
    {
     "t": "Shopsmith Model ER multi-tool on a rolling stand",
@@ -636,14 +644,6 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-husky-foot-heavy-duty/7pJjw5BaGVsdJ6ryWH22fT"
    },
    {
-    "t": "Ridgid 12\" miter saw with portable stand",
-    "p": 300,
-    "est": 650,
-    "why": "Excellent shape, used on a few small projects",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-ridgid-12-ms1290lza-miter/7tjH4u7PgRxEBiuk47RVNT"
-   },
-   {
     "t": "Milwaukee ProPex expansion tool with 1/2\" to 1\" heads",
     "p": 300,
     "est": 600,
@@ -674,7 +674,7 @@
     "them": 96,
     "result": "L"
    },
-   "coach": "New head coach Darius Songaila won his debut 114-84 at Jonava on Saturday. Tuesday at Partizan is his first EuroLeague game in charge.",
+   "coach": "New head coach Darius Songaila says the system will mostly stay the same, with work to do on pick-and-roll defense. Tuesday at Partizan is his first EuroLeague game in charge.",
    "next": [
     {
      "date": "Tue, Dec 29",
@@ -697,20 +697,20 @@
    ],
    "news": [
     {
-     "t": "Partizan slips before hosting Žalgiris on Tuesday, losing 78-75 in Romania",
+     "t": "Songaila tells Serbian media he won't overhaul the system before Tuesday's game at Partizan",
+     "u": "https://meridiansport.rs/kosarka/novi-zalgiris-ne-menja-sistem-za-partizan/"
+    },
+    {
+     "t": "The club's best play of the first half of the season: Edwards' show against Bayern",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3157074/graziausias-zalgirio-pirmos-sezono-puses-epizodas-edwardso-sou-pries-bayern"
+    },
+    {
+     "t": "Partizan slips before hosting Žalgiris, losing 78-75 in Romania",
      "u": "https://www.basketnews.lt/news-261924-pries-zalgirieciu-vizita-partizan-kluptelejimas-rumunijoje.html"
     },
     {
-     "t": "Songaila's first priority after his debut win: better defense against the pick-and-roll",
-     "u": "https://www.basketnews.lt/news-261923-pergalingai-debiutaves-songaila-apie-pirmuosius-ispudzius-ir-laukiancius-darbus.html"
-    },
-    {
-     "t": "The club picks its best plays from the first half of the EuroLeague season",
-     "u": "https://zalgiris.lt/naujienos/desertas-po-svenciu-graziausi-zalgirieciu-pirmosios-eurolygos-sezono-puses-epizodai"
-    },
-    {
-     "t": "Songaila wins his first game in charge, 114-84 at Jonava",
-     "u": "https://www.lrt.lt/naujienos/sportas/10/3156085/songailos-debiutas-prie-zalgirio-vairo-pazymetas-puikiu-puolimu-ir-lengva-pergale"
+     "t": "Songaila after his winning debut: lots of emotion, now it's time to get to work",
+     "u": "https://zalgiris.lt/naujienos/d-songaila-jausmu-tikrai-daug-tad-belieka-pasinerti-i-darbus"
     }
    ]
   },
