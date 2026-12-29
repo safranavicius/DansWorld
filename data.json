@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T03:57:10-08:00",
+ "updated": "2026-12-29T15:56:47-08:00",
  "weather": {
   "now": {
-   "temp": 50,
-   "desc": "Damp, with a chance of rain before sunrise",
-   "wind": "NNE 1 mph",
-   "humidity": 97,
-   "observed": "3:07 AM Tue"
+   "temp": 58,
+   "desc": "Cloudy, with rain likely this evening",
+   "wind": "E 4 mph",
+   "humidity": 76,
+   "observed": "3:07 PM Tue"
   },
   "alert": "High Surf Advisory until Saturday 2 PM. Flood Watch from Wednesday 7 AM to Saturday 4 AM. Coastal Flood Advisory from Thursday 12 AM to Saturday 9 AM",
   "days": [
@@ -14,43 +14,43 @@
     "day": "Today",
     "hi": 63,
     "lo": 46,
-    "desc": "Chance of rain after 4 PM, rain likely after 10 PM"
+    "desc": "Rain likely after 4 PM, then rain tonight"
    },
    {
     "day": "Wed",
-    "hi": 64,
+    "hi": 65,
     "lo": 49,
-    "desc": "Rain and breezy, maybe a thunderstorm; 1 to 2 inches possible overnight"
+    "desc": "Rain and breezy, maybe a thunderstorm after 10 AM; half an inch or more by day"
    },
    {
     "day": "Thu",
     "hi": 64,
     "lo": 47,
-    "desc": "Rain and breezy, maybe a thunderstorm at night"
+    "desc": "Rain, turning breezy at night with a possible thunderstorm"
    },
    {
     "day": "Fri",
     "hi": 63,
-    "lo": 41,
+    "lo": 42,
     "desc": "New Year's Day: rain and breezy, maybe a thunderstorm"
    },
    {
     "day": "Sat",
     "hi": 63,
-    "lo": 38,
-    "desc": "Sunny, slight chance of rain before 10 AM"
+    "lo": 39,
+    "desc": "Partly sunny, chance of rain, then clearing at night"
    },
    {
     "day": "Sun",
-    "hi": 63,
+    "hi": 62,
     "lo": 43,
-    "desc": "Rain likely"
+    "desc": "Rain, with some sun"
    },
    {
     "day": "Mon",
-    "hi": 65,
+    "hi": 64,
     "lo": null,
-    "desc": "Rain likely"
+    "desc": "Partly sunny, chance of rain"
    }
   ],
   "source": "https://forecast.weather.gov/MapClick.php?lat=34.42&lon=-119.7",
@@ -59,34 +59,34 @@
    "advisory": "Gale Warning from Tuesday 10 PM to Wednesday 4 PM",
    "periods": [
     {
-     "name": "Tuesday",
-     "wind": "NW 5–10 kt, chance of rain after 4 PM",
-     "seas": "6–7 ft, W swell 7 ft at 14 s"
-    },
-    {
      "name": "Tuesday night",
-     "wind": "S 10–20 kt, rain mainly after 10 PM",
-     "seas": "7–9 ft, W swell 8 ft at 14 s"
+     "wind": "S 10–20 kt, rain likely",
+     "seas": "6–7 ft"
     },
     {
      "name": "Wednesday",
-     "wind": "SSW 20–25 kt, rain, maybe a thunderstorm after 1 PM",
-     "seas": "10 ft, W swell 8 ft at 14 s"
+     "wind": "SSW 20–25 kt, rain, maybe a thunderstorm after 10 AM",
+     "seas": "About 8 ft"
     },
     {
      "name": "Wednesday night",
-     "wind": "SSW 20–25 kt, rain, maybe a thunderstorm",
-     "seas": "9 ft, wind waves around 4 ft"
+     "wind": "SSW 15–20 kt, gusts to 25 kt, rain, maybe a thunderstorm",
+     "seas": "About 8 ft"
     },
     {
      "name": "Thursday",
-     "wind": "S 20–25 kt, gusts to 30 kt, rain",
-     "seas": "9 ft, W swell 7 ft"
+     "wind": "SSW around 15 kt, rain",
+     "seas": "About 7 ft"
     },
     {
      "name": "Thursday night",
-     "wind": "SSE 15–20 kt, rising to 25–30 kt after midnight, rain",
-     "seas": "9 ft, W swell 8 ft"
+     "wind": "SE 15–20 kt, rising to 25–30 kt after midnight, gusts to 35 kt, rain",
+     "seas": "7–8 ft"
+    },
+    {
+     "name": "New Year's Day",
+     "wind": "S 30–35 kt, gusts to 45 kt, rain, maybe a thunderstorm",
+     "seas": "About 10 ft"
     }
    ],
    "source": "https://forecast.weather.gov/MapClick.php?lat=34.3&lon=-119.75"
@@ -139,20 +139,20 @@
   ],
   "news": [
    {
-    "t": "Doncic is upgraded to questionable for tonight's Rockets game after missing two with a bruised right quad",
-    "u": "https://lakersdaily.com/lakers-upgrade-luka-doncic-as-they-release-full-injury-report-ahead-of-rockets-game/"
+    "t": "Doncic is questionable for tonight's Rockets game after missing two with a bruised right quad",
+    "u": "https://www.si.com/betting/luka-doncic-injury-update-betting-impact-for-rockets-vs-lakers-dec-29"
    },
    {
-    "t": "Preview: Reaves looks for an encore after scoring 40, and Houston won the last meeting 110-105",
-    "u": "https://www.thesportsleader.com/2026/12/29/austin-reaves-aims-for-scoring-encore-as-lakers-face-rockets/"
+    "t": "Second place in the West is on the line tonight against Houston, and Reaves carries the load if Doncic sits",
+    "u": "https://bolavip.com/en/nba/los-angeles-lakers-news-and-rumors-today-december-29-2026"
+   },
+   {
+    "t": "Rookie guard Cameron Carr will miss his second straight game with a bruised right hip",
+    "u": "https://mynewsla.com/sports/2026/12/29/doncic-questionable-for-lakers-in-tuesday-evenings-game/"
    },
    {
     "t": "Reaves says he felt like a 90-year-old with arthritis before dropping 40 on the Grizzlies",
     "u": "https://lakersdaily.com/austin-reaves-felt-like-a-90-year-old-with-arthritis-before-dropping-40-on-grizzlies/"
-   },
-   {
-    "t": "The Lakers are urged to call the Thunder about Alex Caruso and Jaylin Williams",
-    "u": "https://lakersdaily.com/lakers-urged-to-call-okc-thunder-about-alex-caruso-and-jaylin-williams/"
    }
   ],
   "source": "https://www.espn.com/nba/team/schedule/_/name/lal"
@@ -251,34 +251,34 @@
   ],
   "trades": [
    {
-    "t": "The Nuggets waive DeMar DeRozan in what is described as a mutual decision",
-    "u": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html"
+    "t": "Blockbuster: the Warriors agree to get Anthony Davis from the Wizards for Draymond Green, Moses Moody, Kristaps Porzingis and a 2032 first-round pick",
+    "u": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html"
    },
    {
-    "t": "The Jazz are open to trade interest in Lauri Markkanen, and the Pacers may look to add a big man and a wing",
-    "u": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html"
+    "t": "After the Davis deal: what may be next for Draymond Green, and how experts grade the trade",
+    "u": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html"
    },
    {
-    "t": "The Pistons are linked to Kyrie Irving, Tyler Herro and Jamal Murray as they look for a scoring guard",
-    "u": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html"
+    "t": "The Heat are interested in the Pacers' Aaron Nesmith, though Indiana hasn't signaled a trade",
+    "u": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html"
    },
    {
-    "t": "The Warriors are weighing a possible trade for Anthony Davis",
-    "u": "https://www.hoopsrumors.com/2026/12/warriors-notes-curry-green-kerr-davis.html"
+    "t": "Aaron Gordon, Herbert Jones and Dillon Brooks are among the names drawing trade interest",
+    "u": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html"
    }
   ],
   "news": [
    {
-    "t": "Stephen Curry has a bone bruise in his right knee, not a major injury, and is day to day",
+    "t": "Damian Lillard is cleared to return tonight against the Nets after a calf injury",
+    "u": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html"
+   },
+   {
+    "t": "Stephen Curry has a bone bruise in his right knee and is day to day",
     "u": "https://www.hoopsrumors.com/2026/12/stephen-curry-to-undergo-mri-on-right-knee.html"
    },
    {
-    "t": "The Celtics win their 12th straight as Payton Pritchard hits seven threes against the Cavaliers",
-    "u": "https://www.nbcboston.com/nba/boston-celtics/live-updates-cavaliers-highlights-score-win-streak/4069446/"
-   },
-   {
-    "t": "Damian Lillard, out over a month with a calf injury, is questionable to return tonight against the Nets",
-    "u": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html"
+    "t": "The Hornets' Coby White will miss at least two weeks with a strained groin",
+    "u": "https://www.hoopsrumors.com/2026/12/hornets-coby-white-groin-out-for-at-least-two-weeks.html"
    }
   ]
  },
@@ -290,16 +290,16 @@
     "u": "https://tennisnow.com/musetti-to-meet-djokovic-in-six-kings-slam-final/"
    },
    {
-    "t": "Alcaraz says his right knee is \"a bit of a concern,\" but not why he lost to Musetti",
-    "u": "https://www.essentiallysports.com/tennis-news-carlos-alcaraz-admits-concerning-injury-scare-after-lorenzo-musetti-defeat-with-unexpected-admission/"
+    "t": "Alcaraz is still bothered by the knee he hurt at the Paris Masters, with the Australian Open less than three weeks away",
+    "u": "https://www.tennis365.com/tennis-news/carlos-alcaraz-injury-update-spaniard-raises-concerns-2027-season"
    },
    {
-    "t": "Djokovic beats Zverev, who had a sore back and was refused treatment from his own physio",
-    "u": "https://www.tennis365.com/tennis-news/novak-djokovic-warning-rivals-six-kings-slam-win-zverev-unusual-request-injury-scare"
+    "t": "Musetti rejects talk of \"revenge\" ahead of the final against Djokovic",
+    "u": "https://www.tennis365.com/tennis-news/doesnt-make-sense-lorenzo-musetti-revenge-warning-novak-djokovic-six-kings-slam-final"
    },
    {
-    "t": "Netflix takes heat for delays during its live Six Kings Slam coverage",
-    "u": "https://www.tennis365.com/tennis-news/netflix-live-steaming-called-embarrassing-six-kings-slam-delays"
+    "t": "Djokovic to those who doubt Zverev: \"Please end this debate\"",
+    "u": "https://www.tennis365.com/tennis-news/novak-djokovic-issues-blunt-response-alexander-zverev-doubters-please-end-debate"
    },
    {
     "t": "Mboko says her knee feels \"100%\" as she gets set to return at the United Cup",
@@ -310,96 +310,96 @@
  "lithuania": {
   "news": [
    {
-    "t": "Karas Ukrainoje. Po Rusijos dronų atakos Charkivo srityje žuvo 4 žmonės",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3159006/karas-ukrainoje-po-rusijos-dronu-atakos-charkivo-srityje-zuvo-4-zmones",
+    "t": "Mirė garsus Lietuvos partizanas Jonas Kadžionis-Bėda",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3159439/mire-garsus-lietuvos-partizanas-jonas-kadzionis-beda",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Keturi LRT tarybos nariai ragina Mindaugą Jurkyną trauktis iš pareigų",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3159409/keturi-lrt-tarybos-nariai-ragina-mindauga-jurkyna-trauktis-is-pareigu",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Suomijos ir Rusijos tarnybos sutarė: raketos incidentas buvo „neteisėtas sienos kirtimas“",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3159436/suomijos-ir-rusijos-tarnybos-sutare-raketos-incidentas-buvo-neteisetas-sienos-kirtimas",
     "s": "Pasaulyje"
    },
    {
-    "t": "Trumpas smūgius Kubai teisina ir grėsme naftos eksportui",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3159008/trumpas-smugius-kubai-teisina-ir-gresme-naftos-eksportui",
+    "t": "Tuskas: per Kalėdas Lenkijoje nukritęs dronas buvo rusiškas, įrodymai keliaus Kremliui",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3159227/tuskas-per-kaledas-lenkijoje-nukrites-dronas-buvo-rusiskas-irodymai-keliaus-kremliui",
     "s": "Pasaulyje"
    },
    {
-    "t": "Gruodį – išankstinė 6,2 proc. metinė, 0,1 proc. mėnesio infliacija",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3159060/gruodi-isankstine-6-2-proc-metine-0-1-proc-menesio-infliacija",
+    "t": "ES įsigalios draudimas pirkti rusiškas dujas: kainos šuolių kol kas nebus, o kaip paskui?",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3159377/es-isigalios-draudimas-pirkti-rusiskas-dujas-kainos-suoliu-kol-kas-nebus-o-kaip-paskui",
     "s": "Verslas"
    },
    {
-    "t": "Vairuotojų dėmesiui: laikinai ties Ariogala bus uždaryta automagistralė Vilnius–Klaipėda",
-    "u": "https://www.lrt.lt/naujienos/eismas/7/3159074/vairuotoju-demesiui-laikinai-ties-ariogala-bus-uzdaryta-automagistrale-vilnius-klaipeda",
-    "s": "Eismas"
+    "t": "Fejerverkai ar alternatyvus šou: ką Naujiesiems pasirinko Vilnius, Kaunas ir Klaipėda?",
+    "u": "https://www.lrt.lt/naujienos/laisvalaikis/13/3159372/fejerverkai-ar-alternatyvus-sou-ka-naujiesiems-pasirinko-vilnius-kaunas-ir-klaipeda",
+    "s": "Laisvalaikis"
    },
    {
-    "t": "Vilniuje baigta Kareivių gatvės rekonstrukcija",
-    "u": "https://www.lrt.lt/naujienos/eismas/7/3159077/vilniuje-baigta-kareiviu-gatves-rekonstrukcija",
-    "s": "Eismas"
-   },
-   {
-    "t": "Svarbiausi 2026-ųjų kultūros įvykiai: kuo džiaugėmės, dėl ko ginčijomės ir ką prisiminsime",
-    "u": "https://www.lrt.lt/naujienos/kultura/12/3145287/svarbiausi-2026-uju-kulturos-ivykiai-kuo-dziaugemes-del-ko-gincijomes-ir-ka-prisiminsime",
-    "s": "Kultūra"
-   },
-   {
-    "t": "Žiniasklaida: Trinchieri treniruojama PAOK komanda ruošiasi atsisveikinti su Motiejūnu",
-    "u": "https://www.lrt.lt/naujienos/sportas/10/3159053/ziniasklaida-trinchieri-treniruojama-paok-komanda-ruosiasi-atsisveikinti-su-motiejunu",
+    "t": "Lietuviai dominuoja NCAA: Krivas vėl geriausias, savaitės penkete ir Murauskas",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3159083/lietuviai-dominuoja-ncaa-krivas-vel-geriausias-savaites-penkete-ir-murauskas",
     "s": "Sportas"
    }
   ],
   "source": "https://www.lrt.lt/",
   "politics": [
    {
-    "t": "Konservatoriai toliau kelia klausimus dėl Palucko mandato",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3159081/konservatoriai-toliau-kelia-klausimus-del-palucko-mandato",
-    "s": "Seimas"
-   },
-   {
-    "t": "Jansonas: Nausėda kol kas neinformuotas apie galimus Vyriausybės sprendimus dėl mokesčių",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3159051/jansonas-nauseda-kol-kas-neinformuotas-apie-galimus-vyriausybes-sprendimus-del-mokesciu",
-    "s": "Mokesčiai"
-   },
-   {
-    "t": "Jansonas: prezidentas nesikiša į LRT tarybos narių darbą, nevertina direktorės",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3159049/jansonas-prezidentas-nesikisa-i-lrt-tarybos-nariu-darba-nevertina-direktores",
-    "s": "Prezidentas"
-   },
-   {
-    "t": "Premjeras: jei pokalbiai duoda rezultatą, anksčiau ar vėliau teks kalbėtis su Rusija",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3158307/premjeras-jei-pokalbiai-duoda-rezultata-anksciau-ar-veliau-teks-kalbetis-su-rusija",
+    "t": "Landsbergis įžvelgia naują Rusijos taktiką – „gerojo Putino“, su kuriuo galima kalbėtis",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3159387/landsbergis-izvelgia-nauja-rusijos-taktika-gerojo-putino-su-kuriuo-galima-kalbetis",
     "s": "Užsienio politika"
    },
    {
-    "t": "Premjeras nemano, kad jo vadovaujama Vyriausybė padarė didelių politinių klaidų",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3158316/premjeras-nemano-kad-jo-vadovaujama-vyriausybe-padare-dideliu-politiniu-klaidu",
+    "t": "Trečioji socialdemokratų Vyriausybė: atmosfera ramesnė, bet buvo pašaipų net iš savų",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3157076/trecioji-socialdemokratu-vyriausybe-atmosfera-ramesne-bet-buvo-pasaipu-net-is-savu",
     "s": "Vyriausybė"
    },
    {
-    "t": "Lietuvos gynyba 2026-aisiais: išlaidos rekordinės, bet pajėgumų trūksta",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3157049/lietuvos-gynyba-2026-aisiais-islaidos-rekordines-bet-pajegumu-truksta",
+    "t": "Demokratai rinkimuose kels 40 kandidatų į merus, per 1,3 tūkst. kandidatų į tarybas",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3159113/demokratai-rinkimuose-kels-40-kandidatu-i-merus-per-1-3-tukst-kandidatu-i-tarybas",
+    "s": "Rinkimai"
+   },
+   {
+    "t": "KAM pasirašė tris sutartis dėl mažosios oro gynybos sistemos kūrimo",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3159095/kam-pasirase-tris-sutartis-del-mazosios-oro-gynybos-sistemos-kurimo",
     "s": "Gynyba"
+   },
+   {
+    "t": "Prezidentūra: nuo kitų metų ligoninėms bus taikomas mišrus PSDF finansavimo modelis",
+    "u": "https://www.lrt.lt/naujienos/sveikata/682/3159240/prezidentura-nuo-kitu-metu-ligoninems-bus-taikomas-misrus-psdf-finansavimo-modelis",
+    "s": "Prezidentas"
+   },
+   {
+    "t": "Konservatoriai toliau kelia klausimus dėl Palucko mandato",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3159081/konservatoriai-toliau-kelia-klausimus-del-palucko-mandato",
+    "s": "Seimas"
    }
   ]
  },
  "music": {
   "rock": [
    {
-    "t": "Jethro Tull will make nearly 30 stops in nine countries on its 2027 tour",
-    "u": "https://ultimateclassicrock.com/jethro-tull-2027-tour-dates/"
+    "t": "Journey's Jonathan Cain says fans on the farewell tour changed his mind about retiring",
+    "u": "https://ultimateclassicrock.com/jonathan-cain-retirement-mind-change-journey-fans/"
    },
    {
-    "t": "Blue Öyster Cult adds more than half a dozen shows to its 2027 tour",
-    "u": "https://ultimateclassicrock.com/blue-oyster-cult-expands-2027-tour/"
+    "t": "Jethro Tull will make nearly 30 stops in nine countries on its 2027 tour",
+    "u": "https://ultimateclassicrock.com/jethro-tull-2027-tour-dates/"
    },
    {
     "t": "ZZ Top's Billy Gibbons played the most shows of any classic rocker in 2026, with 139",
     "u": "https://ultimateclassicrock.com/rock-stars-most-concerts-2026/"
    },
    {
-    "t": "Yes, the members of Rush try to make each other screw up onstage",
-    "u": "https://ultimateclassicrock.com/rush-onstage-screw-ups/"
+    "t": "Bill Ward recalls his \"audacity\" in auditioning Tony Iommi",
+    "u": "https://ultimateclassicrock.com/bill-ward-audacity-audition-tony-iommi/"
    },
    {
-    "t": "60 years ago: How Cream's debut album came together",
-    "u": "https://ultimateclassicrock.com/cream-fresh-cream-album/"
+    "t": "Grand Funk Railroad plans 2027 tour dates, including Feb. 2 at Fantasy Springs in Indio",
+    "u": "https://ultimateclassicrock.com/grand-funk-railroad-2027-tour/"
    }
   ],
   "blues": [
@@ -480,10 +480,26 @@
   ]
  },
  "fishing": {
-  "headline": "Point Loma's 3/4-day boat had a big Monday out of San Diego, with 150 yellowfin and 40 skipjack for just 20 anglers. In Santa Barbara, Sunday's Stardust trip came home with 289 rockfish and 63 lingcod",
+  "headline": "Santa Barbara's two boats came home today with 590 rockfish for 59 anglers. San Diego had a big Monday, led by the Point Loma with 150 yellowfin and 40 skipjack for just 20 anglers",
   "sb": {
    "title": "Santa Barbara & the Channel Islands",
    "reports": [
+    {
+     "date": "Dec 29",
+     "boat": "Stardust",
+     "trip": "3/4 day",
+     "anglers": 34,
+     "catch": "340 rockfish",
+     "note": "Ten rockfish per angler, from today's count. No captain's report posted yet."
+    },
+    {
+     "date": "Dec 29",
+     "boat": "Coral Sea",
+     "trip": "3/4 day",
+     "anglers": 25,
+     "catch": "250 rockfish, 1 lingcod",
+     "note": "Also ten rockfish per angler, from today's count. No captain's report posted yet."
+    },
     {
      "date": "Dec 27",
      "boat": "Stardust",
@@ -491,25 +507,9 @@
      "anglers": 33,
      "catch": "289 rockfish, 63 lingcod",
      "note": "Lingcod and jumbo rockfish. A little choppy on the way out, then calm. A double-dropper loop with bait or jigs worked well."
-    },
-    {
-     "date": "Dec 27",
-     "boat": "Coral Sea",
-     "trip": "3/4 day",
-     "anglers": 25,
-     "catch": "210 rockfish, 50 lingcod",
-     "note": "From the landing's Sunday count; no captain's report posted yet."
-    },
-    {
-     "date": "Dec 26",
-     "boat": "Stardust",
-     "trip": "3/4 day",
-     "anglers": 33,
-     "catch": "271 rockfish, 63 lingcod",
-     "note": "Steady fishing all day out at the islands. \"We had a great day at the islands.\""
     }
    ],
-   "tip": "A Gale Warning covers the channel from Tuesday 10 PM to Wednesday 4 PM, so call Santa Barbara Landing at (805) 963-3564 to ask which trips are running.",
+   "tip": "A Gale Warning covers the channel from tonight at 10 PM to Wednesday 4 PM, and gusts to 45 kt are forecast on New Year's Day. Call Santa Barbara Landing at (805) 963-3564 to ask which trips are running.",
    "source": "https://sportfishingreport.com/landings/santa-barbara-landing.php"
   },
   "sd": {
@@ -532,29 +532,37 @@
      "catch": "102 yellowfin tuna, 54 skipjack"
     },
     {
-     "date": "Dec 27",
-     "boat": "Electra",
+     "date": "Dec 28",
+     "boat": "Old Glory",
      "where": "H&M Landing",
-     "trip": "Full day",
-     "anglers": 29,
-     "catch": "87 yellowfin tuna, 90 skipjack"
+     "trip": "Full day offshore",
+     "anglers": 30,
+     "catch": "78 yellowfin tuna, 64 skipjack"
     },
     {
      "date": "Dec 28",
-     "boat": "New Seaforth",
+     "boat": "San Diego",
      "where": "Seaforth Sportfishing",
-     "trip": "1/2 day AM",
-     "anglers": 49,
-     "catch": "10 bonito, 6 sheephead, 5 calico bass, 3 sand bass, 3 sculpin, 2 yellowtail"
+     "trip": "Full day offshore",
+     "anglers": 37,
+     "catch": "59 yellowfin tuna, 1 dorado"
     }
    ],
-   "tip": "Fisherman's Landing says its 3/4-day trips are finding good yellowfin and skipjack, with some yellowtail. Point Loma Sportfishing has offshore tuna and lobster hoop-net trips on this week's schedule.",
+   "tip": "Tuna were in reach of shorter trips on Monday: 3/4-day boats from Point Loma, Fisherman's and H&M Landing all brought back yellowfin, and H&M's Premier got 12 on a half-day afternoon trip.",
    "source": "https://www.sandiegofishreports.com/dock_totals/boats.php"
   }
  },
  "craigslist": {
   "note": "Picked for value: asking price against what the same thing costs new. New prices are rough estimates.",
   "deals": [
+   {
+    "t": "Casadei KS 1400 sliding table saw",
+    "p": 300,
+    "est": 5000,
+    "why": "Italian-made shop saw in a year-end sale. It's big, so ask about condition and the power it needs",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-year-end-sale-large/xwVrwV63ciBNgpGAcaUHBg"
+   },
    {
     "t": "Wolf 42\" island range hood",
     "p": 500,
@@ -572,6 +580,14 @@
     "u": "https://www.craigslist.org/view/d/oxnard-piece-rolling-snap-on-tool-box/3XP4tVqL4GsdnCVXQMsPJ2"
    },
    {
+    "t": "Free Kenmore heavy-duty gas dryer",
+    "p": 0,
+    "est": 700,
+    "why": "Not pretty, but the seller says it works well. No electronics to fail; you haul",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-kenmore-gas-dryer/73iGT9xAw3yQwVHCSGLR4t"
+   },
+   {
     "t": "Miter saw, table saw, compressor and tool belt",
     "p": 50,
     "est": 450,
@@ -583,25 +599,17 @@
     "t": "Free workbench",
     "p": 0,
     "est": null,
-    "why": "Posted Monday afternoon and still listed. It was sitting outside, first come, first served",
+    "why": "Posted Monday and still listed. It was sitting outside, first come, first served",
     "loc": "Goleta",
     "u": "https://www.craigslist.org/view/d/santa-barbara-free-workbench/uAMRzRgmU19KDfPCnN3V34"
    },
    {
-    "t": "Milwaukee M18 Fuel hammer drill and impact driver, with charger and Packout rolling box",
-    "p": 320,
-    "est": 600,
-    "why": "Both tools new and sealed. Listed at $320, but the post says $420 cash, so ask first",
-    "loc": "Santa Barbara / Goleta",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-milwaukee-m18-fuel-hammer/mXDS5TFdFJxmMN1w2qRpGg"
-   },
-   {
-    "t": "Shopsmith Model ER multi-tool on a rolling stand",
-    "p": 100,
-    "est": null,
-    "why": "Lathe, drill press and more in one; motor runs, comes with the manual",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-shop-smith/x162YdTmAZWSMaVTbALVxb"
+    "t": "Bosch GRL 500 HCK rotary laser kit",
+    "p": 500,
+    "est": 1300,
+    "why": "Like new, never used on a job. Comes with receiver, tripod and grade rod",
+    "loc": "Mission Canyon",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-bosch-grl-500-hck-1650/6raW7cX4PXshV7oySSQkdR"
    },
    {
     "t": "Power tool bundle: 10\" table saw, belt sander, Skilsaw, 2 drills",
@@ -612,14 +620,6 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-assortment-of-power-tools/sifuNXyX6L3b4yAyQXVHFk"
    },
    {
-    "t": "Husky 1800-watt generator with Subaru engine",
-    "p": 100,
-    "est": 450,
-    "why": "A little rough but it runs; may need a tune-up or carburetor cleaning",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-husky-1800watt-generator/g4AJCwWEjJ9bRdq4fLYFRZ"
-   },
-   {
     "t": "Ingersoll Rand 251 impact gun, 3/4\" drive",
     "p": 100,
     "est": 400,
@@ -628,36 +628,30 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-ingersoll-rand-impact-gun/vqkKEdGdjkvG7QTvnGwRWJ"
    },
    {
-    "t": "Husky 6-foot heavy-duty workbench with vise",
-    "p": 150,
-    "est": 400,
-    "why": "Butcher-block top, steel frame, adjustable legs, vise already mounted",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-husky-foot-heavy-duty/7pJjw5BaGVsdJ6ryWH22fT"
+    "t": "Milwaukee M18 Fuel hammer drill and impact driver, with charger and Packout rolling box",
+    "p": 320,
+    "est": 600,
+    "why": "Both tools new and sealed. Listed at $320, but the post says $420 cash, so ask first",
+    "loc": "Santa Barbara / Goleta",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-milwaukee-m18-fuel-hammer/mXDS5TFdFJxmMN1w2qRpGg"
    }
   ]
  },
  "euroleague": {
-  "note": "After 19 rounds. The top 6 go straight to the playoffs; 7th to 10th play the play-in.",
+  "note": "Round 20 is under way, with more games Wednesday. Žalgiris, Real Madrid and Hapoel Tel Aviv are tied at 10-10. The top 6 go straight to the playoffs; 7th to 10th play the play-in.",
   "zal": {
-   "record": "10-9",
-   "standing": "10th",
+   "record": "10-10",
+   "standing": "tied for 10th",
    "last": {
-    "date": "Wed, Dec 23",
-    "opp": "Valencia",
-    "home": true,
-    "us": 89,
-    "them": 96,
+    "date": "Tue, Dec 29",
+    "opp": "Partizan",
+    "home": false,
+    "us": 76,
+    "them": 88,
     "result": "L"
    },
-   "coach": "New head coach Darius Songaila makes his EuroLeague debut today at Partizan. Lo and Akobundu-Ehiogu are sick, and Butkevičius and Giedraitis are injured, so all four are out.",
+   "coach": "Darius Songaila lost his EuroLeague debut as head coach. He called the team's 20 turnovers catastrophic, and says there is little practice time to put in his system.",
    "next": [
-    {
-     "date": "Tue, Dec 29",
-     "opp": "Partizan",
-     "home": false,
-     "time": "11:45 AM PT"
-    },
     {
      "date": "Thu, Jan 7",
      "opp": "Paris",
@@ -669,24 +663,30 @@
      "opp": "ASVEL",
      "home": false,
      "time": "11:00 AM PT"
+    },
+    {
+     "date": "Thu, Jan 14",
+     "opp": "Crvena Zvezda",
+     "home": true,
+     "time": "10:00 AM PT"
     }
    ],
    "news": [
     {
-     "t": "Žalgiris will be without four players in Belgrade",
-     "u": "https://www.tv3.lt/naujiena/sportas/kauno-zalgiris-macui-belgrade-netures-keturiu-zaideju-n1580392"
+     "t": "Žalgiris loses 88-76 at Partizan, despite 22 points from Carsen Edwards",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3159351/apkartes-songailos-debiutas-eurolygoje-daznai-klydes-zalgiris-neprilygo-partizan"
     },
     {
-     "t": "Keenan Evans says the team is building a connection with Songaila and playing faster",
-     "u": "https://zalgiris.lt/naujienos/k-evansas-pries-isvyka-i-belgrada-kuriame-rysi-su-nauju-treneriu"
+     "t": "Songaila calls it a game of two different halves: a rough first, a much better second",
+     "u": "https://zalgiris.lt/naujienos/d-songaila-po-pralaimejimo-belgrade-dvieju-skirtingu-pusiu-rungtynes"
     },
     {
-     "t": "Partizan coach Joan Peñarroya praises Žalgiris on the road and says Valančiūnas is key",
-     "u": "https://www.basketnews.lt/news-262013-pries-akistata-su-zalgiriu-partizan-trenerio-nerimas-del-pokyciu-kaune.html"
+     "t": "Nigel Williams-Goss says the turnovers start with him, and the team needs time with its new coach",
+     "u": "https://zalgiris.lt/naujienos/n-williamsas-gossas-po-pralaimejimo-belgrade-treneris-turi-mus-geriau-pazinti"
     },
     {
-     "t": "Songaila says Žalgiris is looking to sign a different kind of center, and talks are ongoing",
-     "u": "https://eurohoops.net/en/euroleague/2056502/darius-songaila-talks-zalgiris-transfers-euroleague"
+     "t": "Šarūnas Jasikevičius's Fenerbahçe wins its seventh straight, 76-72 over Panathinaikos",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3159357/septinta-is-eiles-saro-treniruojama-fenerbahce-eurolygoje-iveike-pao-su-obradoviciumi"
     }
    ]
   },
@@ -698,23 +698,23 @@
    ],
    [
     "Fenerbahçe",
-    14,
+    15,
     5
    ],
    [
-    "Panathinaikos",
-    13,
-    6
-   ],
-   [
     "Valencia",
-    13,
+    14,
     6
    ],
    [
     "Dubai",
-    13,
+    14,
     6
+   ],
+   [
+    "Panathinaikos",
+    13,
+    7
    ],
    [
     "Crvena Zvezda",
@@ -722,8 +722,8 @@
     7
    ],
    [
-    "Real Madrid",
-    10,
+    "Partizan",
+    11,
     9
    ],
    [
@@ -732,14 +732,14 @@
     9
    ],
    [
-    "Partizan",
+    "Paris",
     10,
     9
    ],
    [
     "Žalgiris",
     10,
-    9
+    10
    ]
   ],
   "source": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/tabelle"
