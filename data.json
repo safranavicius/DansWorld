@@ -1,92 +1,92 @@
 {
- "updated": "2026-12-30T15:57:27-08:00",
+ "updated": "2026-12-31T03:56:35-08:00",
  "weather": {
   "now": {
-   "temp": 60,
-   "desc": "Rain",
-   "wind": "WSW 1 mph",
+   "temp": 59,
+   "desc": "Rain likely",
+   "wind": "Calm",
    "humidity": 99,
-   "observed": "3:07 PM Wed"
+   "observed": "3:07 AM Thu"
   },
-  "alert": "Flood Watch until Saturday 4 AM. High Surf Advisory until Saturday 2 PM. Coastal Flood Advisory from Thursday 12 AM to Saturday 9 AM. Wind Advisory from Thursday 9 PM to Saturday 3 AM",
+  "alert": "Flood Watch until Saturday 4 AM. High Surf Advisory until Saturday 2 PM. Coastal Flood Advisory until Saturday 9 AM. Wind Advisory from tonight at 9 PM to Saturday 3 AM",
   "days": [
    {
     "day": "Today",
-    "hi": 65,
-    "lo": 48,
-    "desc": "Rain tonight, maybe a thunderstorm"
-   },
-   {
-    "day": "Thu",
     "hi": 64,
-    "lo": 45,
-    "desc": "Rain, then breezy at night with thunderstorms possible after 1 AM"
+    "lo": 46,
+    "desc": "Rain. Tonight 1 to 2 inches, gusts to 35 mph, maybe a thunderstorm"
    },
    {
     "day": "Fri",
-    "hi": 62,
-    "lo": 41,
-    "desc": "New Year's Day: rain and breezy, maybe a thunderstorm"
+    "hi": 63,
+    "lo": 40,
+    "desc": "New Year's Day: another 1 to 2 inches of rain, windy, maybe a thunderstorm"
    },
    {
     "day": "Sat",
     "hi": 63,
     "lo": 38,
-    "desc": "Slight chance of rain before 10 AM, then mostly sunny"
+    "desc": "Slight chance of rain before 10 AM, then sunny and breezy"
    },
    {
     "day": "Sun",
     "hi": 63,
     "lo": 43,
-    "desc": "Partly sunny, rain mainly after 4 PM and overnight"
+    "desc": "Mostly cloudy, rain mainly after 10 AM"
    },
    {
     "day": "Mon",
     "hi": 65,
-    "lo": 42,
-    "desc": "Partly sunny, chance of rain"
+    "lo": 43,
+    "desc": "Partly sunny, chance of rain, mainly before 10 AM"
    },
    {
     "day": "Tue",
-    "hi": 67,
-    "lo": null,
+    "hi": 68,
+    "lo": 45,
     "desc": "Partly sunny"
+   },
+   {
+    "day": "Wed",
+    "hi": 70,
+    "lo": null,
+    "desc": "Mostly sunny"
    }
   ],
   "source": "https://forecast.weather.gov/MapClick.php?lat=34.42&lon=-119.7",
   "marine": {
    "zone": "East Santa Barbara Channel (Pt. Conception to Pt. Mugu)",
-   "advisory": "Small Craft Advisory until Thursday 3 AM. Gale Watch from Friday 3 AM to Sunday 3 AM",
+   "advisory": "Gale Warning from Friday 3 AM to Saturday 9 PM",
    "periods": [
     {
-     "name": "Wednesday afternoon",
-     "wind": "SSW around 20 kt, gusts to 25 kt, rain, maybe a thunderstorm",
-     "seas": "About 7 ft"
-    },
-    {
-     "name": "Wednesday night",
-     "wind": "SW 10–15 kt, gusts to 20 kt, rain, maybe a thunderstorm",
-     "seas": "About 7 ft"
-    },
-    {
      "name": "Thursday",
-     "wind": "W around 10 kt, rain",
-     "seas": "About 7 ft"
+     "wind": "SSW 5–10 kt, rain",
+     "seas": "W swell about 6 ft, wind waves 2 ft"
     },
     {
      "name": "Thursday night",
-     "wind": "SSE 10–15 kt, rising to 20–25 kt after midnight, rain, maybe a thunderstorm after 1 AM",
-     "seas": "About 6 ft"
+     "wind": "SW 10–20 kt, turning S 20–30 kt after midnight, rain, maybe a thunderstorm",
+     "seas": "W swell about 6 ft, wind waves 2–4 ft"
     },
     {
      "name": "New Year's Day",
-     "wind": "S 15–20 kt, turning SW in the afternoon, rain, maybe a thunderstorm",
-     "seas": "About 5 ft, wind waves 5–6 ft"
+     "wind": "S 20–25 kt, turning W in the afternoon, rain, maybe a thunderstorm",
+     "seas": "W swell about 6 ft, wind waves 3–4 ft"
     },
     {
      "name": "Friday night",
-     "wind": "NW 20–25 kt, rain mainly before 4 AM",
-     "seas": "5–6 ft"
+     "wind": "NW 20–25 kt, rain likely",
+     "seas": "W swell about 6 ft, wind waves 3–4 ft"
+    },
+    {
+     "name": "Saturday",
+     "wind": "NW around 25 kt, gusts to 30 kt",
+     "seas": "W swell about 8 ft, wind waves 4 ft"
+    },
+    {
+     "name": "Saturday night",
+     "wind": "NW 15–20 kt, gusts to 25 kt, mostly clear",
+     "seas": "W swell 6–7 ft, wind waves 3–5 ft"
     }
    ],
    "source": "https://forecast.weather.gov/MapClick.php?lat=34.3&lon=-119.75"
@@ -139,80 +139,62 @@
   ],
   "news": [
    {
-    "t": "Doncic scores 40 in his return and the Lakers rout the Rockets; it's his NBA-leading 11th 40-point game",
+    "t": "Doncic is off the injury report for tonight's game in New Orleans, 5 PM PT",
+    "u": "https://lakersdaily.com/luka-doncic-off-lakers-injury-report-as-cameron-carr-upgraded-to-probable-vs-pelicans/"
+   },
+   {
+    "t": "The Lakers go for a third straight win tonight; the first job is slowing down Zion Williamson",
+    "u": "https://sports.yahoo.com/nba/articles/lakers-vs-pelicans-preview-last-074418316.html"
+   },
+   {
+    "t": "The backup center spot behind Walker Kessler still needs fixing; Carson Cooper has the job for now",
+    "u": "https://www.hoopsrumors.com/2026/12/lakers-notes-doncic-western-dominance-green-backup-center.html"
+   },
+   {
+    "t": "Doncic scored 40 in his return as the Lakers routed the Rockets",
     "u": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
-   },
-   {
-    "t": "Quentin Grimes goes 7-for-7 on 3-pointers, tying Kobe Bryant's Lakers record for most in a game without a miss",
-    "u": "https://bolavip.com/en/nba/los-angeles-lakers-news-and-rumors-today-december-30-2026"
-   },
-   {
-    "t": "The Lakers have won seven of nine; next up is New Orleans on New Year's Eve at 5 PM PT",
-    "u": "https://thesportscast.net/2026/12/30/lakers-news-rumors-december-30-2026/"
-   },
-   {
-    "t": "The Lakers, 76ers and Celtics are seen as top landing spots for Draymond Green if the Wizards buy him out",
-    "u": "https://www.hoopsrumors.com/2026/12/southeast-notes-green-wizards-antetokounmpo-flemings.html"
    }
   ],
   "source": "https://www.espn.com/nba/team/schedule/_/name/lal"
  },
  "nba": {
-  "scoresDate": "Tue, Dec 29",
+  "scoresDate": "Wed, Dec 30",
   "scores": [
    [
-    "Rockets",
-    113,
-    "Lakers",
-    131
+    "76ers",
+    117,
+    "Suns",
+    123
    ],
    [
-    "Heat",
-    99,
-    "Mavericks",
+    "Rockets",
+    105,
+    "Warriors",
+    106
+   ],
+   [
+    "Celtics",
+    115,
+    "Bulls",
+    100
+   ],
+   [
+    "Knicks",
+    115,
+    "Jazz",
+    111
+   ],
+   [
+    "Pelicans",
+    97,
+    "Pistons",
     115
    ],
    [
-    "Spurs",
-    123,
-    "Grizzlies",
-    104
-   ],
-   [
-    "Bucks",
-    104,
-    "Thunder",
-    116
-   ],
-   [
-    "Nets",
-    118,
-    "Trail Blazers",
-    132
-   ],
-   [
-    "76ers",
-    128,
-    "Kings",
-    85
-   ],
-   [
-    "Bulls",
-    111,
-    "Hawks",
-    112
-   ],
-   [
-    "Clippers",
-    118,
-    "Pacers",
-    120
-   ],
-   [
-    "Magic",
-    79,
-    "Hornets",
-    102
+    "Wizards",
+    100,
+    "Raptors",
+    113
    ]
   ],
   "west": [
@@ -229,7 +211,7 @@
    [
     "Rockets",
     22,
-    10
+    11
    ],
    [
     "Timberwolves",
@@ -250,13 +232,13 @@
   "east": [
    [
     "Celtics",
-    24,
+    25,
     8
    ],
    [
     "76ers",
     22,
-    11
+    12
    ],
    [
     "Heat",
@@ -264,12 +246,12 @@
     13
    ],
    [
-    "Hawks",
-    19,
+    "Pistons",
+    20,
     13
    ],
    [
-    "Pistons",
+    "Hawks",
     19,
     13
    ],
@@ -281,136 +263,144 @@
   ],
   "trades": [
    {
-    "t": "The Warriors agree to get Anthony Davis from the Wizards for Draymond Green, Moses Moody, Kristaps Porzingis and a 2032 first-round pick",
-    "u": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html"
+    "t": "The Anthony Davis trade could become official today; he may debut for the Warriors on Saturday",
+    "u": "https://www.hoopsrumors.com/2026/12/more-anthony-davis-draymond-green-notes.html"
+   },
+   {
+    "t": "The Lakers are mentioned as a landing spot for Draymond Green if the Wizards buy him out",
+    "u": "https://lakersdaily.com/report-lakers-among-5-potential-frontrunners-for-draymond-green-if-bought-out/"
    },
    {
     "t": "LeBron says Draymond Green would help any contender, but leaves the decision to the 76ers' front office",
     "u": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender"
    },
    {
-    "t": "The Pelicans have shown trade interest in Green but have no clean way to get him right now",
-    "u": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html"
-   },
-   {
-    "t": "The Wizards could trade Green again or buy him out; the Warriors can't re-sign him this season either way",
-    "u": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html"
+    "t": "The Pistons may look for frontcourt help; Brook Lopez and Bobby Portis are among the names suggested",
+    "u": "https://www.hoopsrumors.com/2026/12/pistons-notes-duren-holland-trade-targets.html"
    }
   ],
   "news": [
    {
-    "t": "Cooper Flagg's arm X-ray comes back negative after his 39-point triple-double against the Heat",
-    "u": "https://www.hoopsrumors.com/2026/12/southwest-notes-flagg-klay-coward-pelicans-eason.html"
+    "t": "The Celtics beat the Bulls for their 13th straight win, the longest streak in the NBA this season",
+    "u": "https://www.thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/"
    },
    {
-    "t": "Damian Lillard returns from a calf problem and scores 24 in 26 minutes as the Blazers beat the Nets",
-    "u": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern"
+    "t": "Booker scores 36 as the Suns beat the 76ers, with LeBron sitting out on his 42nd birthday",
+    "u": "https://www.espn.com/nba/game/_/gameId/401910223/76ers-suns"
    },
    {
-    "t": "Wembanyama and Giannis lead the early fan vote for the All-Star Game",
-    "u": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote"
+    "t": "The Warriors edge the Rockets 106-105 without Curry; Sengun and Smith miss at the end",
+    "u": "https://www.eurohoops.net/en/nba-news/2057917/nba-roundup-sengun-misses-game-winner-anunoby-wins-a-clash-vs-markkanen/"
    }
   ]
  },
  "tennis": {
-  "note": "Musetti beat Djokovic 6-2, 5-7, 7-6 in today's Six Kings Slam final in Riyadh and takes home $6 million. Alcaraz beat Zverev 6-3, 6-1 for third place. Next is the United Cup team event in Perth and Sydney, Jan. 1 to 10, on Tennis Channel. The Australian Open runs Jan. 17 to 31.",
+  "note": "The United Cup team event starts tonight at 6 PM PT, when Croatia plays Kazakhstan in Perth. It runs through Jan. 10 in Perth and Sydney, on Tennis Channel. Musetti beat Djokovic 6-2, 5-7, 7-6 in Wednesday's Six Kings Slam final. The Australian Open runs Jan. 17 to 31.",
   "news": [
+   {
+    "t": "Defending champion Poland brings fun, and an inflatable flamingo, back to the United Cup",
+    "u": "https://www.atptour.com/en/news/united-cup-2027-perth-media-day-1"
+   },
+   {
+    "t": "United Cup guide: Gauff leads the top-seeded U.S. team in Perth",
+    "u": "https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know"
+   },
+   {
+    "t": "Djokovic, 39, has no plans to retire soon and wants to play the 2028 Los Angeles Olympics",
+    "u": "https://www.tennis365.com/tennis-news/novak-djokovic-retirement-intentions-clear-six-kings-slam-final-defeat"
+   },
    {
     "t": "Musetti stuns Djokovic in three sets to win the $6 million Six Kings Slam",
     "u": "https://www.skysports.com/tennis/news/13628653/six-kings-slam-lorenzo-musetti-beats-novak-djokovic-in-three-set-final-to-win-lucrative-exhibition-event-in-saudi-arabia"
    },
    {
-    "t": "\"I'm probably even better\": Alcaraz needs just 54 minutes to beat Zverev for third place",
-    "u": "https://tennisuptodate.com/atp/im-probably-even-better-carlos-alcaraz-sends-ominous-message-to-rivals-after-dismantling-zverev"
-   },
-   {
     "t": "Sinner's return from knee surgery could still be months away; he will miss the Australian Open",
     "u": "https://tennisuptodate.com/atp/jannik-sinners-comeback-could-still-be-months-away-as-italian-prepares-for-lengthy-stay-in-qatar"
-   },
-   {
-    "t": "Djokovic, 39, has 102 titles and wants to break Jimmy Connors' record of 109",
-    "u": "https://tennisuptodate.com/atp/i-would-love-to-also-break-that-record-novak-djokovic-reveals-another-reason-to-keep-playing-at-39"
-   },
-   {
-    "t": "When Gauff, Shelton and Raducanu play at the United Cup, and how to watch",
-    "u": "https://tennisuptodate.com/atp/what-time-do-gauff-shelton-and-raducanu-play-at-united-cup-and-how-can-you-watch-in-the-uk-usa-and-australia"
    }
   ]
  },
  "lithuania": {
   "news": [
    {
-    "t": "LRT taryba atleido Moniką Garbačiauskaitę-Budrienę",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160176/lrt-taryba-atleido-monika-garbaciauskaite-budriene",
-    "s": "Lietuvoje"
-   },
-   {
-    "t": "LRT laikinąja direktore paskirta Rūta Putnikienė",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160392/lrt-laikinaja-direktore-paskirta-ruta-putnikiene",
-    "s": "Lietuvoje"
-   },
-   {
-    "t": "Iš KDR išvaduotas lietuvis: tai buvo bene 2 mėnesius trukęs siurrealistinis gyvenimas",
-    "u": "https://www.lrt.lt/lituanica/aktualijos/751/3160357/is-kdr-isvaduotas-lietuvis-tai-buvo-bene-2-menesius-trukes-siurrealistinis-gyvenimas",
-    "s": "Lituanica"
-   },
-   {
-    "t": "Kremliaus patarėjas: Putinas per pokalbį su Trumpu aptarė JAV smūgius Kubai",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3160372/kremliaus-patarejas-putinas-per-pokalbi-su-trumpu-aptare-jav-smugius-kubai",
+    "t": "Karas Ukrainoje. Po kruvinų smūgių įsigaliojo Naujųjų metų paliaubos",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3160377/karas-ukrainoje-po-kruvinu-smugiu-isigaliojo-naujuju-metu-paliaubos",
     "s": "Pasaulyje"
    },
    {
-    "t": "Armėnija tiria įtariamą Rusijos karių bandymą pagrobti žmogų",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3160383/armenija-tiria-itariama-rusijos-kariu-bandyma-pagrobti-zmogu",
+    "t": "100 svarbiausių 2026 metų įvykių Lietuvoje",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161077/100-svarbiausiu-2026-metu-ivykiu-lietuvoje",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Orai: paskutinę metų dieną daug kur lis, vėliau pasirodys ir šlapdriba",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160378/orai-paskutine-metu-diena-daug-kur-lis-veliau-pasirodys-ir-slapdriba",
+    "s": "Orai"
+   },
+   {
+    "t": "Latvių politologas: nuogąstavimai dėl galimo Rusijos subyrėjimo naudingi Putinui",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3161087/latviu-politologas-nuogastavimai-del-galimo-rusijos-subyrejimo-naudingi-putinui",
     "s": "Pasaulyje"
    },
    {
-    "t": "„Girtekos“ vilkikų remonto įmonė „Mireli“ planuoja atleisti 85 proc. darbuotojų",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3160284/girtekos-vilkiku-remonto-imone-mireli-planuoja-atleisti-85-proc-darbuotoju",
+    "t": "Paskutiniai kailiniai žvėreliai užmigdyti šią savaitę, dalis parduota užsienyje",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3161020/paskutiniai-kailiniai-zvereliai-uzmigdyti-sia-savaite-dalis-parduota-uzsienyje",
     "s": "Verslas"
    },
    {
-    "t": "Pasaulio ledo ritulio čempionate aštuoniolikmetės Lietuvos merginos pakeis baltaruses",
-    "u": "https://www.lrt.lt/naujienos/sportas/10/3160393/pasaulio-ledo-ritulio-cempionate-astuoniolikmetes-lietuvos-merginos-pakeis-baltaruses",
+    "t": "Paskelbti 2026 metų 30 geriausių restoranų Lietuvoje: pirmoji vieta atiteko naujokui",
+    "u": "https://www.lrt.lt/naujienos/laisvalaikis/13/3161058/paskelbti-2026-metu-30-geriausiu-restoranu-lietuvoje-pirmoji-vieta-atiteko-naujokui",
+    "s": "Laisvalaikis"
+   },
+   {
+    "t": "Nesustabdoma Milano ekipa Eurolygoje iškovojo devintąją pergalę iš eilės",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3160448/nesustabdoma-milano-ekipa-eurolygoje-iskovojo-devintaja-pergale-is-eiles",
     "s": "Sportas"
    }
   ],
   "source": "https://www.lrt.lt/",
   "politics": [
    {
-    "t": "Opozicijos atstovai: galimai neteisėtas LRT vadovės atleidimas menkina Lietuvos reputaciją",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160360/opozicijos-atstovai-galimai-neteisetas-lrt-vadoves-atleidimas-menkina-lietuvos-reputacija",
-    "s": "Opozicija"
-   },
-   {
-    "t": "Premjeras nekomentuoja LRT vadovės atleidimo: taryba priėmė sprendimą",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160340/premjeras-nekomentuoja-lrt-vadoves-atleidimo-taryba-prieme-sprendima",
-    "s": "Vyriausybė"
-   },
-   {
-    "t": "Prezidentas pasirašė kitų metų valstybės biudžeto projektą",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3160094/prezidentas-pasirase-kitu-metu-valstybes-biudzeto-projekta",
+    "t": "Sinkevičius: fiskalinės drausmės planas apimtų mokesčių pokyčius, išlaidų optimizavimą",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3161075/sinkevicius-fiskalines-drausmes-planas-apimtu-mokesciu-pokycius-islaidu-optimizavima",
     "s": "Biudžetas"
    },
    {
-    "t": "KAM: Lietuvoje – pirmosios „PIORUN“ oro gynybos sistemos",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160285/kam-lietuvoje-pirmosios-piorun-oro-gynybos-sistemos",
-    "s": "Gynyba"
-   },
-   {
-    "t": "Vyriausybė iš esmės pritaria siūlymui kurti valstybinę gynybos kontroliuojančiąją bendrovę",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160221/vyriausybe-is-esmes-pritaria-siulymui-kurti-valstybine-gynybos-kontroliuojanciaja-bendrove",
+    "t": "Sinkevičius nemano, kad LRT vadovės atleidimas mes šešėlį pirmininkavimui ES Tarybai",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161046/sinkevicius-nemano-kad-lrt-vadoves-atleidimas-mes-seseli-pirmininkavimui-es-tarybai",
     "s": "Vyriausybė"
    },
    {
-    "t": "Po KT verdikto dėl Jehovos liudytojų siūlo peržiūrėti bendrijų pripažinimo kriterijus",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160212/po-kt-verdikto-del-jehovos-liudytoju-siulo-perziureti-bendriju-pripazinimo-kriterijus",
-    "s": "Teismai"
+    "t": "Premjeras: sprendimai dėl nušalinto VAT vado bus priimti tarnyboms įvertinus jo veiksmus",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161044/premjeras-sprendimai-del-nusalinto-vat-vado-bus-priimti-tarnyboms-ivertinus-jo-veiksmus",
+    "s": "Vyriausybė"
+   },
+   {
+    "t": "Lietuva ir Graikija susitarė dėl keitimosi įslaptinta informacija",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161096/lietuva-ir-graikija-susitare-del-keitimosi-islaptinta-informacija",
+    "s": "Užsienio politika"
+   },
+   {
+    "t": "Artėjant pirmininkavimui ES – išbandymas tarnybai, atsakingai už užsienio lyderių saugumą",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160376/artejant-pirmininkavimui-es-isbandymas-tarnybai-atsakingai-uz-uzsienio-lyderiu-sauguma",
+    "s": "ES"
+   },
+   {
+    "t": "Jurkynas apie LRT generalinės direktorės atleidimą: teisiškai niekada negali jaustis ramus",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160413/jurkynas-apie-lrt-generalines-direktores-atleidima-teisiskai-niekada-negali-jaustis-ramus",
+    "s": "LRT taryba"
    }
   ]
  },
  "music": {
   "rock": [
+   {
+    "t": "Tony Martin tried out for a song on Tony Iommi's solo album, but it didn't fit",
+    "u": "https://ultimateclassicrock.com/tony-iommi-tony-martin-solo-album-song/"
+   },
+   {
+    "t": "Fleetwood Mac, Elton John, Queen and CCR led the best-selling rock albums of 2026",
+    "u": "https://ultimateclassicrock.com/2026-best-selling-rock-albums/"
+   },
    {
     "t": "Blue Oyster Cult adds more 2027 shows; the tour stops in Thousand Oaks with Uriah Heep on Feb. 28",
     "u": "https://ultimateclassicrock.com/blue-oyster-cult-expands-2027-tour/"
@@ -420,16 +410,8 @@
     "u": "https://ultimateclassicrock.com/rock-stars-most-concerts-2026/"
    },
    {
-    "t": "Jethro Tull books about 30 shows in nine European countries for 2027",
-    "u": "https://ultimateclassicrock.com/jethro-tull-2027-tour-dates/"
-   },
-   {
-    "t": "Bill Ward laughs about having the \"audacity\" to make Tony Iommi audition for his band",
-    "u": "https://ultimateclassicrock.com/bill-ward-audacity-audition-tony-iommi/"
-   },
-   {
-    "t": "Journey's Jonathan Cain says fans changed his mind about retiring",
-    "u": "https://ultimateclassicrock.com/jonathan-cain-retirement-mind-change-journey-fans/"
+    "t": "Alex Lifeson says Rush's new lineup is so comfortable they try to make each other mess up onstage",
+    "u": "https://ultimateclassicrock.com/rush-onstage-screw-ups/"
    }
   ],
   "blues": [
@@ -510,7 +492,7 @@
   ]
  },
  "fishing": {
-  "headline": "Rockfish and lingcod usually close to boats from January 1 through March under the state's yearly schedule, so Thursday should be the last day, with rain and 7-foot seas in the forecast. In San Diego, the Producer came back Tuesday from a 2-day trip with 90 yellowfin and 4 bluefin for 25 anglers",
+  "headline": "Today should be the last day for boat rockfish and lingcod off Santa Barbara until April under the state's yearly schedule, with rain and 6-foot swell in the forecast and a gale warning from Friday 3 AM. In San Diego, the latest tuna count is the Producer's 90 yellowfin and 4 bluefin for 25 anglers on a 2-day trip",
   "sb": {
    "title": "Santa Barbara & the Channel Islands",
    "reports": [
@@ -539,7 +521,7 @@
      "note": "Lingcod and jumbo rockfish. A little choppy on the way out, then calm. A double-dropper loop with bait or jigs worked well."
     }
    ],
-   "tip": "The state's yearly schedule closes rockfish and lingcod to boats here from January 1 to March 31, so call Santa Barbara Landing at (805) 963-3564 to ask what's running. A Small Craft Advisory runs until Thursday 3 AM, and a Gale Watch from Friday 3 AM to Sunday 3 AM.",
+   "tip": "The state's yearly schedule closes rockfish and lingcod to boats here from January 1 to March 31, so call Santa Barbara Landing at (805) 963-3564 to ask what's running. A Gale Warning runs from Friday 3 AM to Saturday 9 PM.",
    "source": "https://sportfishingreport.com/landings/santa-barbara-landing.php"
   },
   "sd": {
@@ -578,7 +560,7 @@
      "catch": "23 spiny lobster, 98 released"
     }
    ],
-   "tip": "The Shogun reported over 100 yellowtail, plus some white seabass and halibut, on a five-day holiday trip out of Fisherman's Landing. The Red Rooster III found tuna up to 60 pounds to the south.",
+   "tip": "The Shogun reported over 100 yellowtail, plus some white seabass and halibut, on a five-day holiday trip out of Fisherman's Landing. On Monday, two full-day boats at Seaforth brought in 101 yellowfin for 67 anglers.",
    "source": "https://www.sandiegofishreports.com/dock_totals/boats.php"
   }
  },
@@ -618,12 +600,12 @@
     "u": "https://www.craigslist.org/view/d/oxnard-piece-rolling-snap-on-tool-box/3XP4tVqL4GsdnCVXQMsPJ2"
    },
    {
-    "t": "Free 36\" kitchen range, 6 burners and oven",
-    "p": 0,
-    "est": 4000,
-    "why": "A project: needs a new control board. The burners work if you light them with a lighter",
-    "loc": "Carpinteria",
-    "u": "https://www.craigslist.org/view/d/carpinteria-free-kitchen-36-wide-aid/2aDLqPPJ1GrXPDzGNAMAR5"
+    "t": "Nikro UA2005 HEPA air scrubber, with a case of filters",
+    "p": 200,
+    "est": 1000,
+    "why": "Pro cleanup gear for dust, mold or water damage. Listed in excellent condition, price just cut, best offer",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-air-scrubber-cleaning/qXZnZA3kcW1BeNA5BP1H51"
    },
    {
     "t": "Free Kenmore heavy-duty gas dryer",
@@ -680,7 +662,7 @@
     "them": 88,
     "result": "L"
    },
-   "coach": "Darius Songaila lost his EuroLeague debut as head coach. He took the blame, saying the team wasn't ready for the atmosphere and pressure in Belgrade, and that his system is still being put in.",
+   "coach": "Žalgiris is reportedly getting ready to loan center Kaodirichi Akobundu-Ehiogu to Joventut in Spain. New head coach Darius Songaila lost his EuroLeague debut Tuesday and is still putting in his system.",
    "next": [
     {
      "date": "Thu, Jan 7",
@@ -703,12 +685,12 @@
    ],
    "news": [
     {
-     "t": "Žalgiris loses 88-76 at Partizan, despite 22 points from Carsen Edwards",
-     "u": "https://www.lrt.lt/naujienos/sportas/10/3159351/apkartes-songailos-debiutas-eurolygoje-daznai-klydes-zalgiris-neprilygo-partizan"
+     "t": "Žalgiris is reportedly set to loan out 6-foot-10 center Akobundu-Ehiogu to Joventut Badalona",
+     "u": "https://www.krepsinis.net/naujiena/zalgiris-ruosiasi-skolinti-aukstaugi/355589"
     },
     {
-     "t": "Songaila takes the blame for 20 turnovers, saying he didn't get the team ready",
-     "u": "https://www.krepsinis.net/naujiena/klaidomis-pasibaisejes-d-songaila-nenuteikiau-komandos-turiu-tai-prisiimti-sau/355559"
+     "t": "Žalgiris loses 88-76 at Partizan, despite 22 points from Carsen Edwards",
+     "u": "https://www.lrt.lt/naujienos/sportas/10/3159351/apkartes-songailos-debiutas-eurolygoje-daznai-klydes-zalgiris-neprilygo-partizan"
     },
     {
      "t": "Songaila says Žalgiris is looking for a new kind of center, likely a more athletic, mobile one",
