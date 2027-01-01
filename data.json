@@ -1,123 +1,117 @@
 {
- "updated": "2026-12-31T15:56:05-08:00",
+ "updated": "2027-01-01T03:58:02-08:00",
  "weather": {
   "now": {
-   "temp": 61,
+   "temp": 60,
    "desc": "Rain",
    "wind": "Calm",
-   "humidity": 81,
-   "observed": "3:07 PM Thu"
+   "humidity": 99,
+   "observed": "3:07 AM Fri"
   },
-  "alert": "Flood Watch until Saturday 4 AM. High Surf Advisory until Saturday 2 PM. Coastal Flood Advisory until Saturday 9 AM",
+  "alert": "Tornado Watch until noon today. Flood Advisory until 8:45 AM. Flood Watch until Saturday 4 AM. Wind Advisory until 2 PM today. Coastal Flood Advisory until Saturday 9 AM. High Surf Advisory until Saturday 2 PM",
   "days": [
    {
     "day": "Today",
     "hi": 64,
-    "lo": 46,
-    "desc": "Rain. Tonight 1 to 2 inches, gusts to 20 mph, maybe a thunderstorm"
-   },
-   {
-    "day": "Fri",
-    "hi": 64,
     "lo": 40,
-    "desc": "New Year's Day: another 1 to 2 inches of rain, maybe a thunderstorm"
+    "desc": "Rain and maybe a thunderstorm, breezy. Rain tonight mainly before 10 PM"
    },
    {
     "day": "Sat",
     "hi": 63,
-    "lo": 38,
-    "desc": "Sunny and breezy, gusts to 25 mph"
+    "lo": 37,
+    "desc": "Mostly sunny and breezy, slight chance of morning rain"
    },
    {
     "day": "Sun",
     "hi": 63,
     "lo": 43,
-    "desc": "Rain, mainly after 10 AM"
+    "desc": "Rain after 10 AM, maybe a thunderstorm at night"
    },
    {
     "day": "Mon",
     "hi": 65,
-    "lo": 44,
+    "lo": 43,
     "desc": "Partly sunny, chance of rain"
    },
    {
     "day": "Tue",
     "hi": 68,
     "lo": 45,
-    "desc": "Partly sunny"
+    "desc": "Partly sunny, slight chance of early rain"
    },
    {
     "day": "Wed",
     "hi": 71,
-    "lo": null,
+    "lo": 47,
     "desc": "Mostly sunny"
+   },
+   {
+    "day": "Thu",
+    "hi": 71,
+    "lo": null,
+    "desc": "Mostly sunny, chance of rain"
    }
   ],
   "source": "https://forecast.weather.gov/MapClick.php?lat=34.42&lon=-119.7",
   "marine": {
    "zone": "East Santa Barbara Channel (Pt. Conception to Pt. Mugu)",
-   "advisory": "Gale Warning from Friday 3 AM to Saturday 9 PM",
+   "advisory": "Gale Warning until Saturday 9 PM. Tornado Watch until noon today",
    "periods": [
     {
-     "name": "Thursday afternoon",
-     "wind": "SSW about 10 kt, rain",
-     "seas": "W swell 6 ft, wind waves 2 ft"
-    },
-    {
-     "name": "Thursday night",
-     "wind": "SSE 10–15 kt, rising to 20–25 kt after midnight, rain, maybe a thunderstorm",
-     "seas": "W swell 6 ft, wind waves building to 5 ft"
-    },
-    {
      "name": "New Year's Day",
-     "wind": "S 20–25 kt, rain, maybe a thunderstorm",
-     "seas": "W swell 6 ft, wind waves 4 ft"
+     "wind": "S 15–20 kt, turning SW in the afternoon, gusts to 25 kt",
+     "seas": "W swell 6 ft, wind waves about 4 ft"
     },
     {
      "name": "Friday night",
-     "wind": "WNW 15–25 kt, rain mainly before 10 PM",
-     "seas": "W swell 5–6 ft, wind waves 3–4 ft"
+     "wind": "WNW 15–25 kt",
+     "seas": "W swell 5 ft, wind waves 3–4 ft"
     },
     {
      "name": "Saturday",
-     "wind": "WNW around 25 kt, gusts to 30 kt",
-     "seas": "W swell 7 ft, wind waves 4–5 ft"
+     "wind": "WNW 20–25 kt, gusts to 30 kt",
+     "seas": "W swell 7 ft, wind waves about 4 ft"
     },
     {
      "name": "Saturday night",
-     "wind": "NW 15–20 kt, partly cloudy",
+     "wind": "NW 15–20 kt",
      "seas": "W swell 6–7 ft, wind waves 3–4 ft"
+    },
+    {
+     "name": "Sunday",
+     "wind": "NW 5–10 kt, turning SW in the afternoon",
+     "seas": "W swell 4–5 ft, wind waves 1–2 ft"
+    },
+    {
+     "name": "Sunday night",
+     "wind": "W about 10 kt",
+     "seas": "W swell 4 ft, wind waves about 2 ft"
     }
    ],
    "source": "https://forecast.weather.gov/MapClick.php?lat=34.3&lon=-119.75"
   }
  },
  "lakers": {
-  "record": "25-8",
+  "record": "26-8",
   "standing": "2nd in the West",
   "last": {
-   "date": "Tue, Dec 29",
-   "opp": "Rockets",
-   "home": true,
-   "us": 131,
-   "them": 113,
+   "date": "Thu, Dec 31",
+   "opp": "Pelicans",
+   "home": false,
+   "us": 116,
+   "them": 111,
    "result": "W"
   },
   "recent": [
    "W",
    "W",
-   "L",
-   "L",
    "W",
+   "L",
+   "L",
    "W"
   ],
   "next": [
-   {
-    "date": "Thu, Dec 31",
-    "opp": "Pelicans",
-    "home": false,
-    "time": "5:00 PM PT"
-   },
    {
     "date": "Sat, Jan 2",
     "opp": "Bulls",
@@ -135,66 +129,90 @@
     "opp": "Wizards",
     "home": false,
     "time": "4:00 PM PT"
+   },
+   {
+    "date": "Thu, Jan 7",
+    "opp": "Celtics",
+    "home": true,
+    "time": "7:00 PM PT"
    }
   ],
   "news": [
    {
+    "t": "Doncic scores 36 with 11 assists and Reaves adds 33 as the Lakers win 116-111 in New Orleans, their third straight",
+    "u": "https://www.espn.com/nba/recap?gameId=401910232"
+   },
+   {
+    "t": "Doncic and Reaves tie Shaq and Kobe for second-most games by a Lakers duo with 30 points and 5 assists each",
+    "u": "https://lastwordonsports.com/basketball/2027/01/01/luka-doncic-reaves-duo-2/"
+   },
+   {
+    "t": "Coach JJ Redick calls the Lakers' defense against the Pelicans \"a joke\"",
+    "u": "https://sports.yahoo.com/nba/articles/jj-redick-did-not-hold-034300619.html"
+   },
+   {
     "t": "Joshua Kushner and Bob Iger signed the formal deal to buy the Lakers; it still needs NBA approval",
     "u": "https://www.hoopsrumors.com/2026/12/kushner-iger-sign-purchase-agreement-to-buy-lakers.html"
-   },
-   {
-    "t": "Walker Kessler is questionable with an illness for tonight's game in New Orleans, 5 PM PT",
-    "u": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-walker-kessler-injury-update-pelicans/"
-   },
-   {
-    "t": "Doncic is expected to play tonight; he is off the injury report",
-    "u": "https://sports.yahoo.com/nba/articles/luka-doncic-playing-tonight-lakers-165348249.html"
-   },
-   {
-    "t": "Zion Williamson is out tonight for the Pelicans, who have lost nine in a row",
-    "u": "https://wire.report/article/walker-kessler-questionable-with-illness-for-lakers-zion-wil-2026-12-31"
    }
   ],
   "source": "https://www.espn.com/nba/team/schedule/_/name/lal"
  },
  "nba": {
-  "scoresDate": "Wed, Dec 30",
+  "scoresDate": "Thu, Dec 31",
   "scores": [
    [
-    "76ers",
-    117,
-    "Suns",
-    123
-   ],
-   [
-    "Rockets",
-    105,
-    "Warriors",
-    106
-   ],
-   [
-    "Celtics",
-    115,
-    "Bulls",
-    100
-   ],
-   [
-    "Knicks",
-    115,
-    "Jazz",
+    "Lakers",
+    116,
+    "Pelicans",
     111
    ],
    [
-    "Pelicans",
-    97,
-    "Pistons",
-    115
+    "Spurs",
+    115,
+    "Hornets",
+    93
    ],
    [
-    "Wizards",
-    100,
-    "Raptors",
-    113
+    "Nuggets",
+    123,
+    "Timberwolves",
+    114
+   ],
+   [
+    "Heat",
+    109,
+    "Thunder",
+    114
+   ],
+   [
+    "Knicks",
+    102,
+    "Suns",
+    121
+   ],
+   [
+    "Bucks",
+    111,
+    "Hawks",
+    128
+   ],
+   [
+    "Clippers",
+    123,
+    "Cavaliers",
+    135
+   ],
+   [
+    "Magic",
+    135,
+    "Pacers",
+    110
+   ],
+   [
+    "Nets",
+    129,
+    "Kings",
+    105
    ]
   ],
   "west": [
@@ -205,7 +223,7 @@
    ],
    [
     "Lakers",
-    25,
+    26,
     8
    ],
    [
@@ -241,11 +259,6 @@
     12
    ],
    [
-    "Heat",
-    20,
-    13
-   ],
-   [
     "Pistons",
     20,
     13
@@ -256,6 +269,11 @@
     13
    ],
    [
+    "Heat",
+    20,
+    14
+   ],
+   [
     "Magic",
     18,
     15
@@ -263,16 +281,16 @@
   ],
   "trades": [
    {
-    "t": "It's official: the NBA approved the trade sending Anthony Davis to the Warriors and Draymond Green to the Wizards",
-    "u": "https://www.wsls.com/sports/2026/12/31/anthony-davis-trade-from-wizards-to-warriors-goes-through-after-league-approval-draymond-green-gone/"
+    "t": "The Wizards are not expected to buy out Draymond Green, but could still trade him before the deadline",
+    "u": "https://basketball.realgm.com/wiretap/289177/Wizards-Not-Expected-To-Buy-Out-Draymond-Green"
    },
    {
-    "t": "The Lakers are mentioned as a landing spot for Draymond Green if the Wizards buy him out",
-    "u": "https://lakersdaily.com/report-lakers-among-5-potential-frontrunners-for-draymond-green-if-bought-out/"
+    "t": "Anthony Davis is expected to make his Warriors debut on Saturday",
+    "u": "https://www.hoopsrumors.com/2026/12/more-anthony-davis-draymond-green-notes.html"
    },
    {
-    "t": "LeBron says Draymond Green would help any contender, but leaves the decision to the 76ers' front office",
-    "u": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender"
+    "t": "The Heat are reportedly interested in Pacers forward Aaron Nesmith",
+    "u": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html"
    },
    {
     "t": "The Pistons may look for frontcourt help; Brook Lopez and Bobby Portis are among the names suggested",
@@ -281,88 +299,103 @@
   ],
   "news": [
    {
+    "t": "Gilgeous-Alexander scores 40 as the Thunder beat the Heat 114-109, Miami's fifth straight loss",
+    "u": "https://www.espn.com/nba/recap?gameId=401910233"
+   },
+   {
     "t": "Wembanyama scores 31 as the Spurs beat the Hornets 115-93 for their seventh straight win",
     "u": "https://www.nba.com/game/sas-vs-cha-0022600477"
    },
    {
-    "t": "Donovan Mitchell's season-high 42 points lead the Cavaliers past the Clippers, 135-123",
-    "u": "https://sports.yahoo.com/nba/articles/cavs-beat-clippers-135-123-222357979.html"
-   },
-   {
-    "t": "The Hawks beat the Bucks 128-111 and hand them a 12th straight loss",
-    "u": "https://www.thesportsleader.com/2026/12/31/hawks-close-out-2026-with-win-extend-bucks-skid/"
+    "t": "New Year's Eve roundup: Murray's 32 lead the Nuggets past Minnesota, and the Suns rout the Knicks 121-102",
+    "u": "https://eurohoops.net/en/nba-news/2058118/nba-roundup-wemby-jokic-and-luka-end-the-year-with-wins-giannis-and-the-heat-lose-again"
    }
   ]
  },
  "tennis": {
-  "note": "The United Cup team event starts tonight at 6 PM PT, when Croatia plays Kazakhstan in Perth. Poland plays Switzerland at 1 AM PT or later. It runs through Jan. 10 in Perth and Sydney, on Tennis Channel. The Australian Open runs Jan. 17 to 31.",
+  "note": "The United Cup team event is on in Perth and Sydney through Jan. 10, on Tennis Channel. Croatia beat Kazakhstan 2-1 in the opener, and defending champion Poland took a 1-0 lead over Switzerland early this morning. Coco Gauff and the U.S. open against Croatia on Saturday in Perth. The Australian Open runs Jan. 17 to 31.",
   "news": [
    {
-    "t": "Alcaraz skips the warm-up tournaments and says he feels ready for the Australian Open",
-    "u": "https://tennisuptodate.com/atp/i-am-feeling-ready-carlos-alcaraz-puts-family-first-and-skips-atp-warm-ups-ahead-of-australian-open"
+    "t": "Croatia beats Kazakhstan 2-1 to open the United Cup, winning the deciding mixed doubles in a tiebreak",
+    "u": "https://au.news.yahoo.com/croatia-beat-kazakhstan-kickstart-united-091152219.html"
    },
    {
-    "t": "World No. 1 Zverev says he wasn't at his best in his Six Kings Slam losses to Djokovic and Alcaraz",
-    "u": "https://tennisuptodate.com/atp/tennis-wise-i-wasnt-there-this-week-world-no-1-zverev-explains-djokovic-and-alcaraz-defeats-at-six-kings-slam"
+    "t": "Poland's Maja Chwalinska upsets Belinda Bencic 7-5, 6-1 at the United Cup",
+    "u": "https://eurosport.tvn24.pl/tenis/united-cup-2027/2027/maja-chwalinska-belinda-bencic-wynik-meczu-na-zywo-i-relacja-live-united-cup-2027_sto23368796/story.shtml"
    },
    {
-    "t": "Sinner's 2026: 44 wins and three losses, but still a year of what might have been",
-    "u": "https://tennisuptodate.com/atp/didnt-quite-turn-out-the-way-we-had-hoped-44-wins-just-three-defeats-and-still-a-year-of-what-might-have-been-for-jannik-sinner"
+    "t": "Sabalenka is working with Severin Luthi, Roger Federer's former coach, ahead of the Australian Open",
+    "u": "https://www.tennis365.com/australian-open/aryna-sabalenka-adds-roger-federer-former-coach-severin-luthi"
    },
    {
-    "t": "Djokovic, 39, has no plans to retire soon and wants to play the 2028 Los Angeles Olympics",
-    "u": "https://www.tennis365.com/tennis-news/novak-djokovic-retirement-intentions-clear-six-kings-slam-final-defeat"
+    "t": "Six players are out of the Australian Open so far, including Jannik Sinner",
+    "u": "https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-6-out-with-jannik-sinner-heartbroken-wta-star"
    },
    {
-    "t": "United Cup guide: Gauff leads the top-seeded U.S. team in Perth",
-    "u": "https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know"
+    "t": "Brisbane draw: Rybakina and Sabalenka could meet again; Swiatek and Pegula are in the other half",
+    "u": "https://www.tennis365.com/wta-tour/wta-brisbane-draw-rybakina-sabalenka-rematch-andreeva-pegula-muchova-swiatek-bottom-half"
    }
   ]
  },
  "lithuania": {
   "news": [
    {
-    "t": "Įsilaužta į „Elektroninius valdžios vartus“: galėjo būti pasiekti gyventojų duomenys",
-    "u": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3161380/isilauzta-i-elektroninius-valdzios-vartus-galejo-buti-pasiekti-gyventoju-duomenys",
-    "s": "Lietuvoje"
-   },
-   {
-    "t": "Zelenskis atleido buvusį Ukrainos kariuomenės vadą Zalužną iš ambasadoriaus JK pareigų",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3161371/zelenskis-atleido-buvusi-ukrainos-kariuomenes-vada-zaluzna-is-ambasadoriaus-jk-pareigu",
-    "s": "Pasaulyje"
-   },
-   {
-    "t": "Ukrainoje – trumpa atokvėpio akimirka: paliaubos neslopina nerimo dėl ateities",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3161349/ukrainoje-trumpa-atokvepio-akimirka-paliaubos-neslopina-nerimo-del-ateities",
-    "s": "Pasaulyje"
-   },
-   {
-    "t": "Emigrantai kasmet namo siunčia milijardą: kodėl mažesni pervedimai galėtų būti gera žinia?",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3161328/emigrantai-kasmet-namo-siuncia-milijarda-kodel-mazesni-pervedimai-galetu-buti-gera-zinia",
+    "t": "2027 metais įsigaliojantys pokyčiai: nuo naujos lengvatos tėvams iki brangesnių degalų",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3147180/2027-metais-isigaliojantys-pokyciai-nuo-naujos-lengvatos-tevams-iki-brangesniu-degalu",
     "s": "Verslas"
    },
    {
-    "t": "2027 metų išvakarėse – Wembanyamos dvigubas dviženklis ir NBA lyderių pergalė",
-    "u": "https://www.lrt.lt/naujienos/sportas/10/3161376/2027-metu-isvakarese-wembanyamos-dvigubas-dvizenklis-ir-nba-lyderiu-pergale",
+    "t": "Karas Ukrainoje. Zelenskis: Ukraina derasi su JAV dėl 100 naujų naikintuvų F-16",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3162016/karas-ukrainoje-zelenskis-ukraina-derasi-su-jav-del-100-nauju-naikintuvu-f-16",
+    "s": "Pasaulyje"
+   },
+   {
+    "t": "NBA naktis: įspūdingai žaidęs Dončičiaus ir Reaveso duetas atvedė „Lakers“ į pergalę",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3162037/nba-naktis-ispudingai-zaides-donciciaus-ir-reaveso-duetas-atvede-lakers-i-pergale",
     "s": "Sportas"
    },
    {
-    "t": "Kadaise skandalingu laikytas kankanas gali tapti Prancūzijos kultūros paveldo dalimi",
-    "u": "https://www.lrt.lt/naujienos/kultura/12/3161343/kadaise-skandalingu-laikytas-kankanas-gali-tapti-prancuzijos-kulturos-paveldo-dalimi",
-    "s": "Kultūra"
+    "t": "Lietuva pasitiko 2027-uosius: dangų papuošė fejerverkai, dronų šou ir šviesų instaliacijos",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161332/lietuva-pasitiko-2027-uosius-dangu-papuose-fejerverkai-dronu-sou-ir-sviesu-instaliacijos",
+    "s": "Lietuvoje"
    },
    {
-    "t": "100 svarbiausių 2026 metų įvykių Lietuvoje",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161077/100-svarbiausiu-2026-metu-ivykiu-lietuvoje",
+    "t": "Policija Naujųjų metų naktį sulaukė 1,1 tūkst. pranešimų, gelbėtojai – beveik 100",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3162029/policija-naujuju-metu-nakti-sulauke-1-1-tukst-pranesimu-gelbetojai-beveik-100",
+    "s": "Lietuvoje"
+   },
+   {
+    "t": "Kinija žada atsakomąsias priemones dėl JAV draudimo parduoti kiniškus automobilius",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3162041/kinija-zada-atsakomasias-priemones-del-jav-draudimo-parduoti-kiniskus-automobilius",
+    "s": "Verslas"
+   },
+   {
+    "t": "Įsilaužta į „Elektroninius valdžios vartus“: galėjo būti pasiekti gyventojų duomenys",
+    "u": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3161380/isilauzta-i-elektroninius-valdzios-vartus-galejo-buti-pasiekti-gyventoju-duomenys",
     "s": "Lietuvoje"
    }
   ],
   "source": "https://www.lrt.lt/",
   "politics": [
    {
-    "t": "Nausėdos sveikina su Naujaisiais Metais: 2027-ieji pareikalaus tvirtumo ir drąsos keistis",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3160437/nausedos-sveikina-su-naujaisiais-metais-2027-ieji-pareikalaus-tvirtumo-ir-drasos-keistis",
+    "t": "Prezidentas: pirmininkavimas ES Tarybai – galimybė stiprinti Europos vienybę ir saugumą",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3162038/prezidentas-pirmininkavimas-es-tarybai-galimybe-stiprinti-europos-vienybe-ir-sauguma",
     "s": "Prezidentas"
+   },
+   {
+    "t": "Lietuva antrąkart pradeda pirmininkavimą Europos Sąjungai",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3162011/lietuva-antrakart-pradeda-pirmininkavima-europos-sajungai",
+    "s": "Užsienio politika"
+   },
+   {
+    "t": "Įsigaliojo laikinas viršpelnio mokestis „Orlen“ ir kitoms naftos sektoriaus įmonėms",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3162039/isigaliojo-laikinas-virspelnio-mokestis-orlen-ir-kitoms-naftos-sektoriaus-imonems",
+    "s": "Mokesčiai"
+   },
+   {
+    "t": "Krizių valdymas ir civilinė sauga: gyventojai turės 3 paras išgyventi savarankiškai",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3162048/kriziu-valdymas-ir-civiline-sauga-gyventojai-tures-3-paras-isgyventi-savarankiskai",
+    "s": "Gynyba"
    },
    {
     "t": "Mindaugas Sinkevičius: rezultatą derybose dėl santykių su Kinija turėsime kitų metų sausio gale",
@@ -373,21 +406,6 @@
     "t": "Seimas pradės pirmininkavimą ES Tarybai parlamentiniu matmeniu",
     "u": "https://www.respublika.lt/lt/naujienos/lietuva/lietuvos_politika/seimas-prades-pirmininkavima-es-tarybai-parlamentiniu-matmeniu/",
     "s": "Seimas"
-   },
-   {
-    "t": "Garbačiauskaitė-Budrienė apskundė LRT tarybos sprendimą ją atleisti",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161341/garbaciauskaite-budriene-apskunde-lrt-tarybos-sprendima-ja-atleisti",
-    "s": "LRT taryba"
-   },
-   {
-    "t": "LVAT: Modestas Gelbūda iš Seimo kanclerio pareigų atleistas teisėtai",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161292/lvat-modestas-gelbuda-is-seimo-kanclerio-pareigu-atleistas-teisetai",
-    "s": "Teismai"
-   },
-   {
-    "t": "Sinkevičius: fiskalinės drausmės planas apimtų mokesčių pokyčius, išlaidų optimizavimą",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3161075/sinkevicius-fiskalines-drausmes-planas-apimtu-mokesciu-pokycius-islaidu-optimizavima",
-    "s": "Biudžetas"
    }
   ]
  },
@@ -398,8 +416,12 @@
     "u": "https://ultimateclassicrock.com/the-who-new-album-2027/"
    },
    {
-    "t": "A look back at Journey's 12 New Year's Eve shows, from 1973 on",
-    "u": "https://ultimateclassicrock.com/journey-new-years-eve-show-history/"
+    "t": "ZZ Top's Billy Gibbons played the most shows of any classic rocker in 2026: 139",
+    "u": "https://ultimateclassicrock.com/rock-stars-most-concerts-2026/"
+   },
+   {
+    "t": "50 years ago: the Eagles explore paradise lost on \"Hotel California\"",
+    "u": "https://ultimateclassicrock.com/eagles-hotel-california-album/"
    },
    {
     "t": "The \"Big 4\" of classic rock New Year's songs",
@@ -408,10 +430,6 @@
    {
     "t": "Jonathan Cain says Journey fans changed his mind about retiring",
     "u": "https://ultimateclassicrock.com/jonathan-cain-retirement-mind-change-journey-fans/"
-   },
-   {
-    "t": "Donnie Walsh, the bluesman who helped inspire the Blues Brothers, has died at 79",
-    "u": "https://ultimateclassicrock.com/donnie-walsh-dead/"
    }
   ],
   "blues": [
@@ -492,7 +510,7 @@
   ]
  },
  "fishing": {
-  "headline": "Today is the last day for boat rockfish and lingcod off Santa Barbara until April under the state's yearly schedule, and a Gale Warning starts Friday at 3 AM. In San Diego, the 3/4-day boats have been on yellowfin and skipjack for a couple of weeks",
+  "headline": "Boat rockfish and lingcod season off Santa Barbara is closed from today until April under the state's yearly schedule, and a Gale Warning runs until Saturday at 9 PM. In San Diego, the 3/4-day boats have been on yellowfin and skipjack for a couple of weeks",
   "sb": {
    "title": "Santa Barbara & the Channel Islands",
    "reports": [
@@ -521,7 +539,7 @@
      "note": "Lingcod and jumbo rockfish. A little choppy on the way out, then calm. A double-dropper loop with bait or jigs worked well."
     }
    ],
-   "tip": "The state's yearly schedule closes rockfish and lingcod to boats here from January 1 to March 31, so call Santa Barbara Landing at (805) 963-3564 to ask what's running. A Gale Warning runs from Friday 3 AM to Saturday 9 PM.",
+   "tip": "Stay off the water today: a Gale Warning runs until Saturday 9 PM and a Tornado Watch until noon. Rockfish and lingcod are closed to boats here until March 31 under the state's yearly schedule, so call Santa Barbara Landing at (805) 963-3564 to ask what's running.",
    "source": "https://sportfishingreport.com/landings/santa-barbara-landing.php"
   },
   "sd": {
@@ -560,7 +578,7 @@
      "catch": "23 spiny lobster, 98 released"
     }
    ],
-   "tip": "Point Loma Sportfishing starts daily full-day tuna trips on January 2, leaving at 5:30 AM with 20 anglers at most, for $200 and no passport needed. The Shogun reported over 100 yellowtail and over 70 tuna on its five-day holiday trip.",
+   "tip": "Point Loma Sportfishing starts daily full-day tuna trips on January 2, leaving at 5:30 AM with 20 anglers at most, for $200 and no passport needed. Fisherman's Landing lists 3/4-day trips today and Saturday for $207. Call first in case of weather.",
    "source": "https://www.sandiegofishreports.com/dock_totals/boats.php"
   }
  },
@@ -600,20 +618,20 @@
     "u": "https://www.craigslist.org/view/d/oxnard-piece-rolling-snap-on-tool-box/3XP4tVqL4GsdnCVXQMsPJ2"
    },
    {
+    "t": "Multiquip jumping jack compactor",
+    "p": 200,
+    "est": 3500,
+    "why": "Runs but needs some work, so a good one for a fixer. The ad also says $300 or best offer, so ask",
+    "loc": "Santa Barbara",
+    "u": "https://www.craigslist.org/view/d/santa-barbara-multiquip-compactor/7pdYsEejzb6sYfDdudD2v3"
+   },
+   {
     "t": "Nikro UA2005 HEPA air scrubber, with a case of filters",
     "p": 200,
     "est": 1000,
     "why": "Pro cleanup gear for dust, mold or water damage. Listed in excellent condition, price just cut, best offer",
     "loc": "Santa Barbara",
     "u": "https://www.craigslist.org/view/d/santa-barbara-air-scrubber-cleaning/qXZnZA3kcW1BeNA5BP1H51"
-   },
-   {
-    "t": "Free Kenmore heavy-duty gas dryer",
-    "p": 0,
-    "est": 700,
-    "why": "Not pretty, but the seller says it works well. No electronics to fail; you haul",
-    "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-kenmore-gas-dryer/73iGT9xAw3yQwVHCSGLR4t"
    },
    {
     "t": "Free filled sandbags",
