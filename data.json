@@ -1,91 +1,91 @@
 {
- "updated": "2027-01-01T03:58:02-08:00",
+ "updated": "2027-01-01T15:57:10-08:00",
  "weather": {
   "now": {
-   "temp": 60,
+   "temp": 57,
    "desc": "Rain",
    "wind": "Calm",
-   "humidity": 99,
-   "observed": "3:07 AM Fri"
+   "humidity": 91,
+   "observed": "3:07 PM Fri"
   },
-  "alert": "Tornado Watch until noon today. Flood Advisory until 8:45 AM. Flood Watch until Saturday 4 AM. Wind Advisory until 2 PM today. Coastal Flood Advisory until Saturday 9 AM. High Surf Advisory until Saturday 2 PM",
+  "alert": "Flood Advisory until 4:30 PM today. Flood Watch until Saturday 4 AM. Coastal Flood Advisory until Saturday 9 AM. High Surf Advisory until Saturday 2 PM",
   "days": [
    {
     "day": "Today",
     "hi": 64,
-    "lo": 40,
-    "desc": "Rain and maybe a thunderstorm, breezy. Rain tonight mainly before 10 PM"
+    "lo": 39,
+    "desc": "Rain. Rain likely tonight, mainly before 10 PM, then clearing"
    },
    {
     "day": "Sat",
-    "hi": 63,
-    "lo": 37,
-    "desc": "Mostly sunny and breezy, slight chance of morning rain"
+    "hi": 62,
+    "lo": 36,
+    "desc": "Mostly sunny and breezy, slight chance of early rain"
    },
    {
     "day": "Sun",
-    "hi": 63,
+    "hi": 61,
     "lo": 43,
-    "desc": "Rain after 10 AM, maybe a thunderstorm at night"
+    "desc": "Rain, mainly after 10 AM"
    },
    {
     "day": "Mon",
-    "hi": 65,
-    "lo": 43,
-    "desc": "Partly sunny, chance of rain"
+    "hi": 64,
+    "lo": 44,
+    "desc": "Mostly cloudy, chance of rain"
    },
    {
     "day": "Tue",
-    "hi": 68,
+    "hi": 67,
     "lo": 45,
     "desc": "Partly sunny, slight chance of early rain"
    },
    {
     "day": "Wed",
-    "hi": 71,
+    "hi": 69,
     "lo": 47,
-    "desc": "Mostly sunny"
+    "desc": "Mostly sunny, slight chance of rain; rain likely at night"
    },
    {
     "day": "Thu",
-    "hi": 71,
+    "hi": 69,
     "lo": null,
-    "desc": "Mostly sunny, chance of rain"
+    "desc": "Partly sunny, rain likely"
    }
   ],
   "source": "https://forecast.weather.gov/MapClick.php?lat=34.42&lon=-119.7",
   "marine": {
    "zone": "East Santa Barbara Channel (Pt. Conception to Pt. Mugu)",
-   "advisory": "Gale Warning until Saturday 9 PM. Tornado Watch until noon today",
+   "advisory": "Small Craft Advisory until Saturday 3 AM, then a Gale Warning from Saturday 3 AM to 3 PM",
    "periods": [
     {
      "name": "New Year's Day",
-     "wind": "S 15–20 kt, turning SW in the afternoon, gusts to 25 kt",
+     "wind": "SW about 15 kt, with rain",
      "seas": "W swell 6 ft, wind waves about 4 ft"
     },
     {
      "name": "Friday night",
-     "wind": "WNW 15–25 kt",
+     "wind": "NW 15–20 kt, gusts to 25 kt",
      "seas": "W swell 5 ft, wind waves 3–4 ft"
     },
     {
      "name": "Saturday",
-     "wind": "WNW 20–25 kt, gusts to 30 kt",
+     "wind": "NW 20–25 kt",
      "seas": "W swell 7 ft, wind waves about 4 ft"
     },
     {
      "name": "Saturday night",
-     "wind": "NW 15–20 kt",
+     "wind": "NW 10–15 kt",
      "seas": "W swell 6–7 ft, wind waves 3–4 ft"
     },
     {
      "name": "Sunday",
-     "wind": "NW 5–10 kt, turning SW in the afternoon",
+     "wind": "WSW 5–10 kt, turning S in the morning, with rain",
      "seas": "W swell 4–5 ft, wind waves 1–2 ft"
     },
     {
      "name": "Sunday night",
-     "wind": "W about 10 kt",
+     "wind": "NW about 10 kt",
      "seas": "W swell 4 ft, wind waves about 2 ft"
     }
    ],
@@ -143,12 +143,12 @@
     "u": "https://www.espn.com/nba/recap?gameId=401910232"
    },
    {
-    "t": "Doncic and Reaves tie Shaq and Kobe for second-most games by a Lakers duo with 30 points and 5 assists each",
-    "u": "https://lastwordonsports.com/basketball/2027/01/01/luka-doncic-reaves-duo-2/"
+    "t": "Doncic now has 105 career games with 30 points, 10 assists and 5 rebounds, the most since tracking began in 1976-77",
+    "u": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-luka-doncic-pelicans/"
    },
    {
-    "t": "Coach JJ Redick calls the Lakers' defense against the Pelicans \"a joke\"",
-    "u": "https://sports.yahoo.com/nba/articles/jj-redick-did-not-hold-034300619.html"
+    "t": "Walker Kessler missed the Pelicans game with an illness; his status for Saturday in Chicago isn't known yet",
+    "u": "https://thesportscast.net/2027/01/01/lakers-news-rumors-january-1-2027/"
    },
    {
     "t": "Joshua Kushner and Bob Iger signed the formal deal to buy the Lakers; it still needs NBA approval",
@@ -281,55 +281,55 @@
   ],
   "trades": [
    {
-    "t": "The Wizards are not expected to buy out Draymond Green, but could still trade him before the deadline",
-    "u": "https://basketball.realgm.com/wiretap/289177/Wizards-Not-Expected-To-Buy-Out-Draymond-Green"
+    "t": "Official: Anthony Davis goes to the Warriors for Draymond Green, Moses Moody, Kristaps Porzingis and a 2032 first-round pick",
+    "u": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html"
    },
    {
-    "t": "Anthony Davis is expected to make his Warriors debut on Saturday",
-    "u": "https://www.hoopsrumors.com/2026/12/more-anthony-davis-draymond-green-notes.html"
+    "t": "The Wizards are finalizing a buyout with Porzingis, while Green stays away from the team as they look for a trade",
+    "u": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html"
    },
    {
-    "t": "The Heat are reportedly interested in Pacers forward Aaron Nesmith",
-    "u": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html"
+    "t": "The Knicks are among several contenders interested in Suns forward Dillon Brooks, but no talks have started",
+    "u": "https://www.hoopsrumors.com/2026/12/knicks-eyeing-suns-dillon-brooks.html"
    },
    {
-    "t": "The Pistons may look for frontcourt help; Brook Lopez and Bobby Portis are among the names suggested",
-    "u": "https://www.hoopsrumors.com/2026/12/pistons-notes-duren-holland-trade-targets.html"
+    "t": "The Nets are reportedly not pursuing Domantas Sabonis",
+    "u": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html"
    }
   ],
   "news": [
    {
+    "t": "Warriors GM Mike Dunleavy says Porzingis left the team \"high and dry\"; Porzingis says his health kept him from playing",
+    "u": "https://www.hoopsrumors.com/2027/01/dunleavy-says-porzingis-left-warriors-high-and-dry.html"
+   },
+   {
+    "t": "Magic stars Paolo Banchero and Franz Wagner are reportedly expected back from ankle sprains next week",
+    "u": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html"
+   },
+   {
     "t": "Gilgeous-Alexander scores 40 as the Thunder beat the Heat 114-109, Miami's fifth straight loss",
     "u": "https://www.espn.com/nba/recap?gameId=401910233"
-   },
-   {
-    "t": "Wembanyama scores 31 as the Spurs beat the Hornets 115-93 for their seventh straight win",
-    "u": "https://www.nba.com/game/sas-vs-cha-0022600477"
-   },
-   {
-    "t": "New Year's Eve roundup: Murray's 32 lead the Nuggets past Minnesota, and the Suns rout the Knicks 121-102",
-    "u": "https://eurohoops.net/en/nba-news/2058118/nba-roundup-wemby-jokic-and-luka-end-the-year-with-wins-giannis-and-the-heat-lose-again"
    }
   ]
  },
  "tennis": {
-  "note": "The United Cup team event is on in Perth and Sydney through Jan. 10, on Tennis Channel. Croatia beat Kazakhstan 2-1 in the opener, and defending champion Poland took a 1-0 lead over Switzerland early this morning. Coco Gauff and the U.S. open against Croatia on Saturday in Perth. The Australian Open runs Jan. 17 to 31.",
+  "note": "The United Cup team event is on in Perth and Sydney through Jan. 10, on Tennis Channel. On Friday, Switzerland beat defending champion Poland 2-1 and Croatia beat Kazakhstan 2-1. Coco Gauff, Ben Shelton and the U.S. play Kazakhstan on Saturday (Perth time), then Croatia on Monday. The Australian Open runs Jan. 17 to 31.",
   "news": [
    {
-    "t": "Croatia beats Kazakhstan 2-1 to open the United Cup, winning the deciding mixed doubles in a tiebreak",
-    "u": "https://au.news.yahoo.com/croatia-beat-kazakhstan-kickstart-united-091152219.html"
+    "t": "Switzerland beats Poland 2-1 at the United Cup, a rematch of last year's final decided in mixed doubles",
+    "u": "https://www.yardbarker.com/tennis/articles/croatia_switzerland_open_united_cup_with_2_1_victories/s1_17058_44787459"
    },
    {
-    "t": "Poland's Maja Chwalinska upsets Belinda Bencic 7-5, 6-1 at the United Cup",
-    "u": "https://eurosport.tvn24.pl/tenis/united-cup-2027/2027/maja-chwalinska-belinda-bencic-wynik-meczu-na-zywo-i-relacja-live-united-cup-2027_sto23368796/story.shtml"
+    "t": "Coco Gauff and Ben Shelton sound confident ahead of the 2027 season",
+    "u": "https://tennisuptodate.com/atp/the-results-will-come-coco-gauff-and-ben-shelton-make-confident-statements-ahead-of-2027-season"
    },
    {
-    "t": "Sabalenka is working with Severin Luthi, Roger Federer's former coach, ahead of the Australian Open",
-    "u": "https://www.tennis365.com/australian-open/aryna-sabalenka-adds-roger-federer-former-coach-severin-luthi"
+    "t": "Holger Rune leaves Nike for Fila in a deal that could be worth $35 million",
+    "u": "https://tennisuptodate.com/atp/world-no-322-but-a-potential-35-million-deal-holger-rune-leaves-nike-for-fila"
    },
    {
-    "t": "Six players are out of the Australian Open so far, including Jannik Sinner",
-    "u": "https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-6-out-with-jannik-sinner-heartbroken-wta-star"
+    "t": "Former WTA 1000 champion Camila Giorgi picks the first tournament of her comeback",
+    "u": "https://tennisuptodate.com/wta/from-wta-1000-champion-to-itf-level-camila-giorgi-confirms-first-tournament-of-her-comeback"
    },
    {
     "t": "Brisbane draw: Rybakina and Sabalenka could meet again; Swiatek and Pegula are in the other half",
@@ -340,47 +340,57 @@
  "lithuania": {
   "news": [
    {
-    "t": "2027 metais įsigaliojantys pokyčiai: nuo naujos lengvatos tėvams iki brangesnių degalų",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3147180/2027-metais-isigaliojantys-pokyciai-nuo-naujos-lengvatos-tevams-iki-brangesniu-degalu",
-    "s": "Verslas"
+    "t": "Per 30 min. ataką pavogė 2,9 mln. naudotojų duomenų: paaiškino, ko nedaryti gyventojams",
+    "u": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams",
+    "s": "Lietuvoje"
    },
    {
-    "t": "Karas Ukrainoje. Zelenskis: Ukraina derasi su JAV dėl 100 naujų naikintuvų F-16",
-    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3162016/karas-ukrainoje-zelenskis-ukraina-derasi-su-jav-del-100-nauju-naikintuvu-f-16",
+    "t": "Karas Ukrainoje. Zelenskis: Rusijai užpuolus Baltijos šalis, Ukraina ateitų joms į pagalbą",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3162016/karas-ukrainoje-zelenskis-rusijai-uzpuolus-baltijos-salis-ukraina-ateitu-joms-i-pagalba",
     "s": "Pasaulyje"
    },
    {
-    "t": "NBA naktis: įspūdingai žaidęs Dončičiaus ir Reaveso duetas atvedė „Lakers“ į pergalę",
-    "u": "https://www.lrt.lt/naujienos/sportas/10/3162037/nba-naktis-ispudingai-zaides-donciciaus-ir-reaveso-duetas-atvede-lakers-i-pergale",
+    "t": "Naujųjų metų audra vėl užklupo Kaliforniją: valstiją merkia liūtys, kalnuose siaučia pūga",
+    "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3162133/naujuju-metu-audra-vel-uzklupo-kalifornija-valstija-merkia-liutys-kalnuose-siaucia-puga",
+    "s": "Pasaulyje"
+   },
+   {
+    "t": "Oficialu: prie Vilniaus „Ryto“ vairo stoja Maksvytis",
+    "u": "https://www.lrt.lt/naujienos/sportas/10/3162122/oficialu-prie-vilniaus-ryto-vairo-stoja-maksvytis",
     "s": "Sportas"
    },
    {
-    "t": "Lietuva pasitiko 2027-uosius: dangų papuošė fejerverkai, dronų šou ir šviesų instaliacijos",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3161332/lietuva-pasitiko-2027-uosius-dangu-papuose-fejerverkai-dronu-sou-ir-sviesu-instaliacijos",
-    "s": "Lietuvoje"
+    "t": "Vokietijos brigados karių vaikams – nauja mokykla",
+    "u": "https://www.lrt.lt/naujienos/svietimas/45/3162102/vokietijos-brigados-kariu-vaikams-nauja-mokykla",
+    "s": "Švietimas"
    },
    {
-    "t": "Policija Naujųjų metų naktį sulaukė 1,1 tūkst. pranešimų, gelbėtojai – beveik 100",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3162029/policija-naujuju-metu-nakti-sulauke-1-1-tukst-pranesimu-gelbetojai-beveik-100",
-    "s": "Lietuvoje"
+    "t": "Profesinių ligų sąrašas papildytas šešiomis asbesto sukeliamomis ligomis",
+    "u": "https://www.lrt.lt/naujienos/sveikata/682/3162142/profesiniu-ligu-sarasas-papildytas-sesiomis-asbesto-sukeliamomis-ligomis",
+    "s": "Sveikata"
    },
    {
-    "t": "Kinija žada atsakomąsias priemones dėl JAV draudimo parduoti kiniškus automobilius",
-    "u": "https://www.lrt.lt/naujienos/verslas/4/3162041/kinija-zada-atsakomasias-priemones-del-jav-draudimo-parduoti-kiniskus-automobilius",
+    "t": "Trumpas padidino muitus iš Kanados importuojamiems automobiliams",
+    "u": "https://www.lrt.lt/naujienos/verslas/4/3162108/trumpas-padidino-muitus-is-kanados-importuojamiems-automobiliams",
     "s": "Verslas"
-   },
-   {
-    "t": "Įsilaužta į „Elektroninius valdžios vartus“: galėjo būti pasiekti gyventojų duomenys",
-    "u": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3161380/isilauzta-i-elektroninius-valdzios-vartus-galejo-buti-pasiekti-gyventoju-duomenys",
-    "s": "Lietuvoje"
    }
   ],
   "source": "https://www.lrt.lt/",
   "politics": [
    {
-    "t": "Prezidentas: pirmininkavimas ES Tarybai – galimybė stiprinti Europos vienybę ir saugumą",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3162038/prezidentas-pirmininkavimas-es-tarybai-galimybe-stiprinti-europos-vienybe-ir-sauguma",
+    "t": "Po naujausios kibernetinės atakos premjeras šaukia Nacionalinės saugumo komisijos posėdį",
+    "u": "https://www.respublika.lt/lt/naujienos/lietuva/kitos-lietuvos-zinios/po-naujausios-kibernetines-atakos-premjeras-saukia-nacionalines-saugumo-komisijos-posedi/",
+    "s": "Vyriausybė"
+   },
+   {
+    "t": "Nausėda ir Zelenskis per pokalbį telefonu aptarė taikos derybas ir tolesnę paramą Ukrainai",
+    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3162097/nauseda-ir-zelenskis-per-pokalbi-telefonu-aptare-taikos-derybas-ir-tolesne-parama-ukrainai",
     "s": "Prezidentas"
+   },
+   {
+    "t": "Premjeras: neabejoju, kad po Lietuvos pirmininkavimo ES Tarybai Europa taps stipresne",
+    "u": "https://www.tv3.lt/naujiena/lietuva/premjeras-neabejoju-kad-po-lietuvos-pirmininkavimo-es-tarybai-europa-taps-stipresne-n1581333",
+    "s": "Vyriausybė"
    },
    {
     "t": "Lietuva antrąkart pradeda pirmininkavimą Europos Sąjungai",
@@ -393,16 +403,6 @@
     "s": "Mokesčiai"
    },
    {
-    "t": "Krizių valdymas ir civilinė sauga: gyventojai turės 3 paras išgyventi savarankiškai",
-    "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3162048/kriziu-valdymas-ir-civiline-sauga-gyventojai-tures-3-paras-isgyventi-savarankiskai",
-    "s": "Gynyba"
-   },
-   {
-    "t": "Mindaugas Sinkevičius: rezultatą derybose dėl santykių su Kinija turėsime kitų metų sausio gale",
-    "u": "https://www.respublika.lt/lt/naujienos/lietuva/lietuvos_politika/mindaugas-sinkevicius-rezultata-derybose-del-santykiu-su-kinija-turesime-kitu-metu-sausio-gale/",
-    "s": "Užsienio politika"
-   },
-   {
     "t": "Seimas pradės pirmininkavimą ES Tarybai parlamentiniu matmeniu",
     "u": "https://www.respublika.lt/lt/naujienos/lietuva/lietuvos_politika/seimas-prades-pirmininkavima-es-tarybai-parlamentiniu-matmeniu/",
     "s": "Seimas"
@@ -412,24 +412,24 @@
  "music": {
   "rock": [
    {
+    "t": "Journey plays its first show with drummer Brian Tichy, on New Year's Eve in Las Vegas",
+    "u": "https://ultimateclassicrock.com/journey-first-brian-tichy-show/"
+   },
+   {
     "t": "The Who are working on a new studio album, due in late spring 2027",
     "u": "https://ultimateclassicrock.com/the-who-new-album-2027/"
    },
    {
+    "t": "Tony Iommi tried out Tony Martin for one song on his solo album",
+    "u": "https://ultimateclassicrock.com/tony-iommi-tony-martin-solo-album-song/"
+   },
+   {
+    "t": "A look back at Journey's 12 New Year's Eve shows",
+    "u": "https://ultimateclassicrock.com/journey-new-years-eve-show-history/"
+   },
+   {
     "t": "ZZ Top's Billy Gibbons played the most shows of any classic rocker in 2026: 139",
     "u": "https://ultimateclassicrock.com/rock-stars-most-concerts-2026/"
-   },
-   {
-    "t": "50 years ago: the Eagles explore paradise lost on \"Hotel California\"",
-    "u": "https://ultimateclassicrock.com/eagles-hotel-california-album/"
-   },
-   {
-    "t": "The \"Big 4\" of classic rock New Year's songs",
-    "u": "https://ultimateclassicrock.com/new-years-rock-songs/"
-   },
-   {
-    "t": "Jonathan Cain says Journey fans changed his mind about retiring",
-    "u": "https://ultimateclassicrock.com/jonathan-cain-retirement-mind-change-journey-fans/"
    }
   ],
   "blues": [
@@ -510,7 +510,7 @@
   ]
  },
  "fishing": {
-  "headline": "Boat rockfish and lingcod season off Santa Barbara is closed from today until April under the state's yearly schedule, and a Gale Warning runs until Saturday at 9 PM. In San Diego, the 3/4-day boats have been on yellowfin and skipjack for a couple of weeks",
+  "headline": "Boat rockfish and lingcod season off Santa Barbara is closed until April under the state's yearly schedule, and a Gale Warning runs Saturday from 3 AM to 3 PM. In San Diego, the latest day-boat counts were mostly yellowfin and skipjack",
   "sb": {
    "title": "Santa Barbara & the Channel Islands",
    "reports": [
@@ -539,7 +539,7 @@
      "note": "Lingcod and jumbo rockfish. A little choppy on the way out, then calm. A double-dropper loop with bait or jigs worked well."
     }
    ],
-   "tip": "Stay off the water today: a Gale Warning runs until Saturday 9 PM and a Tornado Watch until noon. Rockfish and lingcod are closed to boats here until March 31 under the state's yearly schedule, so call Santa Barbara Landing at (805) 963-3564 to ask what's running.",
+   "tip": "Stay in port Saturday: a Gale Warning runs from 3 AM to 3 PM. Rockfish and lingcod are closed to boats here until March 31 under the state's yearly schedule. The Coral Sea's next listed open trips start March 5 ($170.78), so call Santa Barbara Landing at (805) 963-3564 to ask what's running sooner.",
    "source": "https://sportfishingreport.com/landings/santa-barbara-landing.php"
   },
   "sd": {
@@ -578,7 +578,7 @@
      "catch": "23 spiny lobster, 98 released"
     }
    ],
-   "tip": "Point Loma Sportfishing starts daily full-day tuna trips on January 2, leaving at 5:30 AM with 20 anglers at most, for $200 and no passport needed. Fisherman's Landing lists 3/4-day trips today and Saturday for $207. Call first in case of weather.",
+   "tip": "Point Loma Sportfishing's full-day trips start Saturday at 5:30 AM for $207, with 18 spots left when we checked. Fisherman's Landing lists a 3/4-day trip on the Tomahawk on Sunday and the Dolphin on Monday, $207 each. Call first in case of weather.",
    "source": "https://www.sandiegofishreports.com/dock_totals/boats.php"
   }
  },
@@ -594,12 +594,12 @@
     "u": "https://www.craigslist.org/view/d/santa-barbara-car-lift/ojoCCCHFLkdvLDZyybSyda"
    },
    {
-    "t": "Casadei KS 1400 sliding table saw",
-    "p": 300,
+    "t": "Bedrosians wood-look porcelain tile, 1,100 sq ft",
+    "p": 600,
     "est": 5000,
-    "why": "Italian-made shop saw in a year-end sale. It's big, so ask about condition and the power it needs",
+    "why": "Brand new in factory boxes, light oak look. Seller wants to sell it as one lot; it's heavy, so bring a truck",
     "loc": "Santa Barbara",
-    "u": "https://www.craigslist.org/view/d/santa-barbara-year-end-sale-large/xwVrwV63ciBNgpGAcaUHBg"
+    "u": "https://www.craigslist.org/view/d/santa-barbara-bedrosians-kensington/qGu9sCEpW7JLSsyawx4J41"
    },
    {
     "t": "Wolf 42\" island range hood",
@@ -637,7 +637,7 @@
     "t": "Free filled sandbags",
     "p": 0,
     "est": null,
-    "why": "Already full, and good timing with a Flood Watch on. Pick up behind 336 E. Cota St.",
+    "why": "Already full, and more rain is due Sunday. Pick up behind 336 E. Cota St.",
     "loc": "Santa Barbara",
     "u": "https://www.craigslist.org/view/d/santa-barbara-free-sandbags/9Qi8UpMVKTDdDrFrGYPRT6"
    },
@@ -680,7 +680,7 @@
     "them": 88,
     "result": "L"
    },
-   "coach": "Center Kaodirichi Akobundu-Ehiogu flew to Spain on Thursday; a loan to Joventut is expected but not official yet. Žalgiris is reportedly looking for another big man.",
+   "coach": "Center Kaodirichi Akobundu-Ehiogu is on loan to Joventut in Spain for the rest of the season. Žalgiris is reportedly looking for another big man.",
    "next": [
     {
      "date": "Sat, Jan 2",
@@ -703,8 +703,8 @@
    ],
    "news": [
     {
-     "t": "Žalgiris center Akobundu-Ehiogu left Lithuania on New Year's Eve, with a loan to Joventut in the works",
-     "u": "https://www.15min.lt/24sek/naujiena/lietuva/kauno-zalgirio-aukstaugis-naujuju-isvakarese-paliko-lietuva-875-2840042"
+     "t": "Official: Žalgiris loans center Akobundu-Ehiogu to Joventut for the rest of the season",
+     "u": "https://www.eurohoops.net/en/fiba-champions-league/2058253/joventut-sign-kaodirichi-akobundu-ehiogu-on-loan-from-zalgiris/"
     },
     {
      "t": "Žalgiris loses 88-76 at Partizan, despite 22 points from Carsen Edwards",
